@@ -1,0 +1,28 @@
+{
+  "id": "2026-019",
+  "title": "Frame Member Selection and Cavity-Fill Damping for Multi-Shaker Vibration Test Frames",
+  "type": "Research Article",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "first_published": "2026-11-28",
+  "latest": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-11-28",
+      "note": "First published.",
+      "doi": "10.5281/zenodo.24641280"
+    }
+  ],
+  "doi_latest": "10.5281/zenodo.24641279",
+  "status": "Review open",
+  "retraction": "",
+  "thread": "",
+  "reviews": [],
+  "sample": false
+}

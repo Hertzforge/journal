@@ -1,0 +1,10 @@
+treatment,kind,added_mass_lb,member_lb,f_bend_hz,bending_change_pct,f_torsion_hz,torsion_change_pct,bending_energy_share,Q,damping_basis,peak_g_lbf,f_peak_hz,band_g_lbf,material_cost_usd_2026
+Steel shot,mass,291.2,380.0,188.7,-51.3,577.3,-37.2,0.00e+00,10.2,mass-weighted,0.06764,4000.0,0.02066,366.96
+EPDM rubber rod,mass,74.3,163.2,287.3,-25.9,778.9,-15.2,0.00e+00,12.7,mass-weighted,0.1855,288.1,0.0414,494.02
+Dry sand,mass,106.2,195.0,263.0,-32.2,735.8,-19.9,0.00e+00,19.6,mass-weighted,0.2388,263.3,0.04412,19.10
+Non-shrink grout,bonded,156.1,244.9,258.5,-33.3,680.7,-25.9,2.42e-01,56.7,stiffness-weighted,0.544,258.6,0.06387,78.07
+Water,mass,66.3,155.1,294.6,-24.1,791.1,-13.9,0.00e+00,93.3,mass-weighted,1.427,294.6,0.1194,0.00
+"Bituminous sheet, 1/8 in",layer,9.3,98.1,370.6,-4.5,879.1,-4.3,8.73e-03,71.5,strain-energy method,1.719,370.6,0.1496,27.80
+Expanding PU foam,mass,2.7,91.5,382.3,-1.4,912.5,-0.7,0.00e+00,70.8,mass-weighted,1.826,382.3,0.1571,53.11
+Closed-cell PE foam rod,mass,2.5,91.4,382.5,-1.4,912.8,-0.7,0.00e+00,87.2,mass-weighted,2.25,382.5,0.1751,3.82
+"Viscoelastic tape, 1/16 in",layer,2.8,91.6,382.1,-1.5,906.0,-1.4,4.02e-04,93.6,strain-energy method,2.409,382.1,0.1813,56.10

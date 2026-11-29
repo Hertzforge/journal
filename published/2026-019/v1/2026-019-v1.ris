@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Frame Member Selection and Cavity-Fill Damping for Multi-Shaker Vibration Test Frames
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-019
+PY  - 2026
+DA  - 2026/11/28
+ET  - Version 1
+DO  - 10.5281/zenodo.24641280
+UR  - https://hertzforge.com/journal/2026-019/v1/
+AB  - A frame that holds several shakers around one fixture table pushes back on every shaker, so each of its members is shaken across the whole test band. A member has three jobs: to be stiff, to be heavy, because the frame is the reaction mass the shakers push against, and to be well damped. This article studies one member, a 60 in beam bolted at both ends, modeled as clamped and driven at mid-span, and scores every option by one measure: how much the member's middle accelerates per pound of force, its driving-point inertance, as a peak and as an average over 10 to 4,000 Hz, from a finite-element model. A stiffness requirement of 300,000 lbf/in at mid-span is a pass or fail gate. The member's resonances are in the band whatever is done, so frequencies are reported but not scored. The bolted ends are taken to add a loss factor of 0.01 in every case, a value inside the range measured on a bolted steel beam. Among the 31 closed steel tubes up to 6 in that pass the gate, the 6x6 in square tubes respond least once filled, and HSS 6x6x1/4 is within 2 percent of the best by the peak full of either recommended fill. Bare, it peaks at 2.5 g/lbf. Nine fills and linings are compared on it: steel shot ranks first (0.068 g/lbf), an EPDM rubber fill second and dry sand third (0.24 g/lbf); grout, water, foams and linings do far less. The loss factors of sand, steel shot and EPDM come from published tables and tests, and the response keeps falling as the cavity is filled, so a full fill is better than a partial one. The recommendation is HSS 6x6x1/4 full of dry sand, about 195 lb per 5 ft member and 19 of sand, which cuts the peak to about a tenth of the bare member's; where cost is not a concern, a full fill of steel shot (about 380 lb and 367) moves a little over a quarter as much as sand. Everything here is analysis; a staged fill impact test is proposed to confirm it.
+ER  - 

@@ -1,0 +1,7 @@
+case,area_in2,Ix_in4,J_in4
+traced,3.2336,3.2495,2.0451
+surfaces 1 px in,3.1021,3.1138,1.9544
+surfaces 1 px out,3.3649,3.3852,2.1368
+check: solid 3 in square,9.0000,6.7500,11.4026
+check: exact for the square,,,11.3867
+published (80/20),3.2120,3.4133,
