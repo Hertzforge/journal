@@ -1,0 +1,30 @@
+quantity,value,unit,how
+tall example: control gauges,12,,size of H
+tall example: shakers,4,,size of H
+tall example: model,,,"Hm = (I + E) H, E random complex, scaled so the relative model error is as below"
+tall example: relative model error |Hm - H| / |H|,20.0,%,2-norms
+tall example: gain,0.5,,
+tall example: largest |eigenvalue| of I - g Z H,0.5412,,"below 1, so it converges"
+tall example: |E| after 5000 plays,3.177,,R - H D
+tall example: |E| at the settled point,3.177,,(I - H (Z H)^-1 Z) R
+tall example: least-squares residual,3.1661,,(I - H H^+) R
+tall example: |Z (R - H D)| at the end,3.3e-17,,what the model sees of the error
+tall example: |R|,3.5727,,
+tall draws: number,1000,,"12 by 4, relative model error 20 percent"
+tall draws: median relative model error,20.0,%,2-norms
+tall draws: converging at gain 0.5,100.0,%,largest |eigenvalue| of I - g Z H below 1
+tall draws: settled error larger than least squares,100.0,%,
+tall draws: median ratio settled / least squares,1.0052,,
+tall draws: median settled error above least squares,0.52,%,
+tall draws: largest ratio settled / least squares,1.0201,,
+"moved resonance, Q = 10: largest phase error after a move of one bandwidth",87.27,deg,"one mode, receptance form; 2 arctan(1) = 90"
+"moved resonance, Q = 10: move that makes the largest phase error 90 deg",1.0512,bandwidths,bandwidth = fn0 / Q
+"moved resonance, Q = 10: that move as a share of the frequency",10.512,%,
+"moved resonance, Q = 20: largest phase error after a move of one bandwidth",88.6,deg,"one mode, receptance form; 2 arctan(1) = 90"
+"moved resonance, Q = 20: move that makes the largest phase error 90 deg",1.0253,bandwidths,bandwidth = fn0 / Q
+"moved resonance, Q = 20: that move as a share of the frequency",5.127,%,
+"moved resonance, Q = 50: largest phase error after a move of one bandwidth",89.43,deg,"one mode, receptance form; 2 arctan(1) = 90"
+"moved resonance, Q = 50: move that makes the largest phase error 90 deg",1.01,bandwidths,bandwidth = fn0 / Q
+"moved resonance, Q = 50: that move as a share of the frequency",2.02,%,
+"moved resonance, Q = 50: largest phase error after a move of 0.25 bandwidth",28.01,deg,2 arctan(0.25) = 28.07
+"moved resonance, Q = 50: largest phase error after a move of 0.5 bandwidth",52.9,deg,2 arctan(0.5) = 53.13

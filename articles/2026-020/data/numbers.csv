@@ -1,0 +1,12 @@
+quantity,value,unit,how
+"phase error where the per-play factor reaches 1, g rho = 0.25",82.8,deg,cos(phi) = g rho / 2
+"phase error where the per-play factor reaches 1, g rho = 0.5",75.5,deg,cos(phi) = g rho / 2
+"phase error where the per-play factor reaches 1, g rho = 1",60.0,deg,cos(phi) = g rho / 2
+"phase error where the per-play factor reaches 1, g rho = 1.5",41.4,deg,cos(phi) = g rho / 2
+"plays for a tenfold error cut at the best gain, phase error 30 deg",3.3,plays,ln(0.1)/ln(sin phi)
+"plays for a tenfold error cut at the best gain, phase error 60 deg",16.0,plays,ln(0.1)/ln(sin phi)
+"plays for a tenfold error cut at the best gain, phase error 80 deg",150.4,plays,ln(0.1)/ln(sin phi)
+"largest g rho that still contracts, phase error 30 deg",1.732,,2 cos(phi)
+"largest g rho that still contracts, phase error 60 deg",1.0,,2 cos(phi)
+"largest g rho that still contracts, phase error 80 deg",0.347,,2 cos(phi)
+per-play factor at 90 deg for g rho = 0.25,1.0308,,sqrt(1 + (g rho)^2)

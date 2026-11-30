@@ -1,0 +1,73 @@
+maker,feature,state,source
+Crystal Instruments,Several drives,stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021)"
+Crystal Instruments,Random identification,stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021)"
+Crystal Instruments,Drive corrected from error,stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021): FRF matrix kept, drive corrected from one block to the next"
+Crystal Instruments,Model updated in test,stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021): FRF matrix updated online as the test goes"
+Crystal Instruments,Update gain stated,stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021): transfer function update ratio 0 to 0.5"
+Crystal Instruments,Inverse threshold stated,not stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021)"
+Crystal Instruments,More controls than drives,not stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021): not stated for waveform replication"
+Crystal Instruments,Transformations,not stated,"Crystal Instruments, MIMO Vibration Control System brochure (2021)"
+Spectral Dynamics,Several drives,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a)"
+Spectral Dynamics,Random identification,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a): reference waveform or random waveform"
+Spectral Dynamics,Drive corrected from error,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a): drive update after every replication test iteration"
+Spectral Dynamics,Model updated in test,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a): impedance update after every iteration"
+Spectral Dynamics,Update gain stated,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a): 0.05 to 1.0, or chosen by a frequency-dependent rule"
+Spectral Dynamics,Inverse threshold stated,stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a): singularity threshold, pseudo-inversion above it"
+Spectral Dynamics,More controls than drives,not stated,"Spectral Dynamics, Multiple-Exciter Waveform Replication data sheet (2007a) asks one control channel per drive; Spectral Dynamics, Multiple-Exciter Advanced Features data sheet (2007b) lists rectangular control for sine and random, not for waveform replication"
+Spectral Dynamics,Transformations,stated,"Spectral Dynamics, Multiple-Exciter Advanced Features data sheet (2007b): input and output transformation matrices for waveform replication"
+Siemens,Several drives,stated,"Siemens, Advantages of MIMO control strategies white paper (2019): three drives"
+Siemens,Random identification,not stated,"Siemens, Advantages of MIMO control strategies white paper (2019)"
+Siemens,Drive corrected from error,stated,"Siemens, Advantages of MIMO control strategies white paper (2019): drive tuned iteratively until the target responses are replicated"
+Siemens,Model updated in test,not stated,"Siemens, Advantages of MIMO control strategies white paper (2019)"
+Siemens,Update gain stated,not stated,"Siemens, Advantages of MIMO control strategies white paper (2019)"
+Siemens,Inverse threshold stated,not stated,"Siemens, Advantages of MIMO control strategies white paper (2019)"
+Siemens,More controls than drives,stated,"Siemens, Advantages of MIMO control strategies white paper (2019): rectangular strategy example"
+Siemens,Transformations,not stated,"Siemens, Advantages of MIMO control strategies white paper (2019)"
+MTS,Several drives,stated,"MTS, RPC Pro Software brochure (undated): simultaneous and sequential random drive files"
+MTS,Random identification,stated,"MTS, RPC Pro Software brochure (undated): random drive files"
+MTS,Drive corrected from error,stated,"MTS, RPC Pro Software brochure (undated): automatic iterations with convergence targets and divergence limits"
+MTS,Model updated in test,stated,"MTS, RPC Pro Software brochure (undated): adaptive inverse model (Turbo RPC) adapts the system model during iterations"
+MTS,Update gain stated,not stated,"MTS, RPC Pro Software brochure (undated)"
+MTS,Inverse threshold stated,not stated,"MTS, RPC Pro Software brochure (undated): lists singular value decomposition and an engineering rank inverse as diagnostics"
+MTS,More controls than drives,not stated,"MTS, RPC Pro Software brochure (undated)"
+MTS,Transformations,stated,"MTS, RPC Pro Software brochure (undated): channel transformation"
+Vibration Research,Several drives,not stated,"Vibration Research, Field Data Replication webinar slides (2018): in FDR mode only one channel can be used for control"
+Vibration Research,Random identification,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,Drive corrected from error,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,Model updated in test,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,Update gain stated,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,Inverse threshold stated,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,More controls than drives,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+Vibration Research,Transformations,not stated,"Vibration Research, Field Data Replication webinar slides (2018)"
+m+p international,Several drives,not read as text,multi-axis page refused automated reading
+m+p international,Random identification,not read as text,multi-axis page refused automated reading
+m+p international,Drive corrected from error,stated,"m+p international, VibControl Time Domain Replication / Road Load Simulation brochure (2025), single-axis: continuous closed-loop control"
+m+p international,Model updated in test,not read as text,multi-axis page refused automated reading
+m+p international,Update gain stated,not read as text,multi-axis page refused automated reading
+m+p international,Inverse threshold stated,not read as text,multi-axis page refused automated reading
+m+p international,More controls than drives,not read as text,multi-axis page refused automated reading
+m+p international,Transformations,not read as text,multi-axis page refused automated reading
+Data Physics,Several drives,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Random identification,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Drive corrected from error,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Model updated in test,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Update gain stated,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Inverse threshold stated,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,More controls than drives,not read as text,"pages read only through a fetch tool summary, not counted"
+Data Physics,Transformations,not read as text,"pages read only through a fetch tool summary, not counted"
+HBK,Several drives,not read as text,page refused automated reading
+HBK,Random identification,not read as text,page refused automated reading
+HBK,Drive corrected from error,not read as text,page refused automated reading
+HBK,Model updated in test,not read as text,page refused automated reading
+HBK,Update gain stated,not read as text,page refused automated reading
+HBK,Inverse threshold stated,not read as text,page refused automated reading
+HBK,More controls than drives,not read as text,page refused automated reading
+HBK,Transformations,not read as text,page refused automated reading
+Instron,Several drives,not read as text,page and brochure refused or missing
+Instron,Random identification,not read as text,page and brochure refused or missing
+Instron,Drive corrected from error,not read as text,page and brochure refused or missing
+Instron,Model updated in test,not read as text,page and brochure refused or missing
+Instron,Update gain stated,not read as text,page and brochure refused or missing
+Instron,Inverse threshold stated,not read as text,page and brochure refused or missing
+Instron,More controls than drives,not read as text,page and brochure refused or missing
+Instron,Transformations,not read as text,page and brochure refused or missing

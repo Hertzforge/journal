@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Multi-Shaker Time Waveform Replication: What Is Published, and Where It Stops
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-020
+PY  - 2026
+DA  - 2026/11/29
+ET  - Version 1
+DO  - 10.5281/zenodo.24666983
+UR  - https://hertzforge.com/journal/2026-020/v1/
+AB  - This survey maps what is published on time waveform replication with several shakers: playing recorded or synthesized time histories so that several accelerometers on one structure reproduce them at once. It covers how MIL-STD-810H Methods 525.2 and 527.2 specify and judge the test, the iteration between whole plays used in road simulation and how the sources attribute it, the convergence conditions they state, how the inverse is regularized and how setups with more responses than drives are handled, what iterative learning control theory adds, methods that correct during the play, multi-axis tables outside automotive testing, and what controller makers say they offer. Each source is described as far as it was read. The iteration is printed and tested on a two-actuator hydraulic test machine, and described with tests on a six-actuator hydraulic table; an update during the play is printed and tested on four electrodynamic shakers. In the sources found in open indexes (no subscription index was searched), nothing treats many responses on one flexible structure with hard bounds on the drives, regularizes the frequency-domain iteration between plays with several shakers, tests that iteration on a structure that changes with level, or compares band and regularization choices for it. Iterative learning control states, for one input, that a model whose phase is wrong by 90 degrees or more cannot be corrected by any smaller gain; the article restates the limit for this test and works out its form with several shakers. Nothing here was run on a shaker.
+ER  - 

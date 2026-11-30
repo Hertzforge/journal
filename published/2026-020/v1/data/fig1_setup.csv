@@ -1,0 +1,17 @@
+panel,item,x,y,label
+a,structure,0.6,2.2,flexible structure
+a,structure_end,7.4,2.75,
+a,shaker_v,1.4,0.0,shaker 1
+a,shaker_v,4.0,0.0,shaker 2
+a,shaker_v,6.6,0.0,shaker 3
+a,control,0.9,2.75,c1
+a,control,2.2,2.75,c2
+a,control,3.4,2.75,c3
+a,control,4.6,2.75,c4
+a,control,5.8,2.75,c5
+a,control,7.1,2.75,c6
+b,step,1,0,Identify: play independent random drives at low level; fit the measured frequency response H on each line
+b,step,2,0,Invert: Z = a regularized inverse of H on each line
+b,step,3,0,"First drive: D0 = Z R (R the reference records, transformed to lines)"
+b,step,4,0,Play the whole record; record the control responses Y_k
+b,step,5,0,Correct: D(k+1) = D_k + g Z (R - Y_k); play again
