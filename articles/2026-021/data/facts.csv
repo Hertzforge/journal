@@ -1,0 +1,89 @@
+key,value,label
+arch,arm64,the study machine's architecture
+cores,18,the study machine's cores
+memory_gib,64,"the study machine's memory, GiB"
+seed_dropped,118,the held-back seed the generator could not make
+seed_replacement,120,the seed made in its place
+audit_structures,230,held-back structures in the audit batch
+audit_runs,6900,runs in the audit batch
+jobs,11400,jobs in the study's job list
+a1_runs,3000,runs of the linear tier rerun under Amendment 1
+a1_median_lo_a,4.2,"relative response difference before Amendment 1, median over the band, percent, low end"
+a1_median_lo_b,5.0,"relative response difference before Amendment 1, median over the band, percent, high end"
+a1_max_a,16,"relative response difference before Amendment 1, maximum near 2 kHz, percent, low end"
+a1_max_b,19,"relative response difference before Amendment 1, maximum near 2 kHz, percent, high end"
+a1_sha_twr_scorer.py,b725dbd60069f6cdcec8fa300943df62988a470fbd2ec0abffc14dde735544c2,SHA-256 of twr/twr_scorer.py in the second frozen copy
+a1_sha_twr_model.py,f784a61f88ec5a00bfb4e998065eca3bbf7a1ce21a3b9a5ad135f3c43d98bfc9,SHA-256 of twr/twr_model.py in the second frozen copy
+a1_code_hash,ff31b211dc8c1f8f81ab52be46c15667b285423bfd715a72eb9fc153586607a9,the batch's code hash in the second frozen copy
+runner_sha256,bd9bc7feed5aae8ff289642e787f1a9a2309c07969fe188944c91190f45e747c,SHA-256 of the runner binary the study ran
+suite_commit_first,72b887a3cc19a79a61aed3e5340b29f13641fe17,the suite's commit the study first ran
+runner_commit,6eea718640db86ab35b098a33c97518d41a16cf8,the Hertzforge commit the runner was built from
+suite_commit_a1,bb199c00eac40693d51e11b41908c16eee2202e2,the suite's commit of Amendment 1
+audit_jobs_sha256,fdb628876928fc0163f0748242b3d39c7031e42a727b8702c31dcd11604cdcd3,SHA-256 of the audit batch's job list
+rule_commit,700312e,the suite's commit of the claims rule
+agree1_first60_same,57,the first agreement's first 60 cases: the same outcome class
+agree1_first60_cases,60,the first agreement's first 60 cases: cases
+agree1_first60_pct,95.0,the first agreement's first 60 cases: percent the same
+agree1_first60_db,0.261,"the first agreement's first 60 cases: median absolute error difference, dB"
+agree2_first_same,119,the second agreement's first reading of comparison (b): the same outcome class
+agree2_first_pct,99.2,the second agreement's first reading of comparison (b): percent the same
+agree2_first_db,0.001,"the second agreement's first reading of comparison (b): median absolute error difference, dB"
+agree2_first_readings,110,the second agreement's first reading of comparison (b): cases with readings
+agree2_first_both,109,the second agreement's first reading of comparison (b): cases with readings on both sides
+agree2_fixes,2,the loop fixes between the second agreement's two readings
+agree2_fix_commits,ab7dfca 2b89db1,their commits in the suite
+rs_claims,95,the follow-up split analysis of the claims that do not hold: claims read
+rs_class_a,34,the follow-up split analysis of the claims that do not hold: class (a)
+rs_class_b,3,the follow-up split analysis of the claims that do not hold: class (b)
+rs_class_c,58,the follow-up split analysis of the claims that do not hold: class (c)
+rs_exposure_3db_a,30,the follow-up split analysis of the claims that do not hold: class (a) on exposure_3db
+rs_exposure_3db_b,3,the follow-up split analysis of the claims that do not hold: class (b) on exposure_3db
+rs_exposure_3db_c,16,the follow-up split analysis of the claims that do not hold: class (c) on exposure_3db
+rs_exposure_db_a,3,the follow-up split analysis of the claims that do not hold: class (a) on exposure_db
+rs_exposure_db_b,0,the follow-up split analysis of the claims that do not hold: class (b) on exposure_db
+rs_exposure_db_c,19,the follow-up split analysis of the claims that do not hold: class (c) on exposure_db
+rs_ends_10pct_a,1,the follow-up split analysis of the claims that do not hold: class (a) on ends_10pct
+rs_ends_10pct_b,0,the follow-up split analysis of the claims that do not hold: class (b) on ends_10pct
+rs_ends_10pct_c,19,the follow-up split analysis of the claims that do not hold: class (c) on ends_10pct
+rs_ends_5pct_a,0,the follow-up split analysis of the claims that do not hold: class (a) on ends_5pct
+rs_ends_5pct_b,0,the follow-up split analysis of the claims that do not hold: class (b) on ends_5pct
+rs_ends_5pct_c,4,the follow-up split analysis of the claims that do not hold: class (c) on ends_5pct
+rs_c_zero_db,56,the follow-up split analysis of the claims that do not hold: class (c) where the 0 dB group changes side
+rs_nine_claims,T00009 T00021 T00025 T00062 T00074 T00078 T00124 T00136 T00140,"the nine 12 x 12 linear Field exposure levels that do not hold, in the order read"
+rs_nine_T00009_study_full,12,claim T00009: study structures whose run reached 0 dB
+rs_nine_T00009_study_of,20,claim T00009: study structures
+rs_nine_T00009_audit_full,4,claim T00009: held-back structures whose run reached 0 dB
+rs_nine_T00009_audit_of,10,claim T00009: held-back structures
+rs_nine_T00021_study_full,12,claim T00021: study structures whose run reached 0 dB
+rs_nine_T00021_study_of,20,claim T00021: study structures
+rs_nine_T00021_audit_full,4,claim T00021: held-back structures whose run reached 0 dB
+rs_nine_T00021_audit_of,10,claim T00021: held-back structures
+rs_nine_T00025_study_full,12,claim T00025: study structures whose run reached 0 dB
+rs_nine_T00025_study_of,20,claim T00025: study structures
+rs_nine_T00025_audit_full,4,claim T00025: held-back structures whose run reached 0 dB
+rs_nine_T00025_audit_of,10,claim T00025: held-back structures
+rs_nine_T00062_study_full,13,claim T00062: study structures whose run reached 0 dB
+rs_nine_T00062_study_of,20,claim T00062: study structures
+rs_nine_T00062_audit_full,4,claim T00062: held-back structures whose run reached 0 dB
+rs_nine_T00062_audit_of,10,claim T00062: held-back structures
+rs_nine_T00074_study_full,13,claim T00074: study structures whose run reached 0 dB
+rs_nine_T00074_study_of,20,claim T00074: study structures
+rs_nine_T00074_audit_full,4,claim T00074: held-back structures whose run reached 0 dB
+rs_nine_T00074_audit_of,10,claim T00074: held-back structures
+rs_nine_T00078_study_full,13,claim T00078: study structures whose run reached 0 dB
+rs_nine_T00078_study_of,20,claim T00078: study structures
+rs_nine_T00078_audit_full,4,claim T00078: held-back structures whose run reached 0 dB
+rs_nine_T00078_audit_of,10,claim T00078: held-back structures
+rs_nine_T00124_study_full,12,claim T00124: study structures whose run reached 0 dB
+rs_nine_T00124_study_of,20,claim T00124: study structures
+rs_nine_T00124_audit_full,4,claim T00124: held-back structures whose run reached 0 dB
+rs_nine_T00124_audit_of,10,claim T00124: held-back structures
+rs_nine_T00136_study_full,12,claim T00136: study structures whose run reached 0 dB
+rs_nine_T00136_study_of,20,claim T00136: study structures
+rs_nine_T00136_audit_full,4,claim T00136: held-back structures whose run reached 0 dB
+rs_nine_T00136_audit_of,10,claim T00136: held-back structures
+rs_nine_T00140_study_full,11,claim T00140: study structures whose run reached 0 dB
+rs_nine_T00140_study_of,20,claim T00140: study structures
+rs_nine_T00140_audit_full,4,claim T00140: held-back structures whose run reached 0 dB
+rs_nine_T00140_audit_of,10,claim T00140: held-back structures
+audit_variant_effects_not_made,13,effect claims the rule would give if read variant against variant (not made)

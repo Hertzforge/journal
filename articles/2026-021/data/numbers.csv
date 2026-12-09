@@ -1,0 +1,1418 @@
+key,value,text,source
+claims_sha256,b5281990dfd74c620dcf89ddfaf000ff7bae3be2609bdb7bf4153abbf4209909,b5281990dfd74c620dcf89ddfaf000ff7bae3be2609bdb7bf4153abbf4209909,claims.json
+readings_sha256,f759a6a2a7ed491356ad5241de10c5d1bc2f874f753f5b8ebdfdb9be4a996e80,f759a6a2a7ed491356ad5241de10c5d1bc2f874f753f5b8ebdfdb9be4a996e80,claims.json
+rule_sha256,8c7aa6f91ff40627a578af4f89eb94b8bfb39025b94f3000912001254903e06b,8c7aa6f91ff40627a578af4f89eb94b8bfb39025b94f3000912001254903e06b,claims.json
+claims_total,5155,"5,155",claims.json
+claims_effect,83,83,claims.json
+claims_level,2760,"2,760",claims.json
+claims_pair,2312,"2,312",claims.json
+claims_runs,11400,"11,400",claims.json
+threshold_ends,0.05,0.05,claims.json
+threshold_error_db,0.2,0.2,claims.json
+threshold_exposure_db,0.2,0.2,claims.json
+threshold_plays,2.0,2,claims.json
+line_drive_headroom_6db,6.0,6,claims.json
+line_ends_10pct,10.0,10,claims.json
+line_ends_5pct,5.0,5,claims.json
+line_exposure_3db,3.0,3,claims.json
+verdicts_sha256,aa80f164f35d3b964410888474d0d2ac3f15634b72e1c733b2c5a4fb51680eca,aa80f164f35d3b964410888474d0d2ac3f15634b72e1c733b2c5a4fb51680eca,the auditor's verdicts
+verdict_effect_holds,82,82,the auditor's verdicts
+verdict_effect_holds_pct,0.9879518072289156,98.8,the auditor's verdicts
+verdict_effect_weaker,1,1,the auditor's verdicts
+verdict_effect_weaker_pct,0.012048192771084338,1.2,the auditor's verdicts
+verdict_effect_does_not_hold,0,0,the auditor's verdicts
+verdict_effect_does_not_hold_pct,0.0,0.0,the auditor's verdicts
+verdict_effect_total,83,83,the auditor's verdicts
+verdict_level_holds,2300,"2,300",the auditor's verdicts
+verdict_level_holds_pct,0.8333333333333334,83.3,the auditor's verdicts
+verdict_level_weaker,381,381,the auditor's verdicts
+verdict_level_weaker_pct,0.13804347826086957,13.8,the auditor's verdicts
+verdict_level_does_not_hold,79,79,the auditor's verdicts
+verdict_level_does_not_hold_pct,0.0286231884057971,2.9,the auditor's verdicts
+verdict_level_total,2760,"2,760",the auditor's verdicts
+verdict_pair_holds,1918,"1,918",the auditor's verdicts
+verdict_pair_holds_pct,0.8295847750865052,83.0,the auditor's verdicts
+verdict_pair_weaker,350,350,the auditor's verdicts
+verdict_pair_weaker_pct,0.1513840830449827,15.1,the auditor's verdicts
+verdict_pair_does_not_hold,44,44,the auditor's verdicts
+verdict_pair_does_not_hold_pct,0.01903114186851211,1.9,the auditor's verdicts
+verdict_pair_total,2312,"2,312",the auditor's verdicts
+verdict_all_holds,4300,"4,300",the auditor's verdicts
+verdict_all_holds_pct,0.8341416100872939,83.4,the auditor's verdicts
+verdict_all_weaker,732,732,the auditor's verdicts
+verdict_all_weaker_pct,0.1419980601357905,14.2,the auditor's verdicts
+verdict_all_does_not_hold,123,123,the auditor's verdicts
+verdict_all_does_not_hold_pct,0.023860329776915615,2.4,the auditor's verdicts
+verdict_all_total,5155,"5,155",the auditor's verdicts
+verdict_paper_suite_total,83,83,the auditor's verdicts
+verdict_paper_laws_total,5072,"5,072",the auditor's verdicts
+effects_error_db,80,80,data/effects.csv
+effects_exposure_db,3,3,data/effects.csv
+effects_side_higher,83,83,data/effects.csv
+effects_side_lower,0,0,data/effects.csv
+effect_laws,5,5,data/effects.csv
+effect_units_100,100,100,data/effects.csv
+effect_audit_units_50,50,50,data/effects.csv
+effects_realistic_linear,20,20,data/effects.csv
+effects_strong_realistic,31,31,data/effects.csv
+effects_strong_linear,32,32,data/effects.csv
+effects_frame_12x3,15,15,data/effects.csv
+effects_frame_12x6,16,16,data/effects.csv
+effects_frame_24x12,20,20,data/effects.csv
+effects_frame_6x6,17,17,data/effects.csv
+effects_frame_12x12,15,15,data/effects.csv
+effects_ref_own,39,39,data/effects.csv
+effects_ref_field,44,44,data/effects.csv
+err_realistic_linear_n,20,20,data/effects.csv
+err_realistic_linear_study_min,1.287082,1.29,data/effects.csv
+err_realistic_linear_study_max,4.903154,4.90,data/effects.csv
+err_realistic_linear_study_med,2.452496,2.45,data/effects.csv
+err_realistic_linear_audit_min,0.7225096908575992,0.72,data/effects.csv
+err_realistic_linear_audit_max,4.572048010251912,4.57,data/effects.csv
+err_realistic_linear_audit_med,2.1126701111893285,2.11,data/effects.csv
+err_strong_realistic_n,30,30,data/effects.csv
+err_strong_realistic_study_min,1.358304,1.36,data/effects.csv
+err_strong_realistic_study_max,7.690737,7.69,data/effects.csv
+err_strong_realistic_study_med,4.029363,4.03,data/effects.csv
+err_strong_realistic_audit_min,0.8020254987905773,0.80,data/effects.csv
+err_strong_realistic_audit_max,7.046777028248965,7.05,data/effects.csv
+err_strong_realistic_audit_med,3.1887878344271883,3.19,data/effects.csv
+err_strong_linear_n,30,30,data/effects.csv
+err_strong_linear_study_min,3.75144,3.75,data/effects.csv
+err_strong_linear_study_max,10.779168,10.78,data/effects.csv
+err_strong_linear_study_med,7.423083500000001,7.42,data/effects.csv
+err_strong_linear_audit_min,2.5213294963642383,2.52,data/effects.csv
+err_strong_linear_audit_max,10.329842376568235,10.33,data/effects.csv
+err_strong_linear_audit_med,5.502360421627204,5.50,data/effects.csv
+T05073_study_median,1.962789,1.96,data/effects.csv
+T05073_study_q1,1.180131,1.18,data/effects.csv
+T05073_study_q3,3.225703,3.23,data/effects.csv
+T05073_audit_median,1.6812212291049207,1.68,data/effects.csv
+T05073_study_higher,80,80,data/effects.csv
+T05073_study_lower,5,5,data/effects.csv
+T05074_study_median,1.743394,1.74,data/effects.csv
+T05074_study_q1,0.918622,0.92,data/effects.csv
+T05074_study_q3,3.082628,3.08,data/effects.csv
+T05074_audit_median,1.025819480807094,1.03,data/effects.csv
+T05074_study_higher,78,78,data/effects.csv
+T05074_study_lower,6,6,data/effects.csv
+T05075_study_median,4.324067,4.32,data/effects.csv
+T05075_study_q1,2.280332,2.28,data/effects.csv
+T05075_study_q3,6.087117,6.09,data/effects.csv
+T05075_audit_median,3.270559035869745,3.27,data/effects.csv
+T05075_study_higher,83,83,data/effects.csv
+T05075_study_lower,1,1,data/effects.csv
+T05076_study_median,6.405525,6.41,data/effects.csv
+T05076_study_q1,1.379159,1.38,data/effects.csv
+T05076_study_q3,13.065239,13.07,data/effects.csv
+T05076_audit_median,3.1773826593335386,3.18,data/effects.csv
+T05076_study_higher,75,75,data/effects.csv
+T05076_study_lower,1,1,data/effects.csv
+T05077_study_median,7.575224,7.58,data/effects.csv
+T05077_study_q1,3.036291,3.04,data/effects.csv
+T05077_study_q3,13.810609,13.81,data/effects.csv
+T05077_audit_median,2.864197664347909,2.86,data/effects.csv
+T05077_study_higher,77,77,data/effects.csv
+T05077_study_lower,5,5,data/effects.csv
+T05078_study_median,1.857843,1.86,data/effects.csv
+T05078_study_q1,1.001022,1.00,data/effects.csv
+T05078_study_q3,3.199057,3.20,data/effects.csv
+T05078_audit_median,1.7646320472048345,1.76,data/effects.csv
+T05078_study_higher,84,84,data/effects.csv
+T05078_study_lower,2,2,data/effects.csv
+T05079_study_median,1.899578,1.90,data/effects.csv
+T05079_study_q1,0.932091,0.93,data/effects.csv
+T05079_study_q3,3.566832,3.57,data/effects.csv
+T05079_audit_median,0.9772069224513302,0.98,data/effects.csv
+T05079_study_higher,76,76,data/effects.csv
+T05079_study_lower,6,6,data/effects.csv
+T05080_study_median,4.48095,4.48,data/effects.csv
+T05080_study_q1,2.364086,2.36,data/effects.csv
+T05080_study_q3,6.882801,6.88,data/effects.csv
+T05080_audit_median,2.9334259062162715,2.93,data/effects.csv
+T05080_study_higher,81,81,data/effects.csv
+T05080_study_lower,2,2,data/effects.csv
+T05081_study_median,7.054252,7.05,data/effects.csv
+T05081_study_q1,1.244529,1.24,data/effects.csv
+T05081_study_q3,12.802783,12.80,data/effects.csv
+T05081_audit_median,2.9795187467641995,2.98,data/effects.csv
+T05081_study_higher,76,76,data/effects.csv
+T05081_study_lower,5,5,data/effects.csv
+T05082_study_median,6.071346,6.07,data/effects.csv
+T05082_study_q1,2.731673,2.73,data/effects.csv
+T05082_study_q3,12.639969,12.64,data/effects.csv
+T05082_audit_median,3.099581839891135,3.10,data/effects.csv
+T05082_study_higher,74,74,data/effects.csv
+T05082_study_lower,8,8,data/effects.csv
+T05083_study_median,1.807227,1.81,data/effects.csv
+T05083_study_q1,0.683244,0.68,data/effects.csv
+T05083_study_q3,2.941741,2.94,data/effects.csv
+T05083_audit_median,1.4341990209999125,1.43,data/effects.csv
+T05083_study_higher,80,80,data/effects.csv
+T05083_study_lower,6,6,data/effects.csv
+T05084_study_median,1.358304,1.36,data/effects.csv
+T05084_study_q1,0.677411,0.68,data/effects.csv
+T05084_study_q3,2.506436,2.51,data/effects.csv
+T05084_audit_median,0.8020254987905773,0.80,data/effects.csv
+T05084_study_higher,78,78,data/effects.csv
+T05084_study_lower,7,7,data/effects.csv
+T05085_study_median,3.75144,3.75,data/effects.csv
+T05085_study_q1,1.762506,1.76,data/effects.csv
+T05085_study_q3,5.112664,5.11,data/effects.csv
+T05085_audit_median,2.5213294963642383,2.52,data/effects.csv
+T05085_study_higher,82,82,data/effects.csv
+T05085_study_lower,4,4,data/effects.csv
+T05086_study_median,7.269169,7.27,data/effects.csv
+T05086_study_q1,0.797005,0.80,data/effects.csv
+T05086_study_q3,12.303474,12.30,data/effects.csv
+T05086_audit_median,5.216509732335043,5.22,data/effects.csv
+T05086_study_higher,76,76,data/effects.csv
+T05086_study_lower,9,9,data/effects.csv
+T05087_study_median,9.964677,9.96,data/effects.csv
+T05087_study_q1,2.513713,2.51,data/effects.csv
+T05087_study_q3,12.727391,12.73,data/effects.csv
+T05087_audit_median,5.653628085827981,5.65,data/effects.csv
+T05087_study_higher,83,83,data/effects.csv
+T05087_study_lower,6,6,data/effects.csv
+T05088_study_median,4.279959,4.28,data/effects.csv
+T05088_study_q1,0.553821,0.55,data/effects.csv
+T05088_study_q3,10.142823,10.14,data/effects.csv
+T05088_audit_median,2.6573106817019667,2.66,data/effects.csv
+T05088_study_higher,80,80,data/effects.csv
+T05088_study_lower,13,13,data/effects.csv
+T05089_study_median,3.162206,3.16,data/effects.csv
+T05089_study_q1,0.599132,0.60,data/effects.csv
+T05089_study_q3,5.125732,5.13,data/effects.csv
+T05089_audit_median,3.246679625335746,3.25,data/effects.csv
+T05089_study_higher,81,81,data/effects.csv
+T05089_study_lower,8,8,data/effects.csv
+T05090_study_median,7.689513,7.69,data/effects.csv
+T05090_study_q1,1.510113,1.51,data/effects.csv
+T05090_study_q3,14.252037,14.25,data/effects.csv
+T05090_audit_median,5.615413630605762,5.62,data/effects.csv
+T05090_study_higher,85,85,data/effects.csv
+T05090_study_lower,7,7,data/effects.csv
+T05091_study_median,6.116255,6.12,data/effects.csv
+T05091_study_q1,2.580439,2.58,data/effects.csv
+T05091_study_q3,9.076414,9.08,data/effects.csv
+T05091_audit_median,5.046597732244894,5.05,data/effects.csv
+T05091_study_higher,90,90,data/effects.csv
+T05091_study_lower,9,9,data/effects.csv
+T05092_study_median,7.306586,7.31,data/effects.csv
+T05092_study_q1,3.156622,3.16,data/effects.csv
+T05092_study_q3,14.77496,14.77,data/effects.csv
+T05092_audit_median,10.329842376568235,10.33,data/effects.csv
+T05092_study_higher,83,83,data/effects.csv
+T05092_study_lower,15,15,data/effects.csv
+T05093_study_median,4.903154,4.90,data/effects.csv
+T05093_study_q1,0.666368,0.67,data/effects.csv
+T05093_study_q3,10.404633,10.40,data/effects.csv
+T05093_audit_median,4.246673488191179,4.25,data/effects.csv
+T05093_study_higher,83,83,data/effects.csv
+T05093_study_lower,11,11,data/effects.csv
+T05094_study_median,3.625403,3.63,data/effects.csv
+T05094_study_q1,0.59511,0.60,data/effects.csv
+T05094_study_q3,5.571247,5.57,data/effects.csv
+T05094_audit_median,3.0442189305103913,3.04,data/effects.csv
+T05094_study_higher,83,83,data/effects.csv
+T05094_study_lower,11,11,data/effects.csv
+T05095_study_median,9.390473,9.39,data/effects.csv
+T05095_study_q1,1.646995,1.65,data/effects.csv
+T05095_study_q3,15.114343,15.11,data/effects.csv
+T05095_audit_median,5.8962794471614846,5.90,data/effects.csv
+T05095_study_higher,89,89,data/effects.csv
+T05095_study_lower,5,5,data/effects.csv
+T05096_study_median,5.669645,5.67,data/effects.csv
+T05096_study_q1,2.599141,2.60,data/effects.csv
+T05096_study_q3,9.199734,9.20,data/effects.csv
+T05096_audit_median,4.552691908767766,4.55,data/effects.csv
+T05096_study_higher,89,89,data/effects.csv
+T05096_study_lower,9,9,data/effects.csv
+T05097_study_median,8.026752,8.03,data/effects.csv
+T05097_study_q1,2.889771,2.89,data/effects.csv
+T05097_study_q3,14.435508,14.44,data/effects.csv
+T05097_audit_median,8.436760708654882,8.44,data/effects.csv
+T05097_study_higher,83,83,data/effects.csv
+T05097_study_lower,14,14,data/effects.csv
+T05098_study_median,2.466946,2.47,data/effects.csv
+T05098_study_q1,0.322221,0.32,data/effects.csv
+T05098_study_q3,8.391617,8.39,data/effects.csv
+T05098_audit_median,2.090002567800779,2.09,data/effects.csv
+T05098_study_higher,75,75,data/effects.csv
+T05098_study_lower,15,15,data/effects.csv
+T05099_study_median,3.423152,3.42,data/effects.csv
+T05099_study_q1,0.664511,0.66,data/effects.csv
+T05099_study_q3,5.426878,5.43,data/effects.csv
+T05099_audit_median,3.200193009520838,3.20,data/effects.csv
+T05099_study_higher,81,81,data/effects.csv
+T05099_study_lower,11,11,data/effects.csv
+T05100_study_median,6.007475,6.01,data/effects.csv
+T05100_study_q1,0.901425,0.90,data/effects.csv
+T05100_study_q3,13.882336,13.88,data/effects.csv
+T05100_audit_median,5.313615498340546,5.31,data/effects.csv
+T05100_study_higher,78,78,data/effects.csv
+T05100_study_lower,16,16,data/effects.csv
+T05101_study_median,5.972744,5.97,data/effects.csv
+T05101_study_q1,2.295413,2.30,data/effects.csv
+T05101_study_q3,10.186936,10.19,data/effects.csv
+T05101_audit_median,6.166055007763777,6.17,data/effects.csv
+T05101_study_higher,89,89,data/effects.csv
+T05101_study_lower,10,10,data/effects.csv
+T05102_study_median,6.817356,6.82,data/effects.csv
+T05102_study_q1,3.210318,3.21,data/effects.csv
+T05102_study_q3,14.683649,14.68,data/effects.csv
+T05102_audit_median,9.684785707435886,9.68,data/effects.csv
+T05102_study_higher,87,87,data/effects.csv
+T05102_study_lower,11,11,data/effects.csv
+T05103_study_median,4.311865,4.31,data/effects.csv
+T05103_study_q1,0.928517,0.93,data/effects.csv
+T05103_study_q3,8.875404,8.88,data/effects.csv
+T05103_audit_median,3.649682653529581,3.65,data/effects.csv
+T05103_study_higher,86,86,data/effects.csv
+T05103_study_lower,11,11,data/effects.csv
+T05104_study_median,3.322612,3.32,data/effects.csv
+T05104_study_q1,0.743944,0.74,data/effects.csv
+T05104_study_q3,5.932502,5.93,data/effects.csv
+T05104_audit_median,3.696301081827558,3.70,data/effects.csv
+T05104_study_higher,84,84,data/effects.csv
+T05104_study_lower,8,8,data/effects.csv
+T05105_study_median,8.33968,8.34,data/effects.csv
+T05105_study_q1,1.95018,1.95,data/effects.csv
+T05105_study_q3,14.622512,14.62,data/effects.csv
+T05105_audit_median,5.466898361054923,5.47,data/effects.csv
+T05105_study_higher,86,86,data/effects.csv
+T05105_study_lower,8,8,data/effects.csv
+T05106_study_median,6.385522,6.39,data/effects.csv
+T05106_study_q1,1.288315,1.29,data/effects.csv
+T05106_study_q3,10.158889,10.16,data/effects.csv
+T05106_audit_median,7.046777028248965,7.05,data/effects.csv
+T05106_study_higher,84,84,data/effects.csv
+T05106_study_lower,8,8,data/effects.csv
+T05107_study_median,7.823889,7.82,data/effects.csv
+T05107_study_q1,2.61168,2.61,data/effects.csv
+T05107_study_q3,13.208418,13.21,data/effects.csv
+T05107_audit_median,6.623210908035279,6.62,data/effects.csv
+T05107_study_higher,83,83,data/effects.csv
+T05107_study_lower,11,11,data/effects.csv
+T05108_study_median,4.803612,4.80,data/effects.csv
+T05108_study_q1,1.062308,1.06,data/effects.csv
+T05108_study_q3,9.378299,9.38,data/effects.csv
+T05108_audit_median,4.572048010251912,4.57,data/effects.csv
+T05108_study_higher,86,86,data/effects.csv
+T05108_study_lower,9,9,data/effects.csv
+T05109_study_median,3.302892,3.30,data/effects.csv
+T05109_study_q1,0.788017,0.79,data/effects.csv
+T05109_study_q3,5.959327,5.96,data/effects.csv
+T05109_audit_median,2.8433533474591286,2.84,data/effects.csv
+T05109_study_higher,83,83,data/effects.csv
+T05109_study_lower,9,9,data/effects.csv
+T05110_study_median,9.13163,9.13,data/effects.csv
+T05110_study_q1,2.209072,2.21,data/effects.csv
+T05110_study_q3,15.399433,15.40,data/effects.csv
+T05110_audit_median,6.656276802187982,6.66,data/effects.csv
+T05110_study_higher,91,91,data/effects.csv
+T05110_study_lower,4,4,data/effects.csv
+T05111_study_median,5.656376,5.66,data/effects.csv
+T05111_study_q1,1.411554,1.41,data/effects.csv
+T05111_study_q3,9.93999,9.94,data/effects.csv
+T05111_audit_median,5.820711642963646,5.82,data/effects.csv
+T05111_study_higher,85,85,data/effects.csv
+T05111_study_lower,8,8,data/effects.csv
+T05112_study_median,7.382817,7.38,data/effects.csv
+T05112_study_q1,2.808336,2.81,data/effects.csv
+T05112_study_q3,14.560199,14.56,data/effects.csv
+T05112_audit_median,6.69692008567495,6.70,data/effects.csv
+T05112_study_higher,87,87,data/effects.csv
+T05112_study_lower,7,7,data/effects.csv
+T05113_study_median,4.214755,4.21,data/effects.csv
+T05113_study_q1,0.788559,0.79,data/effects.csv
+T05113_study_q3,9.329191,9.33,data/effects.csv
+T05113_audit_median,1.4369329821838406,1.44,data/effects.csv
+T05113_study_higher,86,86,data/effects.csv
+T05113_study_lower,6,6,data/effects.csv
+T05114_study_median,3.034346,3.03,data/effects.csv
+T05114_study_q1,0.43063,0.43,data/effects.csv
+T05114_study_q3,5.115768,5.12,data/effects.csv
+T05114_audit_median,3.821795194453216,3.82,data/effects.csv
+T05114_study_higher,76,76,data/effects.csv
+T05114_study_lower,13,13,data/effects.csv
+T05115_study_median,8.459287,8.46,data/effects.csv
+T05115_study_q1,1.707872,1.71,data/effects.csv
+T05115_study_q3,14.630371,14.63,data/effects.csv
+T05115_audit_median,5.14891775547378,5.15,data/effects.csv
+T05115_study_higher,84,84,data/effects.csv
+T05115_study_lower,8,8,data/effects.csv
+T05116_study_median,2.139975,2.14,data/effects.csv
+T05116_study_q1,0.719103,0.72,data/effects.csv
+T05116_study_q3,4.232365,4.23,data/effects.csv
+T05116_audit_median,1.4567443004994551,1.46,data/effects.csv
+T05116_study_higher,77,77,data/effects.csv
+T05116_study_lower,20,20,data/effects.csv
+T05117_study_median,7.690737,7.69,data/effects.csv
+T05117_study_q1,1.003685,1.00,data/effects.csv
+T05117_study_q3,11.092534,11.09,data/effects.csv
+T05117_audit_median,5.678683585202862,5.68,data/effects.csv
+T05117_study_higher,86,86,data/effects.csv
+T05117_study_lower,7,7,data/effects.csv
+T05118_study_median,10.779168,10.78,data/effects.csv
+T05118_study_q1,2.640755,2.64,data/effects.csv
+T05118_study_q3,15.008481,15.01,data/effects.csv
+T05118_audit_median,8.243341318506594,8.24,data/effects.csv
+T05118_study_higher,86,86,data/effects.csv
+T05118_study_lower,9,9,data/effects.csv
+T05119_study_median,2.632484,2.63,data/effects.csv
+T05119_study_q1,0.857361,0.86,data/effects.csv
+T05119_study_q3,6.159226,6.16,data/effects.csv
+T05119_audit_median,3.2289692762183364,3.23,data/effects.csv
+T05119_study_higher,73,73,data/effects.csv
+T05119_study_lower,3,3,data/effects.csv
+T05120_study_median,4.128146,4.13,data/effects.csv
+T05120_study_q1,0.726886,0.73,data/effects.csv
+T05120_study_q3,7.011151,7.01,data/effects.csv
+T05120_audit_median,1.3104992855709412,1.31,data/effects.csv
+T05120_study_higher,67,67,data/effects.csv
+T05120_study_lower,6,6,data/effects.csv
+T05121_study_median,7.72968,7.73,data/effects.csv
+T05121_study_q1,1.781558,1.78,data/effects.csv
+T05121_study_q3,12.957115,12.96,data/effects.csv
+T05121_audit_median,5.7943111721239635,5.79,data/effects.csv
+T05121_study_higher,75,75,data/effects.csv
+T05121_study_lower,0,0,data/effects.csv
+T05122_study_median,1.329832,1.33,data/effects.csv
+T05122_study_q1,0.537723,0.54,data/effects.csv
+T05122_study_q3,3.447766,3.45,data/effects.csv
+T05122_audit_median,1.2221630980665754,1.22,data/effects.csv
+T05122_study_higher,66,66,data/effects.csv
+T05122_study_lower,15,15,data/effects.csv
+T05123_study_median,4.177725,4.18,data/effects.csv
+T05123_study_q1,1.187671,1.19,data/effects.csv
+T05123_study_q3,9.617769,9.62,data/effects.csv
+T05123_audit_median,3.6448623593448914,3.64,data/effects.csv
+T05123_study_higher,75,75,data/effects.csv
+T05123_study_lower,5,5,data/effects.csv
+T05124_study_median,6.554201,6.55,data/effects.csv
+T05124_study_q1,2.131527,2.13,data/effects.csv
+T05124_study_q3,13.008678,13.01,data/effects.csv
+T05124_audit_median,6.543938583726554,6.54,data/effects.csv
+T05124_study_higher,77,77,data/effects.csv
+T05124_study_lower,4,4,data/effects.csv
+T05125_study_median,1.004239,1.00,data/effects.csv
+T05125_study_q1,0.193997,0.19,data/effects.csv
+T05125_study_q3,1.833871,1.83,data/effects.csv
+T05125_audit_median,0.957905909,0.96,data/effects.csv
+T05125_study_higher,62,62,data/effects.csv
+T05125_study_lower,13,13,data/effects.csv
+T05126_study_median,3.241735,3.24,data/effects.csv
+T05126_study_q1,0.992913,0.99,data/effects.csv
+T05126_study_q3,6.779777,6.78,data/effects.csv
+T05126_audit_median,2.9474394863451625,2.95,data/effects.csv
+T05126_study_higher,79,79,data/effects.csv
+T05126_study_lower,1,1,data/effects.csv
+T05127_study_median,3.93058,3.93,data/effects.csv
+T05127_study_q1,0.649908,0.65,data/effects.csv
+T05127_study_q3,6.851,6.85,data/effects.csv
+T05127_audit_median,1.6055334192693351,1.61,data/effects.csv
+T05127_study_higher,63,63,data/effects.csv
+T05127_study_lower,8,8,data/effects.csv
+T05128_study_median,7.493582,7.49,data/effects.csv
+T05128_study_q1,1.945914,1.95,data/effects.csv
+T05128_study_q3,12.701607,12.70,data/effects.csv
+T05128_audit_median,5.0298745464647645,5.03,data/effects.csv
+T05128_study_higher,79,79,data/effects.csv
+T05128_study_lower,0,0,data/effects.csv
+T05129_study_median,1.566532,1.57,data/effects.csv
+T05129_study_q1,0.496268,0.50,data/effects.csv
+T05129_study_q3,3.956662,3.96,data/effects.csv
+T05129_audit_median,1.432622262699244,1.43,data/effects.csv
+T05129_study_higher,64,64,data/effects.csv
+T05129_study_lower,13,13,data/effects.csv
+T05130_study_median,4.189084,4.19,data/effects.csv
+T05130_study_q1,1.329335,1.33,data/effects.csv
+T05130_study_q3,9.180457,9.18,data/effects.csv
+T05130_audit_median,4.183653901461641,4.18,data/effects.csv
+T05130_study_higher,72,72,data/effects.csv
+T05130_study_lower,5,5,data/effects.csv
+T05131_study_median,6.202245,6.20,data/effects.csv
+T05131_study_q1,2.300225,2.30,data/effects.csv
+T05131_study_q3,12.884926,12.88,data/effects.csv
+T05131_audit_median,4.684150113306482,4.68,data/effects.csv
+T05131_study_higher,75,75,data/effects.csv
+T05131_study_lower,5,5,data/effects.csv
+T05132_study_median,1.958481,1.96,data/effects.csv
+T05132_study_q1,0.705595,0.71,data/effects.csv
+T05132_study_q3,3.996964,4.00,data/effects.csv
+T05132_audit_median,2.135337654577878,2.14,data/effects.csv
+T05132_study_higher,70,70,data/effects.csv
+T05132_study_lower,6,6,data/effects.csv
+T05133_study_median,4.175407,4.18,data/effects.csv
+T05133_study_q1,0.567442,0.57,data/effects.csv
+T05133_study_q3,7.215988,7.22,data/effects.csv
+T05133_audit_median,2.2534813816596007,2.25,data/effects.csv
+T05133_study_higher,68,68,data/effects.csv
+T05133_study_lower,10,10,data/effects.csv
+T05134_study_median,7.46335,7.46,data/effects.csv
+T05134_study_q1,1.205467,1.21,data/effects.csv
+T05134_study_q3,12.417576,12.42,data/effects.csv
+T05134_audit_median,5.154255042633093,5.15,data/effects.csv
+T05134_study_higher,75,75,data/effects.csv
+T05134_study_lower,3,3,data/effects.csv
+T05135_study_median,6.26795,6.27,data/effects.csv
+T05135_study_q1,1.214899,1.21,data/effects.csv
+T05135_study_q3,10.327199,10.33,data/effects.csv
+T05135_audit_median,5.852467022459379,5.85,data/effects.csv
+T05135_study_higher,78,78,data/effects.csv
+T05135_study_lower,5,5,data/effects.csv
+T05136_study_median,1.424092,1.42,data/effects.csv
+T05136_study_q1,0.107117,0.11,data/effects.csv
+T05136_study_q3,3.352726,3.35,data/effects.csv
+T05136_audit_median,1.4552752199999999,1.46,data/effects.csv
+T05136_study_higher,63,63,data/effects.csv
+T05136_study_lower,16,16,data/effects.csv
+T05137_study_median,8.511628,8.51,data/effects.csv
+T05137_study_q1,2.243332,2.24,data/effects.csv
+T05137_study_q3,12.364357,12.36,data/effects.csv
+T05137_audit_median,7.72323771317102,7.72,data/effects.csv
+T05137_study_higher,80,80,data/effects.csv
+T05137_study_lower,4,4,data/effects.csv
+T05138_study_median,1.64277,1.64,data/effects.csv
+T05138_study_q1,0.035721,0.04,data/effects.csv
+T05138_study_q3,4.152491,4.15,data/effects.csv
+T05138_audit_median,2.40074496,2.40,data/effects.csv
+T05138_study_higher,61,61,data/effects.csv
+T05138_study_lower,19,19,data/effects.csv
+T05139_study_median,1.748838,1.75,data/effects.csv
+T05139_study_q1,0.531392,0.53,data/effects.csv
+T05139_study_q3,4.973873,4.97,data/effects.csv
+T05139_audit_median,1.020592977298179,1.02,data/effects.csv
+T05139_study_higher,73,73,data/effects.csv
+T05139_study_lower,16,16,data/effects.csv
+T05140_study_median,2.341816,2.34,data/effects.csv
+T05140_study_q1,0.778093,0.78,data/effects.csv
+T05140_study_q3,6.252551,6.25,data/effects.csv
+T05140_audit_median,1.6912535446117722,1.69,data/effects.csv
+T05140_study_higher,76,76,data/effects.csv
+T05140_study_lower,11,11,data/effects.csv
+T05141_study_median,5.705083,5.71,data/effects.csv
+T05141_study_q1,2.586654,2.59,data/effects.csv
+T05141_study_q3,11.251725,11.25,data/effects.csv
+T05141_audit_median,3.4528200120307773,3.45,data/effects.csv
+T05141_study_higher,86,86,data/effects.csv
+T05141_study_lower,5,5,data/effects.csv
+T05142_study_median,2.947767,2.95,data/effects.csv
+T05142_study_q1,1.270234,1.27,data/effects.csv
+T05142_study_q3,5.449966,5.45,data/effects.csv
+T05142_audit_median,2.844206401168478,2.84,data/effects.csv
+T05142_study_higher,82,82,data/effects.csv
+T05142_study_lower,12,12,data/effects.csv
+T05143_study_median,1.938124,1.94,data/effects.csv
+T05143_study_q1,0.433276,0.43,data/effects.csv
+T05143_study_q3,14.477505,14.48,data/effects.csv
+T05143_audit_median,1.7852896914013385,1.79,data/effects.csv
+T05143_study_higher,72,72,data/effects.csv
+T05143_study_lower,15,15,data/effects.csv
+T05144_study_median,6.955418,6.96,data/effects.csv
+T05144_study_q1,2.348841,2.35,data/effects.csv
+T05144_study_q3,17.702354,17.70,data/effects.csv
+T05144_audit_median,5.537822482199485,5.54,data/effects.csv
+T05144_study_higher,81,81,data/effects.csv
+T05144_study_lower,8,8,data/effects.csv
+T05145_study_median,2.048893,2.05,data/effects.csv
+T05145_study_q1,0.497844,0.50,data/effects.csv
+T05145_study_q3,6.133771,6.13,data/effects.csv
+T05145_audit_median,1.3773890272395697,1.38,data/effects.csv
+T05145_study_higher,75,75,data/effects.csv
+T05145_study_lower,12,12,data/effects.csv
+T05146_study_median,4.679334,4.68,data/effects.csv
+T05146_study_q1,2.218905,2.22,data/effects.csv
+T05146_study_q3,12.627391,12.63,data/effects.csv
+T05146_audit_median,2.834501302705192,2.83,data/effects.csv
+T05146_study_higher,77,77,data/effects.csv
+T05146_study_lower,10,10,data/effects.csv
+T05147_study_median,3.064444,3.06,data/effects.csv
+T05147_study_q1,1.18591,1.19,data/effects.csv
+T05147_study_q3,5.291708,5.29,data/effects.csv
+T05147_audit_median,2.466684086328023,2.47,data/effects.csv
+T05147_study_higher,76,76,data/effects.csv
+T05147_study_lower,15,15,data/effects.csv
+T05148_study_median,1.977703,1.98,data/effects.csv
+T05148_study_q1,0.64016,0.64,data/effects.csv
+T05148_study_q3,12.234743,12.23,data/effects.csv
+T05148_audit_median,2.7844605007871266,2.78,data/effects.csv
+T05148_study_higher,73,73,data/effects.csv
+T05148_study_lower,12,12,data/effects.csv
+T05149_study_median,5.883809,5.88,data/effects.csv
+T05149_study_q1,2.410707,2.41,data/effects.csv
+T05149_study_q3,15.998229,16.00,data/effects.csv
+T05149_audit_median,5.145430251322374,5.15,data/effects.csv
+T05149_study_higher,81,81,data/effects.csv
+T05149_study_lower,6,6,data/effects.csv
+T05150_study_median,1.287082,1.29,data/effects.csv
+T05150_study_q1,0.567358,0.57,data/effects.csv
+T05150_study_q3,5.162463,5.16,data/effects.csv
+T05150_audit_median,0.7225096908575992,0.72,data/effects.csv
+T05150_study_higher,78,78,data/effects.csv
+T05150_study_lower,14,14,data/effects.csv
+T05151_study_median,2.128866,2.13,data/effects.csv
+T05151_study_q1,0.475695,0.48,data/effects.csv
+T05151_study_q3,5.91721,5.92,data/effects.csv
+T05151_audit_median,1.5689069111933343,1.57,data/effects.csv
+T05151_study_higher,80,80,data/effects.csv
+T05151_study_lower,9,9,data/effects.csv
+T05152_study_median,5.376728,5.38,data/effects.csv
+T05152_study_q1,2.084977,2.08,data/effects.csv
+T05152_study_q3,12.727346,12.73,data/effects.csv
+T05152_audit_median,3.7854599675743934,3.79,data/effects.csv
+T05152_study_higher,84,84,data/effects.csv
+T05152_study_lower,5,5,data/effects.csv
+T05153_study_median,2.438046,2.44,data/effects.csv
+T05153_study_q1,0.844227,0.84,data/effects.csv
+T05153_study_q3,5.311175,5.31,data/effects.csv
+T05153_audit_median,2.7593347999472257,2.76,data/effects.csv
+T05153_study_higher,85,85,data/effects.csv
+T05153_study_lower,9,9,data/effects.csv
+T05154_study_median,7.245096,7.25,data/effects.csv
+T05154_study_q1,0.877938,0.88,data/effects.csv
+T05154_study_q3,14.567701,14.57,data/effects.csv
+T05154_audit_median,3.748659737767831,3.75,data/effects.csv
+T05154_study_higher,80,80,data/effects.csv
+T05154_study_lower,11,11,data/effects.csv
+T05155_study_median,10.309569,10.31,data/effects.csv
+T05155_study_q1,2.748843,2.75,data/effects.csv
+T05155_study_q3,18.679128,18.68,data/effects.csv
+T05155_audit_median,7.942545884352837,7.94,data/effects.csv
+T05155_study_higher,85,85,data/effects.csv
+T05155_study_lower,8,8,data/effects.csv
+weaker_id,T05077,T05077,data/effects.csv
+effects_audit_below_study,68,68,data/effects.csv
+effects_below_sign_p,1.5980627310154843e-09,1.6e-09,data/effects.csv
+effects_audit_over_study_median,0.802994174902973,0.80,data/effects.csv
+cells_error_db,90,90,data/effect_cells.csv
+cells_error_db_claimed,80,80,data/effect_cells.csv
+cells_exposure_db,90,90,data/effect_cells.csv
+cells_exposure_db_claimed,3,3,data/effect_cells.csv
+cells_ends,90,90,data/effect_cells.csv
+cells_ends_claimed,0,0,data/effect_cells.csv
+cells_plays,90,90,data/effect_cells.csv
+cells_plays_claimed,0,0,data/effect_cells.csv
+cells_total,360,360,data/effect_cells.csv
+cells_err_realistic_linear,30,30,data/effect_cells.csv
+cells_err_realistic_linear_unclaimed,10,10,data/effect_cells.csv
+cells_err_realistic_linear_unclaimed_own,9,9,data/effect_cells.csv
+cells_err_strong_realistic,30,30,data/effect_cells.csv
+cells_err_strong_realistic_unclaimed,0,0,data/effect_cells.csv
+cells_err_strong_realistic_unclaimed_own,0,0,data/effect_cells.csv
+cells_err_strong_linear,30,30,data/effect_cells.csv
+cells_err_strong_linear_unclaimed,0,0,data/effect_cells.csv
+cells_err_strong_linear_unclaimed_own,0,0,data/effect_cells.csv
+runs_of_record,11400,"11,400",the study's readings file
+structures,380,380,the study's readings file
+seeds_n,20,20,the study's readings file
+structures_12x12,60,60,the study's readings file
+structures_12x6,100,100,the study's readings file
+structures_24x12,60,60,the study's readings file
+structures_12x3,60,60,the study's readings file
+structures_6x6,100,100,the study's readings file
+structures_realistic,100,100,the study's readings file
+structures_realistic_soft,20,20,the study's readings file
+structures_linear,100,100,the study's readings file
+structures_strong_hard,20,20,the study's readings file
+structures_realistic_hard,20,20,the study's readings file
+structures_strong_soft,20,20,the study's readings file
+structures_strong,100,100,the study's readings file
+structures_block_a,300,300,the study's readings file
+structures_block_d,80,80,the study's readings file
+laws_n,5,5,the study's readings file
+runs_per_structure,30,30,the study's readings file
+ends10_linear_own,636,636,the study's readings file
+ends10_linear_own_pct,0.424,42.4,the study's readings file
+ends5_linear_own_pct,0.11333333333333333,11.3,the study's readings file
+runs_linear_own,1500,"1,500",the study's readings file
+ends10_linear_field,219,219,the study's readings file
+ends10_linear_field_pct,0.146,14.6,the study's readings file
+ends5_linear_field_pct,0.017333333333333333,1.7,the study's readings file
+runs_linear_field,1500,"1,500",the study's readings file
+ends10_linear_both,855,855,the study's readings file
+ends10_linear_both_pct,0.285,28.5,the study's readings file
+ends5_linear_both_pct,0.06533333333333333,6.5,the study's readings file
+runs_linear_both,3000,"3,000",the study's readings file
+ends10_realistic_own,527,527,the study's readings file
+ends10_realistic_own_pct,0.35133333333333333,35.1,the study's readings file
+ends5_realistic_own_pct,0.03666666666666667,3.7,the study's readings file
+runs_realistic_own,1500,"1,500",the study's readings file
+ends10_realistic_field,8,8,the study's readings file
+ends10_realistic_field_pct,0.005333333333333333,0.5,the study's readings file
+ends5_realistic_field_pct,0.0,0.0,the study's readings file
+runs_realistic_field,1500,"1,500",the study's readings file
+ends10_realistic_both,535,535,the study's readings file
+ends10_realistic_both_pct,0.17833333333333334,17.8,the study's readings file
+ends5_realistic_both_pct,0.018333333333333333,1.8,the study's readings file
+runs_realistic_both,3000,"3,000",the study's readings file
+ends10_strong_own,108,108,the study's readings file
+ends10_strong_own_pct,0.072,7.2,the study's readings file
+ends5_strong_own_pct,0.0013333333333333333,0.1,the study's readings file
+runs_strong_own,1500,"1,500",the study's readings file
+ends10_strong_field,4,4,the study's readings file
+ends10_strong_field_pct,0.0026666666666666666,0.3,the study's readings file
+ends5_strong_field_pct,0.0,0.0,the study's readings file
+runs_strong_field,1500,"1,500",the study's readings file
+ends10_strong_both,112,112,the study's readings file
+ends10_strong_both_pct,0.037333333333333336,3.7,the study's readings file
+ends5_strong_both_pct,0.0006666666666666666,0.1,the study's readings file
+runs_strong_both,3000,"3,000",the study's readings file
+ends10_realistic_soft_own,112,112,the study's readings file
+ends10_realistic_soft_own_pct,0.37333333333333335,37.3,the study's readings file
+ends5_realistic_soft_own_pct,0.03333333333333333,3.3,the study's readings file
+runs_realistic_soft_own,300,300,the study's readings file
+ends10_realistic_soft_field,0,0,the study's readings file
+ends10_realistic_soft_field_pct,0.0,0.0,the study's readings file
+ends5_realistic_soft_field_pct,0.0,0.0,the study's readings file
+runs_realistic_soft_field,300,300,the study's readings file
+ends10_realistic_soft_both,112,112,the study's readings file
+ends10_realistic_soft_both_pct,0.18666666666666668,18.7,the study's readings file
+ends5_realistic_soft_both_pct,0.016666666666666666,1.7,the study's readings file
+runs_realistic_soft_both,600,600,the study's readings file
+ends10_realistic_hard_own,140,140,the study's readings file
+ends10_realistic_hard_own_pct,0.4666666666666667,46.7,the study's readings file
+ends5_realistic_hard_own_pct,0.13,13.0,the study's readings file
+runs_realistic_hard_own,300,300,the study's readings file
+ends10_realistic_hard_field,31,31,the study's readings file
+ends10_realistic_hard_field_pct,0.10333333333333333,10.3,the study's readings file
+ends5_realistic_hard_field_pct,0.0,0.0,the study's readings file
+runs_realistic_hard_field,300,300,the study's readings file
+ends10_realistic_hard_both,171,171,the study's readings file
+ends10_realistic_hard_both_pct,0.285,28.5,the study's readings file
+ends5_realistic_hard_both_pct,0.065,6.5,the study's readings file
+runs_realistic_hard_both,600,600,the study's readings file
+ends10_strong_soft_own,35,35,the study's readings file
+ends10_strong_soft_own_pct,0.11666666666666667,11.7,the study's readings file
+ends5_strong_soft_own_pct,0.0,0.0,the study's readings file
+runs_strong_soft_own,300,300,the study's readings file
+ends10_strong_soft_field,3,3,the study's readings file
+ends10_strong_soft_field_pct,0.01,1.0,the study's readings file
+ends5_strong_soft_field_pct,0.0,0.0,the study's readings file
+runs_strong_soft_field,300,300,the study's readings file
+ends10_strong_soft_both,38,38,the study's readings file
+ends10_strong_soft_both_pct,0.06333333333333334,6.3,the study's readings file
+ends5_strong_soft_both_pct,0.0,0.0,the study's readings file
+runs_strong_soft_both,600,600,the study's readings file
+ends10_strong_hard_own,147,147,the study's readings file
+ends10_strong_hard_own_pct,0.49,49.0,the study's readings file
+ends5_strong_hard_own_pct,0.17333333333333334,17.3,the study's readings file
+runs_strong_hard_own,300,300,the study's readings file
+ends10_strong_hard_field,46,46,the study's readings file
+ends10_strong_hard_field_pct,0.15333333333333332,15.3,the study's readings file
+ends5_strong_hard_field_pct,0.0,0.0,the study's readings file
+runs_strong_hard_field,300,300,the study's readings file
+ends10_strong_hard_both,193,193,the study's readings file
+ends10_strong_hard_both_pct,0.32166666666666666,32.2,the study's readings file
+ends5_strong_hard_both_pct,0.08666666666666667,8.7,the study's readings file
+runs_strong_hard_both,600,600,the study's readings file
+ends10_all_own,1705,"1,705",the study's readings file
+ends10_all_own_pct,0.29912280701754385,29.9,the study's readings file
+ends5_all_own_pct,0.05754385964912281,5.8,the study's readings file
+runs_all_own,5700,"5,700",the study's readings file
+ends10_all_field,311,311,the study's readings file
+ends10_all_field_pct,0.05456140350877193,5.5,the study's readings file
+ends5_all_field_pct,0.004561403508771929,0.5,the study's readings file
+runs_all_field,5700,"5,700",the study's readings file
+ends10_all_both,2016,"2,016",the study's readings file
+ends10_all_both_pct,0.17684210526315788,17.7,the study's readings file
+ends5_all_both_pct,0.03105263157894737,3.1,the study's readings file
+runs_all_both,11400,"11,400",the study's readings file
+ends10_frame_12x3_own_pct,0.26666666666666666,26.7,the study's readings file
+ends10_frame_12x3_field_pct,0.10111111111111111,10.1,the study's readings file
+ends10_frame_12x6_own_pct,0.28,28.0,the study's readings file
+ends10_frame_12x6_field_pct,0.10666666666666667,10.7,the study's readings file
+ends10_frame_24x12_own_pct,0.26555555555555554,26.6,the study's readings file
+ends10_frame_24x12_field_pct,0.03888888888888889,3.9,the study's readings file
+ends10_frame_6x6_own_pct,0.38666666666666666,38.7,the study's readings file
+ends10_frame_6x6_field_pct,0.016666666666666666,1.7,the study's readings file
+ends10_frame_12x12_own_pct,0.2511111111111111,25.1,the study's readings file
+ends10_frame_12x12_field_pct,0.0,0.0,the study's readings file
+laws_never_inside,2,2,the study's readings file
+engine_completed,2069,"2,069",the study's readings file
+engine_diverged,1583,"1,583",the study's readings file
+engine_law_fault,690,690,the study's readings file
+engine_not_passed,3527,"3,527",the study's readings file
+engine_rung_not_left,3274,"3,274",the study's readings file
+engine_station_fault,60,60,the study's readings file
+engine_tripped,197,197,the study's readings file
+completed_outside,425,425,the study's readings file
+not_completed_inside,372,372,the study's readings file
+not_passed_inside,372,372,the study's readings file
+engine_card_disagree,797,797,the study's readings file
+card_inside_total,2016,"2,016",the study's readings file
+station_fault,60,60,the study's readings file
+station_fault_structures,3,3,the study's readings file
+superseded,3000,"3,000",Amendment 1's run folders
+runs_record_check,11400,"11,400",data/runs.csv
+runs_study_jointed,8400,"8,400",data/runs.csv
+lfl_linear_own_pct,0.4633333333333333,46.3,data/ends_like_for_like.csv
+lfl_linear_own_runs,300,300,data/ends_like_for_like.csv
+lfl_linear_field_pct,0.1,10.0,data/ends_like_for_like.csv
+lfl_linear_field_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_own_pct,0.37,37.0,data/ends_like_for_like.csv
+lfl_realistic_own_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_field_pct,0.0,0.0,data/ends_like_for_like.csv
+lfl_realistic_field_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_own_pct,0.11666666666666667,11.7,data/ends_like_for_like.csv
+lfl_strong_own_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_field_pct,0.006666666666666667,0.7,data/ends_like_for_like.csv
+lfl_strong_field_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_soft_own_pct,0.37333333333333335,37.3,data/ends_like_for_like.csv
+lfl_realistic_soft_own_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_soft_field_pct,0.0,0.0,data/ends_like_for_like.csv
+lfl_realistic_soft_field_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_hard_own_pct,0.4666666666666667,46.7,data/ends_like_for_like.csv
+lfl_realistic_hard_own_runs,300,300,data/ends_like_for_like.csv
+lfl_realistic_hard_field_pct,0.10333333333333333,10.3,data/ends_like_for_like.csv
+lfl_realistic_hard_field_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_soft_own_pct,0.11666666666666667,11.7,data/ends_like_for_like.csv
+lfl_strong_soft_own_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_soft_field_pct,0.01,1.0,data/ends_like_for_like.csv
+lfl_strong_soft_field_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_hard_own_pct,0.49,49.0,data/ends_like_for_like.csv
+lfl_strong_hard_own_runs,300,300,data/ends_like_for_like.csv
+lfl_strong_hard_field_pct,0.15333333333333332,15.3,data/ends_like_for_like.csv
+lfl_strong_hard_field_runs,300,300,data/ends_like_for_like.csv
+top_rung_mid,423,423,data/runs.csv
+top_rung_first,4465,"4,465",data/runs.csv
+top_rung_full,5762,"5,762",data/runs.csv
+top_rung_none,750,750,data/runs.csv
+field_problem_records,1140,"1,140",data/runs.csv
+unreach_covered,846,846,data/unreachable.csv
+unreach_missing,294,294,data/unreachable.csv
+unreach_cov_linear,261,261,data/unreachable.csv
+unreach_tot_linear,300,300,data/unreachable.csv
+unreach_cov_realistic,228,228,data/unreachable.csv
+unreach_tot_realistic,300,300,data/unreachable.csv
+unreach_cov_strong,160,160,data/unreachable.csv
+unreach_tot_strong,300,300,data/unreachable.csv
+unreach_tot_12x3,180,180,data/runs.csv
+unreach_cov_12x3,170,170,data/unreachable.csv
+unreach_cov_12x3_linear,60,60,data/unreachable.csv
+unreach_cov_12x3_realistic,58,58,data/unreachable.csv
+unreach_cov_12x3_strong,52,52,data/unreachable.csv
+unreach_tot_12x6,300,300,data/runs.csv
+unreach_cov_12x6,277,277,data/unreachable.csv
+unreach_cov_12x6_linear,59,59,data/unreachable.csv
+unreach_cov_12x6_realistic,59,59,data/unreachable.csv
+unreach_cov_12x6_strong,46,46,data/unreachable.csv
+unreach_tot_24x12,180,180,data/runs.csv
+unreach_cov_24x12,138,138,data/unreachable.csv
+unreach_cov_24x12_linear,51,51,data/unreachable.csv
+unreach_cov_24x12_realistic,48,48,data/unreachable.csv
+unreach_cov_24x12_strong,39,39,data/unreachable.csv
+unreach_tot_6x6,300,300,data/runs.csv
+unreach_cov_6x6,203,203,data/unreachable.csv
+unreach_cov_6x6_linear,54,54,data/unreachable.csv
+unreach_cov_6x6_realistic,45,45,data/unreachable.csv
+unreach_cov_6x6_strong,20,20,data/unreachable.csv
+unreach_tot_12x12,180,180,data/runs.csv
+unreach_cov_12x12,58,58,data/unreachable.csv
+unreach_cov_12x12_linear,37,37,data/unreachable.csv
+unreach_cov_12x12_realistic,18,18,data/unreachable.csv
+unreach_cov_12x12_strong,3,3,data/unreachable.csv
+unreach_spread_max,0.0,0.0e+00,data/unreachable.csv
+unreach_own_problems,0,0,data/unreachable.csv
+unreach_field_problems,846,846,data/unreachable.csv
+unreach_field_max,232.03872287764509,232.04,data/unreachable.csv
+unreach_field_12x3_med,62.395961096039336,62.40,data/unreachable.csv
+unreach_field_12x3_medmax,85.92334553598862,85.9,data/unreachable.csv
+unreach_field_12x3_top,232.03872287764509,232.0,data/unreachable.csv
+unreach_field_12x6_med,37.83517272831329,37.84,data/unreachable.csv
+unreach_field_12x6_medmax,79.90359075989755,79.9,data/unreachable.csv
+unreach_field_12x6_top,183.78625636022065,183.8,data/unreachable.csv
+unreach_field_24x12_med,32.47286595116712,32.47,data/unreachable.csv
+unreach_field_24x12_medmax,71.71683023769792,71.7,data/unreachable.csv
+unreach_field_24x12_top,144.9585538665578,145.0,data/unreachable.csv
+unreach_field_6x6_med,0.16112028221525396,0.16,data/unreachable.csv
+unreach_field_6x6_medmax,0.3797364923029167,0.4,data/unreachable.csv
+unreach_field_6x6_top,4.704267962650136,4.7,data/unreachable.csv
+unreach_field_12x12_med,0.10982836834073284,0.11,data/unreachable.csv
+unreach_field_12x12_medmax,0.35524469452388063,0.4,data/unreachable.csv
+unreach_field_12x12_top,5.519775246616133,5.5,data/unreachable.csv
+unreach_field_linear_med,29.95381312141658,29.95,data/unreachable.csv
+unreach_field_realistic_med,35.856421147520024,35.86,data/unreachable.csv
+unreach_field_strong_med,44.45108847814676,44.45,data/unreachable.csv
+modes_min,103,103,data/structures.csv
+modes_max,136,136,data/structures.csv
+calls_study_12x3,19338,"19,338",data/law_calls.csv
+longest_study_12x3,0.252738959,0.25,data/law_calls.csv
+over_study_12x3,0,0,data/law_calls.csv
+calls_study_12x6,30578,"30,578",data/law_calls.csv
+longest_study_12x6,0.485748125,0.49,data/law_calls.csv
+over_study_12x6,0,0,data/law_calls.csv
+calls_study_24x12,16198,"16,198",data/law_calls.csv
+longest_study_24x12,1.51293179,1.51,data/law_calls.csv
+over_study_24x12,0,0,data/law_calls.csv
+calls_study_6x6,25819,"25,819",data/law_calls.csv
+longest_study_6x6,0.30627175,0.31,data/law_calls.csv
+over_study_6x6,0,0,data/law_calls.csv
+calls_study_12x12,10699,"10,699",data/law_calls.csv
+longest_study_12x12,0.902128834,0.90,data/law_calls.csv
+over_study_12x12,0,0,data/law_calls.csv
+calls_study_all,102632,"102,632",data/law_calls.csv
+longest_study_all,1.51293179,1.51,data/law_calls.csv
+over_study_all,0,0,data/law_calls.csv
+calls_study_a1_12x3,5246,"5,246",data/law_calls.csv
+longest_study_a1_12x3,0.237433583,0.24,data/law_calls.csv
+over_study_a1_12x3,0,0,data/law_calls.csv
+calls_study_a1_12x6,4988,"4,988",data/law_calls.csv
+longest_study_a1_12x6,0.395436167,0.40,data/law_calls.csv
+over_study_a1_12x6,0,0,data/law_calls.csv
+calls_study_a1_24x12,5177,"5,177",data/law_calls.csv
+longest_study_a1_24x12,1.46967725,1.47,data/law_calls.csv
+over_study_a1_24x12,0,0,data/law_calls.csv
+calls_study_a1_6x6,5162,"5,162",data/law_calls.csv
+longest_study_a1_6x6,0.294752,0.29,data/law_calls.csv
+over_study_a1_6x6,0,0,data/law_calls.csv
+calls_study_a1_12x12,4783,"4,783",data/law_calls.csv
+longest_study_a1_12x12,0.955160666,0.96,data/law_calls.csv
+over_study_a1_12x12,0,0,data/law_calls.csv
+calls_study_a1_all,25356,"25,356",data/law_calls.csv
+longest_study_a1_all,1.46967725,1.47,data/law_calls.csv
+over_study_a1_all,0,0,data/law_calls.csv
+calls_audit_12x3,11792,"11,792",data/law_calls.csv
+longest_audit_12x3,1.31027388,1.31,data/law_calls.csv
+over_audit_12x3,0,0,data/law_calls.csv
+calls_audit_12x6,25076,"25,076",data/law_calls.csv
+longest_audit_12x6,2.2536535,2.25,data/law_calls.csv
+over_audit_12x6,0,0,data/law_calls.csv
+calls_audit_24x12,10596,"10,596",data/law_calls.csv
+longest_audit_24x12,3.75059187,3.75,data/law_calls.csv
+over_audit_24x12,0,0,data/law_calls.csv
+calls_audit_6x6,22542,"22,542",data/law_calls.csv
+longest_audit_6x6,2.05328717,2.05,data/law_calls.csv
+over_audit_6x6,0,0,data/law_calls.csv
+calls_audit_12x12,8464,"8,464",data/law_calls.csv
+longest_audit_12x12,1.35016963,1.35,data/law_calls.csv
+over_audit_12x12,0,0,data/law_calls.csv
+calls_audit_all,78470,"78,470",data/law_calls.csv
+longest_audit_all,3.75059187,3.75,data/law_calls.csv
+over_audit_all,0,0,data/law_calls.csv
+calls_all_batches,206458,"206,458",data/law_calls.csv
+audit_24x12_runs_over_3s,2,2,data/runs.csv
+full_T05125_strong,52,52,data/exposure_rungs.csv
+full_T05125_strong_pct,0.52,52.0,data/exposure_rungs.csv
+runs_T05125_strong,100,100,data/exposure_rungs.csv
+full_T05125_linear,60,60,data/exposure_rungs.csv
+full_T05125_linear_pct,0.6,60.0,data/exposure_rungs.csv
+runs_T05125_linear,100,100,data/exposure_rungs.csv
+full_T05136_strong,52,52,data/exposure_rungs.csv
+full_T05136_strong_pct,0.52,52.0,data/exposure_rungs.csv
+runs_T05136_strong,100,100,data/exposure_rungs.csv
+full_T05136_realistic,60,60,data/exposure_rungs.csv
+full_T05136_realistic_pct,0.6,60.0,data/exposure_rungs.csv
+runs_T05136_realistic,100,100,data/exposure_rungs.csv
+full_T05138_strong,52,52,data/exposure_rungs.csv
+full_T05138_strong_pct,0.52,52.0,data/exposure_rungs.csv
+runs_T05138_strong,100,100,data/exposure_rungs.csv
+full_T05138_linear,60,60,data/exposure_rungs.csv
+full_T05138_linear_pct,0.6,60.0,data/exposure_rungs.csv
+runs_T05138_linear,100,100,data/exposure_rungs.csv
+runs_full_level,5762,"5,762",data/runs.csv
+runs_full_level_pct,0.505438596491228,50.5,data/runs.csv
+runtime_study_12x3,28.40694166666667,28.4,data/run_times.csv
+runtime_study_12x6,26.274070416666667,26.3,data/run_times.csv
+runtime_study_24x12,46.373778333333334,46.4,data/run_times.csv
+runtime_study_6x6,20.06022958333333,20.1,data/run_times.csv
+runtime_study_12x12,27.761830833333335,27.8,data/run_times.csv
+runtime_study_a1_12x3,8.520516666666667,8.5,data/run_times.csv
+runtime_study_a1_12x6,10.516736666666667,10.5,data/run_times.csv
+runtime_study_a1_24x12,24.288024999999998,24.3,data/run_times.csv
+runtime_study_a1_6x6,8.277321666666667,8.3,data/run_times.csv
+runtime_study_a1_12x12,16.388165,16.4,data/run_times.csv
+runtime_audit_12x3,24.112155555555553,24.1,data/run_times.csv
+runtime_audit_12x6,28.916527619047617,28.9,data/run_times.csv
+runtime_audit_24x12,51.40294444444444,51.4,data/run_times.csv
+runtime_audit_6x6,24.418733333333336,24.4,data/run_times.csv
+runtime_audit_12x12,34.41420111111111,34.4,data/run_times.csv
+eg_T05125_strong_study_runs,100,100,data/exposure_groups.csv
+eg_T05125_strong_study_full,52,52,data/exposure_groups.csv
+eg_T05125_strong_study_share,52.0,52.0,data/exposure_groups.csv
+eg_T05125_strong_study_median_0db,2.54,2.54,data/exposure_groups.csv
+eg_T05125_strong_study_median_below,-6.89,-6.89,data/exposure_groups.csv
+eg_T05125_strong_audit_runs,50,50,data/exposure_groups.csv
+eg_T05125_strong_audit_full,27,27,data/exposure_groups.csv
+eg_T05125_strong_audit_share,54.0,54.0,data/exposure_groups.csv
+eg_T05125_strong_audit_median_0db,2.78,2.78,data/exposure_groups.csv
+eg_T05125_strong_audit_median_below,-2.99,-2.99,data/exposure_groups.csv
+eg_T05125_linear_study_runs,100,100,data/exposure_groups.csv
+eg_T05125_linear_study_full,60,60,data/exposure_groups.csv
+eg_T05125_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T05125_linear_study_median_0db,1.33,1.33,data/exposure_groups.csv
+eg_T05125_linear_study_median_below,-8.68,-8.68,data/exposure_groups.csv
+eg_T05125_linear_audit_runs,50,50,data/exposure_groups.csv
+eg_T05125_linear_audit_full,30,30,data/exposure_groups.csv
+eg_T05125_linear_audit_share,60.0,60.0,data/exposure_groups.csv
+eg_T05125_linear_audit_median_0db,1.28,1.28,data/exposure_groups.csv
+eg_T05125_linear_audit_median_below,-8.48,-8.48,data/exposure_groups.csv
+eg_T05136_strong_study_runs,100,100,data/exposure_groups.csv
+eg_T05136_strong_study_full,52,52,data/exposure_groups.csv
+eg_T05136_strong_study_share,52.0,52.0,data/exposure_groups.csv
+eg_T05136_strong_study_median_0db,5.43,5.43,data/exposure_groups.csv
+eg_T05136_strong_study_median_below,-2.41,-2.41,data/exposure_groups.csv
+eg_T05136_strong_audit_runs,50,50,data/exposure_groups.csv
+eg_T05136_strong_audit_full,25,25,data/exposure_groups.csv
+eg_T05136_strong_audit_share,50.0,50.0,data/exposure_groups.csv
+eg_T05136_strong_audit_median_0db,5.15,5.15,data/exposure_groups.csv
+eg_T05136_strong_audit_median_below,1.51,1.51,data/exposure_groups.csv
+eg_T05136_realistic_study_runs,100,100,data/exposure_groups.csv
+eg_T05136_realistic_study_full,60,60,data/exposure_groups.csv
+eg_T05136_realistic_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T05136_realistic_study_median_0db,2.73,2.73,data/exposure_groups.csv
+eg_T05136_realistic_study_median_below,-6.08,-6.08,data/exposure_groups.csv
+eg_T05136_realistic_audit_runs,50,50,data/exposure_groups.csv
+eg_T05136_realistic_audit_full,27,27,data/exposure_groups.csv
+eg_T05136_realistic_audit_share,54.0,54.0,data/exposure_groups.csv
+eg_T05136_realistic_audit_median_0db,2.6,2.60,data/exposure_groups.csv
+eg_T05136_realistic_audit_median_below,2.85,2.85,data/exposure_groups.csv
+eg_T05138_strong_study_runs,100,100,data/exposure_groups.csv
+eg_T05138_strong_study_full,52,52,data/exposure_groups.csv
+eg_T05138_strong_study_share,52.0,52.0,data/exposure_groups.csv
+eg_T05138_strong_study_median_0db,5.43,5.43,data/exposure_groups.csv
+eg_T05138_strong_study_median_below,-2.41,-2.41,data/exposure_groups.csv
+eg_T05138_strong_audit_runs,50,50,data/exposure_groups.csv
+eg_T05138_strong_audit_full,25,25,data/exposure_groups.csv
+eg_T05138_strong_audit_share,50.0,50.0,data/exposure_groups.csv
+eg_T05138_strong_audit_median_0db,5.15,5.15,data/exposure_groups.csv
+eg_T05138_strong_audit_median_below,1.51,1.51,data/exposure_groups.csv
+eg_T05138_linear_study_runs,100,100,data/exposure_groups.csv
+eg_T05138_linear_study_full,60,60,data/exposure_groups.csv
+eg_T05138_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T05138_linear_study_median_0db,2.46,2.46,data/exposure_groups.csv
+eg_T05138_linear_study_median_below,-5.13,-5.13,data/exposure_groups.csv
+eg_T05138_linear_audit_runs,50,50,data/exposure_groups.csv
+eg_T05138_linear_audit_full,30,30,data/exposure_groups.csv
+eg_T05138_linear_audit_share,60.0,60.0,data/exposure_groups.csv
+eg_T05138_linear_audit_median_0db,1.66,1.66,data/exposure_groups.csv
+eg_T05138_linear_audit_median_below,-6.26,-6.26,data/exposure_groups.csv
+eg_T00009_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00009_linear_study_full,12,12,data/exposure_groups.csv
+eg_T00009_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T00009_linear_study_median_0db,5.54,5.54,data/exposure_groups.csv
+eg_T00009_linear_study_median_below,-8.49,-8.49,data/exposure_groups.csv
+eg_T00009_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00009_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00009_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00009_linear_audit_median_0db,4.54,4.54,data/exposure_groups.csv
+eg_T00009_linear_audit_median_below,-8.51,-8.51,data/exposure_groups.csv
+eg_T00021_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00021_linear_study_full,12,12,data/exposure_groups.csv
+eg_T00021_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T00021_linear_study_median_0db,5.32,5.32,data/exposure_groups.csv
+eg_T00021_linear_study_median_below,-8.49,-8.49,data/exposure_groups.csv
+eg_T00021_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00021_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00021_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00021_linear_audit_median_0db,4.44,4.44,data/exposure_groups.csv
+eg_T00021_linear_audit_median_below,-8.53,-8.53,data/exposure_groups.csv
+eg_T00025_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00025_linear_study_full,12,12,data/exposure_groups.csv
+eg_T00025_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T00025_linear_study_median_0db,5.43,5.43,data/exposure_groups.csv
+eg_T00025_linear_study_median_below,-8.49,-8.49,data/exposure_groups.csv
+eg_T00025_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00025_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00025_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00025_linear_audit_median_0db,4.54,4.54,data/exposure_groups.csv
+eg_T00025_linear_audit_median_below,-8.51,-8.51,data/exposure_groups.csv
+eg_T00062_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00062_linear_study_full,13,13,data/exposure_groups.csv
+eg_T00062_linear_study_share,65.0,65.0,data/exposure_groups.csv
+eg_T00062_linear_study_median_0db,5.46,5.46,data/exposure_groups.csv
+eg_T00062_linear_study_median_below,-8.43,-8.43,data/exposure_groups.csv
+eg_T00062_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00062_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00062_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00062_linear_audit_median_0db,4.01,4.01,data/exposure_groups.csv
+eg_T00062_linear_audit_median_below,-8.46,-8.46,data/exposure_groups.csv
+eg_T00074_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00074_linear_study_full,13,13,data/exposure_groups.csv
+eg_T00074_linear_study_share,65.0,65.0,data/exposure_groups.csv
+eg_T00074_linear_study_median_0db,5.47,5.47,data/exposure_groups.csv
+eg_T00074_linear_study_median_below,-8.43,-8.43,data/exposure_groups.csv
+eg_T00074_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00074_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00074_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00074_linear_audit_median_0db,3.91,3.91,data/exposure_groups.csv
+eg_T00074_linear_audit_median_below,-8.47,-8.47,data/exposure_groups.csv
+eg_T00078_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00078_linear_study_full,13,13,data/exposure_groups.csv
+eg_T00078_linear_study_share,65.0,65.0,data/exposure_groups.csv
+eg_T00078_linear_study_median_0db,5.46,5.46,data/exposure_groups.csv
+eg_T00078_linear_study_median_below,-8.43,-8.43,data/exposure_groups.csv
+eg_T00078_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00078_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00078_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00078_linear_audit_median_0db,4.01,4.01,data/exposure_groups.csv
+eg_T00078_linear_audit_median_below,-8.46,-8.46,data/exposure_groups.csv
+eg_T00124_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00124_linear_study_full,12,12,data/exposure_groups.csv
+eg_T00124_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T00124_linear_study_median_0db,7.19,7.19,data/exposure_groups.csv
+eg_T00124_linear_study_median_below,-6.01,-6.01,data/exposure_groups.csv
+eg_T00124_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00124_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00124_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00124_linear_audit_median_0db,4.99,4.99,data/exposure_groups.csv
+eg_T00124_linear_audit_median_below,-6.93,-6.93,data/exposure_groups.csv
+eg_T00136_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00136_linear_study_full,12,12,data/exposure_groups.csv
+eg_T00136_linear_study_share,60.0,60.0,data/exposure_groups.csv
+eg_T00136_linear_study_median_0db,6.73,6.73,data/exposure_groups.csv
+eg_T00136_linear_study_median_below,-6.01,-6.01,data/exposure_groups.csv
+eg_T00136_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00136_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00136_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00136_linear_audit_median_0db,4.85,4.85,data/exposure_groups.csv
+eg_T00136_linear_audit_median_below,-6.95,-6.95,data/exposure_groups.csv
+eg_T00140_linear_study_runs,20,20,data/exposure_groups.csv
+eg_T00140_linear_study_full,11,11,data/exposure_groups.csv
+eg_T00140_linear_study_share,55.0,55.0,data/exposure_groups.csv
+eg_T00140_linear_study_median_0db,7.22,7.22,data/exposure_groups.csv
+eg_T00140_linear_study_median_below,-6.03,-6.03,data/exposure_groups.csv
+eg_T00140_linear_audit_runs,10,10,data/exposure_groups.csv
+eg_T00140_linear_audit_full,4,4,data/exposure_groups.csv
+eg_T00140_linear_audit_share,40.0,40.0,data/exposure_groups.csv
+eg_T00140_linear_audit_median_0db,4.99,4.99,data/exposure_groups.csv
+eg_T00140_linear_audit_median_below,-6.94,-6.94,data/exposure_groups.csv
+eg_nine_study_median_0db_lo,5.32,5.32,data/exposure_groups.csv
+eg_nine_study_median_0db_hi,7.22,7.22,data/exposure_groups.csv
+eg_nine_study_median_below_lo,-8.49,-8.49,data/exposure_groups.csv
+eg_nine_study_median_below_hi,-6.01,-6.01,data/exposure_groups.csv
+eg_nine_audit_median_0db_lo,3.91,3.91,data/exposure_groups.csv
+eg_nine_audit_median_0db_hi,4.99,4.99,data/exposure_groups.csv
+eg_nine_audit_median_below_lo,-8.53,-8.53,data/exposure_groups.csv
+eg_nine_audit_median_below_hi,-6.93,-6.93,data/exposure_groups.csv
+wall_study,53504.0,14 h 51 min,the study batch's log
+waits_study,652,652,the study batch's log
+workers_study,9,9,the study batch's log
+failed_study,0,0,the study batch's log
+cpu_max_study,15.3,15.30,the study batch's log
+wall_study_a1,7818.0,2 h 10 min,the Amendment 1 batch's log
+waits_study_a1,81,81,the Amendment 1 batch's log
+workers_study_a1,9,9,the Amendment 1 batch's log
+failed_study_a1,0,0,the Amendment 1 batch's log
+cpu_max_study_a1,13.49,13.49,the Amendment 1 batch's log
+wall_audit,27765.0,7 h 42 min,the audit batch's log
+waits_audit,681,681,the audit batch's log
+workers_audit,9,9,the audit batch's log
+failed_audit,0,0,the audit batch's log
+cpu_max_audit,15.42,15.42,the audit batch's log
+arch,arm64,arm64,data/facts.csv
+cores,18,18,data/facts.csv
+memory_gib,64,64,data/facts.csv
+half_cores,9,9,data/facts.csv
+seed_dropped,118,118,data/facts.csv
+seed_replacement,120,120,data/facts.csv
+audit_structures,230,230,data/facts.csv
+audit_runs,6900,"6,900",data/facts.csv
+jobs,11400,"11,400",data/facts.csv
+a1_runs,3000,"3,000",data/facts.csv
+a1_median_lo_a,4.2,4.2,data/facts.csv
+a1_median_lo_b,5.0,5.0,data/facts.csv
+a1_max_a,16.0,16,data/facts.csv
+a1_max_b,19.0,19,data/facts.csv
+a1_sha_twr_scorer.py,b725dbd60069f6cdcec8fa300943df62988a470fbd2ec0abffc14dde735544c2,b725dbd60069f6cdcec8fa300943df62988a470fbd2ec0abffc14dde735544c2,data/facts.csv
+a1_sha_twr_model.py,f784a61f88ec5a00bfb4e998065eca3bbf7a1ce21a3b9a5ad135f3c43d98bfc9,f784a61f88ec5a00bfb4e998065eca3bbf7a1ce21a3b9a5ad135f3c43d98bfc9,data/facts.csv
+a1_code_hash,ff31b211dc8c1f8f81ab52be46c15667b285423bfd715a72eb9fc153586607a9,ff31b211dc8c1f8f81ab52be46c15667b285423bfd715a72eb9fc153586607a9,data/facts.csv
+runner_sha256,bd9bc7feed5aae8ff289642e787f1a9a2309c07969fe188944c91190f45e747c,bd9bc7feed5aae8ff289642e787f1a9a2309c07969fe188944c91190f45e747c,data/facts.csv
+suite_commit_first,72b887a3cc19a79a61aed3e5340b29f13641fe17,72b887a3cc19a79a61aed3e5340b29f13641fe17,data/facts.csv
+runner_commit,6eea718640db86ab35b098a33c97518d41a16cf8,6eea718640db86ab35b098a33c97518d41a16cf8,data/facts.csv
+suite_commit_a1,bb199c00eac40693d51e11b41908c16eee2202e2,bb199c00eac40693d51e11b41908c16eee2202e2,data/facts.csv
+audit_jobs_sha256,fdb628876928fc0163f0748242b3d39c7031e42a727b8702c31dcd11604cdcd3,fdb628876928fc0163f0748242b3d39c7031e42a727b8702c31dcd11604cdcd3,data/facts.csv
+rule_commit,700312e,700312e,data/facts.csv
+agree1_line_pct,95,95,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_same_pct,94.17,94.17,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_same,113,113,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_cases,120,120,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_db_line,0.5,0.5,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_db,0.318,0.318,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_linear_db,1.953,1.953,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_linear_cases,24,24,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_other_db,0.246,0.246,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree1_other_cases,96,96,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_b_same,120,120,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_b_db,0.0005,0.0005,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_b_readings,117,117,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_screened_same,111,111,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_screened_pct,92.5,92.5,twr/FORMAT_TWR.md section 8 (benchmarks main)
+agree2_runs,600,600,twr/FORMAT_TWR.md section 8 (benchmarks main)
+proof_plays_engine,30,30,data/proof_pair_24x12.csv
+proof_plays_alone,32,32,data/proof_pair_24x12.csv
+proof_plays_loop,29,29,data/proof_pair_24x12.csv
+proof_over_engine,3,3,data/proof_pair_24x12.csv
+proof_over_alone,3,3,data/proof_pair_24x12.csv
+proof_longest_engine,5.82,5.82,data/proof_pair_24x12.csv
+proof_longest_alone,9.09,9.09,data/proof_pair_24x12.csv
+proof_longest_loop,14.81,14.81,data/proof_pair_24x12.csv
+proof_plays_own,3,3,data/proof_pair_24x12.csv
+proof_over_own,2,2,data/proof_pair_24x12.csv
+proof_law_misses,3,3,data/proof_pair_24x12.csv
+proof_own_last_ms,4220.9,4220.9,data/proof_pair_24x12.csv
+proof_own_budget_ms,4000.0,4000.0,data/proof_pair_24x12.csv
+proof_own_first_s,4.3,4.30,data/proof_pair_24x12.csv
+proof_over_engine_1_s,4.34,4.34,data/proof_pair_24x12.csv
+proof_over_engine_2_s,4.84,4.84,data/proof_pair_24x12.csv
+proof_over_engine_3_s,4.13,4.13,data/proof_pair_24x12.csv
+proof_over_alone_1_s,4.47,4.47,data/proof_pair_24x12.csv
+proof_over_alone_2_s,9.09,9.09,data/proof_pair_24x12.csv
+proof_over_alone_3_s,4.07,4.07,data/proof_pair_24x12.csv
+proof_over_own_1_s,4.51,4.51,data/proof_pair_24x12.csv
+proof_over_own_2_s,4.16,4.16,data/proof_pair_24x12.csv
+budget_s,4.0,4,data/proof_pair_24x12.csv
+budget_first_s,16.0,16,data/proof_pair_24x12.csv
+audit_runs_read,6900,"6,900",the auditor's readings of the audit runs
+audit_seeds_n,10,10,the auditor's readings of the audit runs
+audit_engine_rung_not_left,1917,"1,917",the auditor's readings of the audit runs
+audit_engine_law_fault,393,393,the auditor's readings of the audit runs
+audit_engine_completed,1423,"1,423",the auditor's readings of the audit runs
+audit_engine_not_passed,2063,"2,063",the auditor's readings of the audit runs
+audit_engine_tripped,113,113,the auditor's readings of the audit runs
+audit_engine_diverged,968,968,the auditor's readings of the audit runs
+audit_engine_station_fault,23,23,the auditor's readings of the audit runs
+audit_ends10,1379,"1,379",the auditor's readings of the audit runs
+audit_ends10_pct,0.19985507246376813,20.0,the auditor's readings of the audit runs
+audit_station_fault,23,23,the auditor's readings of the audit runs
+audit_late,3,3,the auditor's readings of the audit runs
+audit_hold,20,20,the auditor's readings of the audit runs
+rs_claims,95,95,data/facts.csv
+rs_class_a,34,34,data/facts.csv
+rs_class_b,3,3,data/facts.csv
+rs_class_c,58,58,data/facts.csv
+rs_exposure_3db_a,30,30,data/facts.csv
+rs_exposure_3db_b,3,3,data/facts.csv
+rs_exposure_3db_c,16,16,data/facts.csv
+rs_exposure_db_a,3,3,data/facts.csv
+rs_exposure_db_b,0,0,data/facts.csv
+rs_exposure_db_c,19,19,data/facts.csv
+rs_ends_10pct_a,1,1,data/facts.csv
+rs_ends_10pct_b,0,0,data/facts.csv
+rs_ends_10pct_c,19,19,data/facts.csv
+rs_ends_5pct_a,0,0,data/facts.csv
+rs_ends_5pct_b,0,0,data/facts.csv
+rs_ends_5pct_c,4,4,data/facts.csv
+rs_a_exposure,33,33,data/facts.csv
+rs_a_ends,1,1,data/facts.csv
+rs_nine,9,9,data/facts.csv
+rs_c_zero_db,56,56,data/facts.csv
+rs_c_below,2,2,data/facts.csv
+rs_nine_study_lo,11,11,data/facts.csv
+rs_nine_study_hi,13,13,data/facts.csv
+rs_nine_study_of,20,20,data/facts.csv
+rs_nine_audit,4,4,data/facts.csv
+rs_nine_audit_of,10,10,data/facts.csv
+agree1_first60_same,57,57,data/facts.csv
+agree1_first60_cases,60,60,data/facts.csv
+agree1_first60_pct,95.0,95.0,data/facts.csv
+agree1_first60_db,0.261,0.261,data/facts.csv
+agree2_first_same,119,119,data/facts.csv
+agree2_first_pct,99.2,99.2,data/facts.csv
+agree2_first_db,0.001,0.001,data/facts.csv
+agree2_first_readings,110,110,data/facts.csv
+agree2_first_both,109,109,data/facts.csv
+agree2_fixes,2,2,data/facts.csv
+agree2_fix_commits,ab7dfca 2b89db1,ab7dfca 2b89db1,data/facts.csv
+closure_files_changed,56,56,"git diff --stat 6eea7186 5f78e193, the runner and its local crates"
+sets_pairs,720,720,data/sets_pairs.csv
+sets_default_runs_side,360,360,data/sets_pairs.csv
+sets_default_structures,24,24,data/sets_pairs.csv
+sets_default_frames,2,2,data/sets_pairs.csv
+sets_same_class,227,227,data/sets_pairs.csv
+sets_default_completed,116,116,data/sets_pairs.csv
+sets_default_not_passed,69,69,data/sets_pairs.csv
+sets_default_rung_not_left,1,1,data/sets_pairs.csv
+sets_default_diverged,7,7,data/sets_pairs.csv
+sets_default_law_fault,109,109,data/sets_pairs.csv
+sets_default_tripped_envelope,243,243,data/sets_pairs.csv
+sets_default_tripped_alignment,0,0,data/sets_pairs.csv
+sets_default_held,175,175,data/sets_pairs.csv
+sets_default_on_ladder,186,186,data/sets_pairs.csv
+sets_widened_law_fault,42,42,data/sets_pairs.csv
+sets_envelope_at_12,211,211,data/sets_pairs.csv
+sets_held_plays,0,0,data/sets_pairs.csv
+sets_held_groups,35,35,data/sets_pairs.csv
+sets_held_runs_per_group,5,5,data/sets_pairs.csv
+sets_held_widened_completed,31,31,data/sets_pairs.csv
+sets_ends_widened,139,139,data/sets_pairs.csv
+sets_ends_default,90,90,data/sets_pairs.csv
+sets_ends_widened_study,83,83,data/sets_pairs.csv
+sets_ends_default_study,54,54,data/sets_pairs.csv
+sets_ends_widened_held_back,56,56,data/sets_pairs.csv
+sets_ends_default_held_back,36,36,data/sets_pairs.csv
+sets_ends_widened_linear,79,79,data/sets_pairs.csv
+sets_ends_default_linear,67,67,data/sets_pairs.csv
+sets_ends_widened_realistic,44,44,data/sets_pairs.csv
+sets_ends_default_realistic,22,22,data/sets_pairs.csv
+sets_ends_widened_strong,16,16,data/sets_pairs.csv
+sets_ends_default_strong,1,1,data/sets_pairs.csv
+sets_ends_lost,49,49,data/sets_pairs.csv
+sets_ends_gained,0,0,data/sets_pairs.csv
+sets_ends_lost_held,35,35,data/sets_pairs.csv
+sets_ends_lost_tripped,14,14,data/sets_pairs.csv
+sets_rung_lower,340,340,data/sets_pairs.csv
+sets_rung_same,380,380,data/sets_pairs.csv
+sets_rung_higher,0,0,data/sets_pairs.csv
+sets_full_level_widened,396,396,data/sets_pairs.csv
+sets_no_rung_widened,42,42,data/sets_pairs.csv
+sets_full_level_default,206,206,data/sets_pairs.csv
+sets_no_rung_default,284,284,data/sets_pairs.csv
+sets_cut_short,14,14,data/sets_pairs.csv
+sets_error_pairs,194,194,data/sets_pairs.csv
+sets_error_within,189,189,data/sets_pairs.csv
+sets_error_lower,2,2,data/sets_pairs.csv
+sets_error_higher,3,3,data/sets_pairs.csv
+sets_error_beyond,5,5,data/sets_pairs.csv
+sets_error_same_rung,192,192,data/sets_pairs.csv
+sets_error_pairs_linear,114,114,data/sets_pairs.csv
+sets_error_pairs_realistic,73,73,data/sets_pairs.csv
+sets_error_pairs_strong,7,7,data/sets_pairs.csv
+sets_exposure_pairs,225,225,data/sets_pairs.csv
+sets_exposure_within,189,189,data/sets_pairs.csv
+sets_exposure_lower,34,34,data/sets_pairs.csv
+sets_exposure_higher,2,2,data/sets_pairs.csv
+sets_exposure_beyond,36,36,data/sets_pairs.csv
+sets_exposure_no_error,31,31,data/sets_pairs.csv
+sets_exposure_same_rung,208,208,data/sets_pairs.csv
+sets_exposure_pairs_linear,114,114,data/sets_pairs.csv
+sets_exposure_pairs_realistic,87,87,data/sets_pairs.csv
+sets_exposure_pairs_strong,24,24,data/sets_pairs.csv
+sets_exposure_strong_median_lower,4.972808499999999,4.97,data/sets_pairs.csv
+sets_exposure_strong_q25,-7.0210919999999994,-7.02,data/sets_pairs.csv
+sets_exposure_strong_q75,0.0,0.00,data/sets_pairs.csv
+sets_exposure_strong_lower,17,17,data/sets_pairs.csv
+sets_exposure_strong_within,7,7,data/sets_pairs.csv
+sets_exposure_strong_lower_rung,12,12,data/sets_pairs.csv
+sets_table_runs_linear,240,240,data/sets_pairs.csv
+sets_table_linear_widened_completed,123,123,data/sets_pairs.csv
+sets_table_linear_widened_not_passed,30,30,data/sets_pairs.csv
+sets_table_linear_widened_rung_not_left,40,40,data/sets_pairs.csv
+sets_table_linear_widened_diverged,33,33,data/sets_pairs.csv
+sets_table_linear_widened_law_fault,12,12,data/sets_pairs.csv
+sets_table_linear_widened_tripped_envelope,2,2,data/sets_pairs.csv
+sets_table_linear_widened_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_linear_widened_held,0,0,data/sets_pairs.csv
+sets_table_linear_widened_inside,79,79,data/sets_pairs.csv
+sets_table_linear_default_completed,93,93,data/sets_pairs.csv
+sets_table_linear_default_not_passed,21,21,data/sets_pairs.csv
+sets_table_linear_default_rung_not_left,0,0,data/sets_pairs.csv
+sets_table_linear_default_diverged,0,0,data/sets_pairs.csv
+sets_table_linear_default_law_fault,38,38,data/sets_pairs.csv
+sets_table_linear_default_tripped_envelope,38,38,data/sets_pairs.csv
+sets_table_linear_default_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_linear_default_held,50,50,data/sets_pairs.csv
+sets_table_linear_default_inside,67,67,data/sets_pairs.csv
+sets_table_runs_realistic,240,240,data/sets_pairs.csv
+sets_table_realistic_widened_completed,29,29,data/sets_pairs.csv
+sets_table_realistic_widened_not_passed,101,101,data/sets_pairs.csv
+sets_table_realistic_widened_rung_not_left,51,51,data/sets_pairs.csv
+sets_table_realistic_widened_diverged,41,41,data/sets_pairs.csv
+sets_table_realistic_widened_law_fault,13,13,data/sets_pairs.csv
+sets_table_realistic_widened_tripped_envelope,4,4,data/sets_pairs.csv
+sets_table_realistic_widened_tripped_alignment,1,1,data/sets_pairs.csv
+sets_table_realistic_widened_held,0,0,data/sets_pairs.csv
+sets_table_realistic_widened_inside,44,44,data/sets_pairs.csv
+sets_table_realistic_default_completed,22,22,data/sets_pairs.csv
+sets_table_realistic_default_not_passed,42,42,data/sets_pairs.csv
+sets_table_realistic_default_rung_not_left,1,1,data/sets_pairs.csv
+sets_table_realistic_default_diverged,7,7,data/sets_pairs.csv
+sets_table_realistic_default_law_fault,35,35,data/sets_pairs.csv
+sets_table_realistic_default_tripped_envelope,68,68,data/sets_pairs.csv
+sets_table_realistic_default_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_realistic_default_held,65,65,data/sets_pairs.csv
+sets_table_realistic_default_inside,22,22,data/sets_pairs.csv
+sets_table_runs_strong,240,240,data/sets_pairs.csv
+sets_table_strong_widened_completed,10,10,data/sets_pairs.csv
+sets_table_strong_widened_not_passed,85,85,data/sets_pairs.csv
+sets_table_strong_widened_rung_not_left,83,83,data/sets_pairs.csv
+sets_table_strong_widened_diverged,43,43,data/sets_pairs.csv
+sets_table_strong_widened_law_fault,17,17,data/sets_pairs.csv
+sets_table_strong_widened_tripped_envelope,2,2,data/sets_pairs.csv
+sets_table_strong_widened_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_strong_widened_held,0,0,data/sets_pairs.csv
+sets_table_strong_widened_inside,16,16,data/sets_pairs.csv
+sets_table_strong_default_completed,1,1,data/sets_pairs.csv
+sets_table_strong_default_not_passed,6,6,data/sets_pairs.csv
+sets_table_strong_default_rung_not_left,0,0,data/sets_pairs.csv
+sets_table_strong_default_diverged,0,0,data/sets_pairs.csv
+sets_table_strong_default_law_fault,36,36,data/sets_pairs.csv
+sets_table_strong_default_tripped_envelope,137,137,data/sets_pairs.csv
+sets_table_strong_default_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_strong_default_held,60,60,data/sets_pairs.csv
+sets_table_strong_default_inside,1,1,data/sets_pairs.csv
+sets_table_runs_all,720,720,data/sets_pairs.csv
+sets_table_all_widened_completed,162,162,data/sets_pairs.csv
+sets_table_all_widened_not_passed,216,216,data/sets_pairs.csv
+sets_table_all_widened_rung_not_left,174,174,data/sets_pairs.csv
+sets_table_all_widened_diverged,117,117,data/sets_pairs.csv
+sets_table_all_widened_law_fault,42,42,data/sets_pairs.csv
+sets_table_all_widened_tripped_envelope,8,8,data/sets_pairs.csv
+sets_table_all_widened_tripped_alignment,1,1,data/sets_pairs.csv
+sets_table_all_widened_held,0,0,data/sets_pairs.csv
+sets_table_all_widened_inside,139,139,data/sets_pairs.csv
+sets_table_all_default_completed,116,116,data/sets_pairs.csv
+sets_table_all_default_not_passed,69,69,data/sets_pairs.csv
+sets_table_all_default_rung_not_left,1,1,data/sets_pairs.csv
+sets_table_all_default_diverged,7,7,data/sets_pairs.csv
+sets_table_all_default_law_fault,109,109,data/sets_pairs.csv
+sets_table_all_default_tripped_envelope,243,243,data/sets_pairs.csv
+sets_table_all_default_tripped_alignment,0,0,data/sets_pairs.csv
+sets_table_all_default_held,175,175,data/sets_pairs.csv
+sets_table_all_default_inside,90,90,data/sets_pairs.csv
+sets_repeat_jobs_side,60,60,data/sets_repeats.csv
+sets_repeat_jobs,120,120,data/sets_repeats.csv
+sets_repeat_runs,360,360,data/sets_repeats.csv
+sets_runs_all,1080,"1,080",data/sets_repeats.csv
+sets_repeat_structures,4,4,data/sets_repeats.csv
+sets_repeat_same_study,57,57,data/sets_repeats.csv
+sets_repeat_counted_study,54,54,data/sets_repeats.csv
+sets_repeat_error_median_study,0.0064329999999999995,0.006,data/sets_repeats.csv
+sets_repeat_error_largest_study,5.996811,6.00,data/sets_repeats.csv
+sets_repeat_error_over_study,5,5,data/sets_repeats.csv
+sets_repeat_exposure_median_study,0.010984,0.011,data/sets_repeats.csv
+sets_repeat_exposure_largest_study,5.97995,5.98,data/sets_repeats.csv
+sets_repeat_exposure_over_study,7,7,data/sets_repeats.csv
+sets_repeat_law_fault_jobs_study,6,6,data/sets_repeats.csv
+sets_repeat_plays_span_study,1.0,1,data/sets_repeats.csv
+sets_repeat_same_held_back,59,59,data/sets_repeats.csv
+sets_repeat_counted_held_back,54,54,data/sets_repeats.csv
+sets_repeat_error_median_held_back,0.00924,0.009,data/sets_repeats.csv
+sets_repeat_error_largest_held_back,6.659904,6.66,data/sets_repeats.csv
+sets_repeat_error_over_held_back,5,5,data/sets_repeats.csv
+sets_repeat_exposure_median_held_back,0.0227795,0.023,data/sets_repeats.csv
+sets_repeat_exposure_largest_held_back,5.013234,5.01,data/sets_repeats.csv
+sets_repeat_exposure_over_held_back,6,6,data/sets_repeats.csv
+sets_repeat_law_fault_jobs_held_back,6,6,data/sets_repeats.csv
+sets_repeat_plays_span_held_back,0.0,0,data/sets_repeats.csv
+sets_repeat_changed,4,4,data/sets_repeats.csv
+sets_repeat_rung_moved,1,1,data/sets_repeats.csv
+sets_repeat_rung_moved_error_span,2.743576,2.74,data/sets_repeats.csv
+sets_repeat_over_any,15,15,data/sets_repeats.csv
+sets_repeat_over_6x6_realistic,14,14,data/sets_repeats.csv
+guard_runs_checked,1440,"1,440",the run files' engine settings
+guard_settings_differ,11,11,the run files' engine settings
+guard_settings_unlisted,5,5,the run files' engine settings
+guard_default_max_peak_rise_db,10.0,10,the run files' engine settings
+guard_widened_max_peak_rise_db,120.0,120,the run files' engine settings
+guard_default_max_line_rise_db,10.0,10,the run files' engine settings
+guard_widened_max_line_rise_db,120.0,120,the run files' engine settings
+guard_default_first_drive_ratio,2.0,2,the run files' engine settings
+guard_widened_first_drive_ratio,10.0,10,the run files' engine settings
+guard_default_envelope_abort_frac,0.5,0.5,the run files' engine settings
+guard_widened_envelope_abort_frac,1.0,1,the run files' engine settings
+guard_default_envelope_points_out,1,1,the run files' engine settings
+guard_widened_envelope_points_out,64,64,the run files' engine settings
+guard_default_divergence_plays,3,3,the run files' engine settings
+guard_widened_divergence_plays,1000,1000,the run files' engine settings
+guard_default_max_drive_vrms,1.0,1.0,the run files' engine settings
+guard_widened_max_drive_vrms,0.01,0.01,the run files' engine settings
+guard_default_unseen_share_alarm_pct,5.0,5,the run files' engine settings
+guard_widened_unseen_share_alarm_pct,,none,the run files' engine settings
+guard_default_unseen_share_stop_pct,20.0,20,the run files' engine settings
+guard_widened_unseen_share_stop_pct,,none,the run files' engine settings
+guard_default_unseen_peak_alarm_pct,10.0,10,the run files' engine settings
+guard_widened_unseen_peak_alarm_pct,,none,the run files' engine settings
+guard_default_unseen_peak_stop_pct,25.0,25,the run files' engine settings
+guard_widened_unseen_peak_stop_pct,,none,the run files' engine settings

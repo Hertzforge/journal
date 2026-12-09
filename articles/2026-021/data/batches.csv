@@ -1,0 +1,4 @@
+batch,starts,start,end,wall_h,workers,done,failed,skipped,cpu_waits,highest_cpu_in_a_wait
+study,2,13:57:50,04:49:34,14.86,9,6706,0,4694,652,15.3
+study_a1,1,04:57:05,07:07:23,2.17,9,3000,0,0,81,13.49
+audit,1,18:55:53,02:38:38,7.71,9,6900,0,0,681,15.42

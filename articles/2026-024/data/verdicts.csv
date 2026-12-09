@@ -1,0 +1,6 @@
+arm,test1_db,test2_db,test3,test4,test5,worse_in,judged_by,overall
+least_effort,+15.55,-3.78,pass,fail,fail,realistic/level/own;realistic/stationary/own;realistic/transient/own,t1;t2;t3;t5,fail
+band_transition,+0.03,+0.00,pass,fail,,realistic/transient/own,t1;t2;t3;t4,fail
+gradient,+14.76,-2.06,pass,fail,,realistic/level/own;realistic/stationary/own;realistic/transient/own,t1;t2;t3;t4,fail
+paired,+28.05,+0.76,pass,fail,,realistic/level/own;realistic/stationary/own;realistic/transient/own,t1;t2;t3;t4,fail
+published,-3.04,+0.39,pass,fail,,realistic/level/own;realistic/stationary/own;realistic/transient/own,t1;t2;t3;t4,fail

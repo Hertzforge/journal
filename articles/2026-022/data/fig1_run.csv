@@ -1,0 +1,11 @@
+step,kind,label,where
+arm,controller,Arm the run,run.rs
+identify,controller,"Identify once, at the first rung's drive level",limits.rs DEFAULT_LEVEL_RULE
+predict,controller,"Prediction: first drive, reachable reference, unreachable part",predict.rs
+hold,guard,"Reach hold: per control, unreachable and untrusted share against the gate",run.rs:1457-1474
+review,controller,"Review, then test level",run.rs
+play,controller,Play the record at the rung,run.rs
+judge,controller,Judge every control,run.rs:2128
+law,law,The law: next drive from this play,law.rs (controller crate)
+guards,guard,"Guards on the new drive: clamps, caps, ceilings, envelope",clamp.rs; run.rs:1862-1880
+rung,guard,"Rung rule: play again, leave, or end (plateau, divergence)",run.rs:3035-3081

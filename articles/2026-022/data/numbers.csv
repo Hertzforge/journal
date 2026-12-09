@@ -1,0 +1,309 @@
+key,value,text,source
+shipped.matrix.gain.default,0.25,0.25,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, gain knob (default)"
+shipped.matrix.gain.min,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, gain knob (min)"
+shipped.matrix.gain.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, gain knob (max)"
+shipped.matrix.floor.default,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, floor knob (default)"
+shipped.matrix.floor.min,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, floor knob (min)"
+shipped.matrix.floor.max,0.3,0.3,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, floor knob (max)"
+shipped.matrix.condition_limit.default,1000.0,1000,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, condition_limit knob (default)"
+shipped.matrix.condition_limit.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, condition_limit knob (min)"
+shipped.matrix.condition_limit.max,10000.0,"10,000","crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, condition_limit knob (max)"
+shipped.matrix.start_scale_db.default,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, start_scale_db knob (default)"
+shipped.matrix.start_scale_db.min,-12.0,-12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, start_scale_db knob (min)"
+shipped.matrix.start_scale_db.max,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, start_scale_db knob (max)"
+shipped.matrix.max_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_db_per_play knob (default)"
+shipped.matrix.max_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_db_per_play knob (min)"
+shipped.matrix.max_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_db_per_play knob (max)"
+shipped.matrix.max_peak_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_peak_db_per_play knob (default)"
+shipped.matrix.max_peak_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_peak_db_per_play knob (min)"
+shipped.matrix.max_peak_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, max_peak_db_per_play knob (max)"
+shipped.matrix.growth_floor_db.default,40.0,40,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, growth_floor_db knob (default)"
+shipped.matrix.growth_floor_db.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, growth_floor_db knob (min)"
+shipped.matrix.growth_floor_db.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, matrix declaration, growth_floor_db knob (max)"
+shipped.gradient.gain.default,0.5,0.5,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, gain knob (default)"
+shipped.gradient.gain.min,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, gain knob (min)"
+shipped.gradient.gain.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, gain knob (max)"
+shipped.gradient.start_scale_db.default,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, start_scale_db knob (default)"
+shipped.gradient.start_scale_db.min,-12.0,-12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, start_scale_db knob (min)"
+shipped.gradient.start_scale_db.max,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, start_scale_db knob (max)"
+shipped.gradient.max_db_per_play.default,6.0,6,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_db_per_play knob (default)"
+shipped.gradient.max_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_db_per_play knob (min)"
+shipped.gradient.max_db_per_play.max,9.0,9,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_db_per_play knob (max)"
+shipped.gradient.max_peak_db_per_play.default,6.0,6,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_peak_db_per_play knob (default)"
+shipped.gradient.max_peak_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_peak_db_per_play knob (min)"
+shipped.gradient.max_peak_db_per_play.max,12.0,12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, max_peak_db_per_play knob (max)"
+shipped.gradient.growth_floor_db.default,40.0,40,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, growth_floor_db knob (default)"
+shipped.gradient.growth_floor_db.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, growth_floor_db knob (min)"
+shipped.gradient.growth_floor_db.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, gradient declaration, growth_floor_db knob (max)"
+shipped.paired.gain.default,0.5,0.5,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, gain knob (default)"
+shipped.paired.gain.min,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, gain knob (min)"
+shipped.paired.gain.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, gain knob (max)"
+shipped.paired.floor.default,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, floor knob (default)"
+shipped.paired.floor.min,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, floor knob (min)"
+shipped.paired.floor.max,0.3,0.3,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, floor knob (max)"
+shipped.paired.start_scale_db.default,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, start_scale_db knob (default)"
+shipped.paired.start_scale_db.min,-12.0,-12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, start_scale_db knob (min)"
+shipped.paired.start_scale_db.max,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, start_scale_db knob (max)"
+shipped.paired.max_db_per_play.default,6.0,6,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_db_per_play knob (default)"
+shipped.paired.max_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_db_per_play knob (min)"
+shipped.paired.max_db_per_play.max,9.0,9,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_db_per_play knob (max)"
+shipped.paired.max_peak_db_per_play.default,6.0,6,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_peak_db_per_play knob (default)"
+shipped.paired.max_peak_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_peak_db_per_play knob (min)"
+shipped.paired.max_peak_db_per_play.max,12.0,12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, max_peak_db_per_play knob (max)"
+shipped.paired.growth_floor_db.default,40.0,40,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, growth_floor_db knob (default)"
+shipped.paired.growth_floor_db.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, growth_floor_db knob (min)"
+shipped.paired.growth_floor_db.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, paired declaration, growth_floor_db knob (max)"
+shipped.followed.gain.default,0.25,0.25,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, gain knob (default)"
+shipped.followed.gain.min,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, gain knob (min)"
+shipped.followed.gain.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, gain knob (max)"
+shipped.followed.floor.default,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, floor knob (default)"
+shipped.followed.floor.min,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, floor knob (min)"
+shipped.followed.floor.max,0.3,0.3,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, floor knob (max)"
+shipped.followed.update_ratio.default,0.25,0.25,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, update_ratio knob (default)"
+shipped.followed.update_ratio.min,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, update_ratio knob (min)"
+shipped.followed.update_ratio.max,0.5,0.5,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, update_ratio knob (max)"
+shipped.followed.condition_limit.default,1000.0,1000,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, condition_limit knob (default)"
+shipped.followed.condition_limit.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, condition_limit knob (min)"
+shipped.followed.condition_limit.max,10000.0,"10,000","crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, condition_limit knob (max)"
+shipped.followed.noise_multiple.default,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_multiple knob (default)"
+shipped.followed.noise_multiple.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_multiple knob (min)"
+shipped.followed.noise_multiple.max,100.0,100,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_multiple knob (max)"
+shipped.followed.noise_db.default,-60.0,-60,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_db knob (default)"
+shipped.followed.noise_db.min,-120.0,-120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_db knob (min)"
+shipped.followed.noise_db.max,-20.0,-20,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, noise_db knob (max)"
+shipped.followed.start_scale_db.default,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, start_scale_db knob (default)"
+shipped.followed.start_scale_db.min,-12.0,-12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, start_scale_db knob (min)"
+shipped.followed.start_scale_db.max,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, start_scale_db knob (max)"
+shipped.followed.max_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_db_per_play knob (default)"
+shipped.followed.max_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_db_per_play knob (min)"
+shipped.followed.max_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_db_per_play knob (max)"
+shipped.followed.max_peak_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_peak_db_per_play knob (default)"
+shipped.followed.max_peak_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_peak_db_per_play knob (min)"
+shipped.followed.max_peak_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, max_peak_db_per_play knob (max)"
+shipped.followed.growth_floor_db.default,40.0,40,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, growth_floor_db knob (default)"
+shipped.followed.growth_floor_db.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, growth_floor_db knob (min)"
+shipped.followed.growth_floor_db.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, followed declaration, growth_floor_db knob (max)"
+shipped.tempered.gain.default,0.25,0.25,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, gain knob (default)"
+shipped.tempered.gain.min,0.05,0.05,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, gain knob (min)"
+shipped.tempered.gain.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, gain knob (max)"
+shipped.tempered.floor.default,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, floor knob (default)"
+shipped.tempered.floor.min,0.01,0.01,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, floor knob (min)"
+shipped.tempered.floor.max,0.3,0.3,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, floor knob (max)"
+shipped.tempered.margin_full.default,0.95,0.95,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, margin_full knob (default)"
+shipped.tempered.margin_full.min,0.85,0.85,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, margin_full knob (min)"
+shipped.tempered.margin_full.max,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, margin_full knob (max)"
+shipped.tempered.step_back_db.default,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, step_back_db knob (default)"
+shipped.tempered.step_back_db.min,0.1,0.1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, step_back_db knob (min)"
+shipped.tempered.step_back_db.max,6.0,6,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, step_back_db knob (max)"
+shipped.tempered.start_scale_db.default,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, start_scale_db knob (default)"
+shipped.tempered.start_scale_db.min,-12.0,-12,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, start_scale_db knob (min)"
+shipped.tempered.start_scale_db.max,0.0,0,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, start_scale_db knob (max)"
+shipped.tempered.max_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_db_per_play knob (default)"
+shipped.tempered.max_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_db_per_play knob (min)"
+shipped.tempered.max_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_db_per_play knob (max)"
+shipped.tempered.max_peak_db_per_play.default,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_peak_db_per_play knob (default)"
+shipped.tempered.max_peak_db_per_play.min,1.0,1,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_peak_db_per_play knob (min)"
+shipped.tempered.max_peak_db_per_play.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, max_peak_db_per_play knob (max)"
+shipped.tempered.growth_floor_db.default,40.0,40,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, growth_floor_db knob (default)"
+shipped.tempered.growth_floor_db.min,10.0,10,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, growth_floor_db knob (min)"
+shipped.tempered.growth_floor_db.max,120.0,120,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, tempered declaration, growth_floor_db knob (max)"
+shipped.condition_limit_default,1000.0,1000,"crates/hertzforge-law-sdk/src/twr_mimo/builtin.rs at main, DEFAULT_CONDITION_LIMIT"
+lawmath.matrix.gain,0.5,0.5,"crates/hertzforge-mimo-twr-law-math/src/matrix.rs, MatrixParams::default"
+lawmath.matrix.floor,0.05,0.05,"crates/hertzforge-mimo-twr-law-math/src/matrix.rs, MatrixParams::default"
+lawmath.start_scale_db,0.0,0,"crates/hertzforge-mimo-twr-law-math/src/matrix.rs, MatrixParams::default"
+lawmath.growth.max_db_per_play,6.0,6,"crates/hertzforge-mimo-twr-law-math/src/clamp.rs, GrowthLimits::default"
+lawmath.growth.max_peak_db_per_play,6.0,6,"crates/hertzforge-mimo-twr-law-math/src/clamp.rs, GrowthLimits::default"
+lawmath.growth.floor_db,40.0,40,"crates/hertzforge-mimo-twr-law-math/src/clamp.rs, GrowthLimits::default"
+lawmath.peak_clamp.bisection_steps,40,40,"crates/hertzforge-mimo-twr-law-math/src/clamp.rs, peak clamp loop"
+lawmath.gradient.gain,0.5,0.5,"crates/hertzforge-mimo-twr-law-math/src/gradient.rs, default"
+lawmath.paired.gain,0.5,0.5,"crates/hertzforge-mimo-twr-law-math/src/paired.rs, with_pairing"
+lawmath.paired.floor,0.05,0.05,"crates/hertzforge-mimo-twr-law-math/src/paired.rs, with_pairing"
+lawmath.followed.gain,0.25,0.25,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.followed.floor,0.01,0.01,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.followed.update_ratio,0.25,0.25,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.followed.condition_limit,1000.0,1000,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.followed.noise_multiple,10.0,10,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.followed.noise_db,-60.0,-60,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, default"
+lawmath.tempered.gain,0.25,0.25,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, default"
+lawmath.tempered.floor,0.01,0.01,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, default"
+lawmath.tempered.margin_full,0.95,0.95,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, default"
+lawmath.tempered.step_back_db,1.0,1,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, default"
+lawmath.followed.trust_floor,0.8,0.8,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, DEFAULT_TRUST_FLOOR"
+lawmath.tempered.trust_floor,0.8,0.8,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, DEFAULT_TRUST_FLOOR"
+lawmath.tempered.STEP_DOWN,0.5,0.5,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, STEP_DOWN"
+lawmath.tempered.STEP_UP,1.5,1.5,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, STEP_UP"
+lawmath.tempered.bands,21,21,"crates/hertzforge-mimo-twr-law-math/src/tempered.rs, band centres 1000 x 2^(k/3), k = -17 to 3"
+limits.ladder_db.0,-12.0,-12,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_LADDER_DB"
+limits.ladder_db.1,-9.0,-9,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_LADDER_DB"
+limits.ladder_db.2,-6.0,-6,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_LADDER_DB"
+limits.ladder_db.3,-3.0,-3,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_LADDER_DB"
+limits.ladder_db.4,0.0,0,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_LADDER_DB"
+limits.MAX_PLAYS_PER_RUNG,8.0,8,"crates/hertzforge-mimo-twr/src/limits.rs, MAX_PLAYS_PER_RUNG"
+limits.DEFAULT_GATE_PCT,10.0,10,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_GATE_PCT"
+limits.DEFAULT_COHERENCE_FLOOR,0.8,0.8,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_COHERENCE_FLOOR"
+limits.DEFAULT_IDENTIFICATION_LEVEL_DB,-20.0,-20,"crates/hertzforge-mimo-twr/src/limits.rs, DEFAULT_IDENTIFICATION_LEVEL_DB"
+limits.SETTLED_IMPROVEMENT_FRACTION,0.05,0.05,"crates/hertzforge-mimo-twr/src/limits.rs, SETTLED_IMPROVEMENT_FRACTION"
+limits.PLATEAU_MIN_PLAYS,2.0,2,"crates/hertzforge-mimo-twr/src/limits.rs, PLATEAU_MIN_PLAYS"
+limits.DIVERGED_RISES,2.0,2,"crates/hertzforge-mimo-twr/src/limits.rs, DIVERGED_RISES"
+limits.DIVERGED_FACTOR,1.5,1.5,"crates/hertzforge-mimo-twr/src/limits.rs, DIVERGED_FACTOR"
+limits.RUNG_LEAVE_MAX_TOLERANCES,5.0,5,"crates/hertzforge-mimo-twr/src/limits.rs, RUNG_LEAVE_MAX_TOLERANCES"
+limits.MAX_RISE_DB,120.0,120,"crates/hertzforge-mimo-twr/src/limits.rs, MAX_RISE_DB"
+limits.MIN_TRUSTED_SHARE,0.5,0.5,"crates/hertzforge-mimo-twr/src/limits.rs, MIN_TRUSTED_SHARE"
+limits.LINE_RISE_FLOOR_DB,40.0,40,"crates/hertzforge-mimo-twr/src/limits.rs, LINE_RISE_FLOOR_DB"
+limits.settled_percent,5.0,5,"crates/hertzforge-mimo-twr/src/limits.rs, SETTLED_IMPROVEMENT_FRACTION as a percentage"
+limits.plateau_window_upper,1.05,1.05,"crates/hertzforge-mimo-twr/src/limits.rs, 1 + SETTLED_IMPROVEMENT_FRACTION, the window (1 - s, 1 + s]"
+limits.diverged_errors,3.0,3,"crates/hertzforge-mimo-twr/src/limits.rs, DIVERGED_RISES + 1 errors"
+limits.diverged_play,3.0,3,"crates/hertzforge-mimo-twr/src/limits.rs, DIVERGED_RISES + 1, the play at which a steady rise trips the divergence rule"
+main.commit,0,5f78e193,git rev-parse origin/main
+diff.law_paths_lines,0,0,git diff --numstat 6eea7186 origin/main over the law paths: empty
+diff.controller_files,2,2,git diff --numstat 6eea7186 origin/main -- crates/hertzforge-mimo-twr
+diff.run.rs.added,9,9,"git diff --numstat 6eea7186 origin/main, crates/hertzforge-mimo-twr/src/run.rs"
+diff.run.rs.removed,6,6,"git diff --numstat 6eea7186 origin/main, crates/hertzforge-mimo-twr/src/run.rs"
+diff.mimo_twr_guards.rs.added,35,35,"git diff --numstat 6eea7186 origin/main, crates/hertzforge-mimo-twr/tests/mimo_twr_guards.rs"
+diff.mimo_twr_guards.rs.removed,0,0,"git diff --numstat 6eea7186 origin/main, crates/hertzforge-mimo-twr/tests/mimo_twr_guards.rs"
+walk_residual.draws,2000,2000,derive_walk.py printed output
+walk_residual.smallest_ratio,1.00018,1.000180,derive_walk.py printed output
+walk_settles.draws,300,300,derive_walk.py printed output
+walk_settles.weighted_ratio_low,1.006152,1.006152,derive_walk.py printed output
+walk_settles.weighted_ratio_high,1.298499,1.298499,derive_walk.py printed output
+inverse_largest_gain.gain_at_floor_0.05,10,10,derive_inverse.py printed output
+inverse_largest_gain.gain_at_floor_0.01,50,50,derive_inverse.py printed output
+interpolation_loss.delay_ms_10,10,10,derive_inverse.py printed output
+interpolation_loss.loss_percent_10,0.05,0.05,derive_inverse.py printed output
+interpolation_loss.grid_hz,1,1,derive_inverse.py printed output
+interpolation_loss.delay_ms_100,100,100,derive_inverse.py printed output
+interpolation_loss.loss_percent_100,4.89,4.89,derive_inverse.py printed output
+interpolation_loss.grid_hz,1,1,derive_inverse.py printed output
+interpolation_loss.delay_ms_250,250,250,derive_inverse.py printed output
+interpolation_loss.loss_percent_250,29.29,29.29,derive_inverse.py printed output
+interpolation_loss.grid_hz,1,1,derive_inverse.py printed output
+matrix_rate.s_1.000,1.0,1,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_1.000,8.0,8.0,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_1.000,3.3,3.3,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+matrix_rate.s_0.100,0.1,0.1,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_0.100,8.1,8.1,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_0.100,4.5,4.5,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+matrix_rate.s_0.050,0.05,0.05,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_0.050,8.4,8.4,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_0.050,8.0,8.0,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+matrix_rate.s_0.010,0.01,0.01,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_0.010,17.2,17.2,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_0.010,118.6,118.6,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+matrix_rate.s_0.005,0.005,0.005,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_0.005,44.9,44.9,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_0.005,464.0,464.0,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+matrix_rate.s_0.001,0.001,0.001,"derive_matrix.py printed output, plays table"
+matrix_rate.shipped_0.001,929.1,929.1,"derive_matrix.py printed output, shipped g 0.25 floor 0.01"
+matrix_rate.lawmath_0.001,11516.4,11516.4,"derive_matrix.py printed output, law math g 0.5 floor 0.05"
+best_gain.phi_30,30,30,derive_convergence.py printed output
+best_gain.plays_30,3.3,3.3,derive_convergence.py printed output
+best_gain.phi_60,60,60,derive_convergence.py printed output
+best_gain.plays_60,16.0,16.0,derive_convergence.py printed output
+best_gain.phi_80,80,80,derive_convergence.py printed output
+best_gain.plays_80,150.4,150.4,derive_convergence.py printed output
+transient_growth.radius,0.5,0.5,derive_convergence.py printed output
+transient_growth.sequence,0,1.00 5.02 5.01 3.75 2.50 1.56 0.94 0.55,"derive_convergence.py printed output, error over plays"
+moved_resonance.phase_at_one_bandwidth,90.0,90,derive_moved_resonance.py printed output
+moved_resonance.Q,10,10,derive_moved_resonance.py printed output
+moved_resonance.move_Q10,1.0512,1.0512,derive_moved_resonance.py printed output
+moved_resonance.Q,20,20,derive_moved_resonance.py printed output
+moved_resonance.move_Q20,1.0253,1.0253,derive_moved_resonance.py printed output
+moved_resonance.Q,50,50,derive_moved_resonance.py printed output
+moved_resonance.move_Q50,1.01,1.01,derive_moved_resonance.py printed output
+gradient_rate.gradient_0.5,17.2,17.2,derive_gradient.py printed output
+gradient_rate.matrix_0.5,8.0,8.0,derive_gradient.py printed output
+gradient_rate.gradient_0.1,459.4,459.4,derive_gradient.py printed output
+gradient_rate.matrix_0.1,8.1,8.1,derive_gradient.py printed output
+gradient_rate.gradient_0.01,46050.6,46050.6,derive_gradient.py printed output
+gradient_rate.matrix_0.01,17.2,17.2,derive_gradient.py printed output
+gradient_rate.crossover,0.70704,0.70704,derive_gradient.py printed output
+gradient_rate.at,0.8,0.8,derive_gradient.py printed output
+gradient_rate.gradient_at,5.97,5.97,derive_gradient.py printed output
+gradient_rate.matrix_at,8.01,8.01,derive_gradient.py printed output
+paired_coupling.coupling_0.5,0,0.5,derive_paired.py printed output
+paired_coupling.radius_0.5,0.7506,0.7506,derive_paired.py printed output
+paired_coupling.coupling_0.9,0,0.9,derive_paired.py printed output
+paired_coupling.radius_0.9,0.9501,0.9501,derive_paired.py printed output
+paired_coupling.coupling_1.1,0,1.1,derive_paired.py printed output
+paired_coupling.radius_1.1,1.0499,1.0499,derive_paired.py printed output
+paired_coupling.coupling_0.8j,0,0.8,derive_paired.py printed output
+paired_coupling.radius_0.8j,0.6407,0.6407,derive_paired.py printed output
+paired_coupling.coupling_1.2j,0,1.2,derive_paired.py printed output
+paired_coupling.radius_1.2j,0.7807,0.7807,derive_paired.py printed output
+followed_noise_test.m_1,1,1,derive_followed.py printed output
+followed_noise_test.sqrt_trace_1,0.991,0.991,derive_followed.py printed output
+followed_noise_test.m_4,4,4,derive_followed.py printed output
+followed_noise_test.sqrt_trace_4,2.005,2.005,derive_followed.py printed output
+followed_noise_test.m_12,12,12,derive_followed.py printed output
+followed_noise_test.sqrt_trace_12,3.455,3.455,derive_followed.py printed output
+followed_noise_test.threshold_over_total_1,10.09,10.09,derive_followed.py printed output
+followed_noise_test.threshold_over_total_4,4.99,4.99,derive_followed.py printed output
+followed_noise_test.threshold_over_total_12,2.89,2.89,derive_followed.py printed output
+tempered_margin.coherence_0.8,0.8,0.8,derive_tempered.py printed output
+tempered_margin.margin_0.8,0.0,0,derive_tempered.py printed output
+tempered_margin.coherence_0.7,0.7,0.7,derive_tempered.py printed output
+tempered_margin.margin_0.7,0.0,0,derive_tempered.py printed output
+tempered_margin.coherence_0.9,0.9,0.9,derive_tempered.py printed output
+tempered_margin.margin_0.9,0.6667,0.6667,derive_tempered.py printed output
+tempered_margin.coherence_0.95,0.95,0.95,derive_tempered.py printed output
+tempered_margin.margin_0.95,1.0,1,derive_tempered.py printed output
+tempered_margin.coherence_0.99,0.99,0.99,derive_tempered.py printed output
+tempered_margin.margin_0.99,1.0,1,derive_tempered.py printed output
+tempered_margin.step_back_power,1.2589,1.2589,derive_tempered.py printed output
+tempered_rises.rho_12.0,12.0,12,derive_tempered.py printed output
+tempered_rises.phi_0.0,0.0,0,derive_tempered.py printed output
+tempered_rises.grew_12.0,2.0,2,derive_tempered.py printed output
+tempered_rises.product_12.0,34.3,34.3,derive_tempered.py printed output
+tempered_rises.rho_8.0,8.0,8,derive_tempered.py printed output
+tempered_rises.phi_70.0,70.0,70,derive_tempered.py printed output
+tempered_rises.grew_8.0,2.19,2.19,derive_tempered.py printed output
+tempered_rises.product_8.0,14.3,14.3,derive_tempered.py printed output
+tempered_rises.rho_20.0,20.0,20,derive_tempered.py printed output
+tempered_rises.phi_50.0,50.0,50,derive_tempered.py printed output
+tempered_rises.grew_20.0,8.89,8.89,derive_tempered.py printed output
+tempered_rises.product_20.0,136.0,136,derive_tempered.py printed output
+tempered_90_degrees.phase,100,100,derive_tempered.py printed output
+tempered_90_degrees.fixed_growth,60.7,60.7,derive_tempered.py printed output
+tempered_90_degrees.steps,59,59,derive_tempered.py printed output
+tempered_90_degrees.no_step_back_largest,1.1302,1.1302,derive_tempered.py printed output
+tempered_90_degrees.step_back_largest,1.1239,1.1239,derive_tempered.py printed output
+tempered_90_degrees.step_back_last,1.0085,1.0085,derive_tempered.py printed output
+tempered_where_fixed_diverges.rho_12.0,12.0,12,derive_tempered.py printed output
+tempered_where_fixed_diverges.phi_0.0,0.0,0,derive_tempered.py printed output
+tempered_where_fixed_diverges.fixed_12.0,2.0,2.000,derive_tempered.py printed output
+tempered_where_fixed_diverges.rate_12.0,0.7478,0.7478,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_from,20,20,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_to,120,120,derive_tempered.py printed output
+tempered_where_fixed_diverges.rho_8.0,8.0,8,derive_tempered.py printed output
+tempered_where_fixed_diverges.phi_70.0,70.0,70,derive_tempered.py printed output
+tempered_where_fixed_diverges.fixed_8.0,1.906,1.906,derive_tempered.py printed output
+tempered_where_fixed_diverges.rate_8.0,0.9891,0.9891,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_from,20,20,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_to,120,120,derive_tempered.py printed output
+tempered_where_fixed_diverges.rho_6.0,6.0,6,derive_tempered.py printed output
+tempered_where_fixed_diverges.phi_60.0,60.0,60,derive_tempered.py printed output
+tempered_where_fixed_diverges.fixed_6.0,1.323,1.323,derive_tempered.py printed output
+tempered_where_fixed_diverges.rate_6.0,0.9689,0.9689,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_from,20,20,derive_tempered.py printed output
+tempered_where_fixed_diverges.plays_to,120,120,derive_tempered.py printed output
+tempered_bands.bands,21,21,derive_tempered.py printed output
+tempered_bands.centre_low,19.686,19.686,derive_tempered.py printed output
+tempered_bands.centre_high,2000.0,2000.0,derive_tempered.py printed output
+tempered_bands.edge_low,17.54,17.54,derive_tempered.py printed output
+tempered_bands.edge_high,2244.9,2244.9,derive_tempered.py printed output
+guard_growth_cap.quiet_line,0.01995,0.01995,derive_guards.py printed output
+guard_growth_cap.factor_6db,1.9953,1.9953,derive_guards.py printed output
+rung_rule.fall_4,4,4,derive_guards.py printed output
+rung_rule.fall_6,6,6,derive_guards.py printed output
+followed_noise_test.pass_one,10.0,10,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, noise_multiple / sqrt(m) for m drives, m = 1"
+followed_noise_test.pass_four,5.0,5,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, noise_multiple / sqrt(m) for m drives, m = 4"
+followed_noise_test.pass_twelve,2.9,2.9,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, noise_multiple / sqrt(m) for m drives, m = 12"
+followed_noise_test.m_twelve,12,12,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, noise_multiple / sqrt(m) for m drives, twelve drives"
+followed_blend_rate.factor,0.75,0.75,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, update_ratio w: 1 - w c at coherence c = 1"
+followed_blend_rate.plays,8.0,8.0,"crates/hertzforge-mimo-twr-law-math/src/followed.rs, update_ratio w: 1 - w c at coherence c = 1, plays for a tenfold fall"
+gradient_rate.gradient_1,3.3,3.3,"crates/hertzforge-mimo-twr-law-math/src/gradient.rs, gain g: 1 - g (s/s_line)^2 at s = s_line, plays for a tenfold fall"
+gradient_rate.s_1,1,1,"crates/hertzforge-mimo-twr-law-math/src/gradient.rs, gain g: 1 - g (s/s_line)^2 at s = s_line"
+check.faults,14,14,"data/facts.csv, independent_check_faults"
+guard_cap_bisection.bisection,40,40,"crates/hertzforge-mimo-twr-law-math/src/clamp.rs, peak clamp loop"
+tempered_rises.draws,2000,2000,"derive_tempered_bound.py printed output, non-normal two-drive line"
+fig3.gain,0.25,0.25,"derive_tempered.py, GAIN"

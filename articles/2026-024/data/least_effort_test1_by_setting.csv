@@ -1,0 +1,6 @@
+setting,key,test1_median_db
+"drive penalty 0.001, converged",fixed_rho0.001,0.0569
+"drive penalty 0.003, converged",fixed_rho0.003,4.2934
+"drive penalty 0.01, converged",fixed_rho0.01,8.2824
+"no drive penalty, step 3.0, at the recorded plays",rho0_mu3_at_plays,15.0236
+"screen settings, at the recorded plays (closed form)",screen_at_plays,15.1137
