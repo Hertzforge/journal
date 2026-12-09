@@ -75,7 +75,7 @@ PRIVATE = re.compile('|'.join([
     r'Did_Not_Work', r'Claims_Ledger', r'Derivations(?:_Check\w*)?\.md', r'Experiment_Log',
     r'Candidate_Laws', r'How_This_Was_Made', r'Agreement_2_Plan', r'\bsession[ _-]?log',
     r'Session_Log', r'\b0[0-9]_[A-Z][A-Za-z_]+', r'\bRegister S\d', r'\bsource notes? S\d',
-    r'\bexperiments/', r'(?<![\w.$/-])out/', r'/Users/', r'~/', r'KCSC',
+    r'\bexperiments/', r'(?<![\w.$/-])out/', r'/Users/', r'~/', r'KC' r'SC',  # split, so the name is not written whole
 ]), re.IGNORECASE)
 # The same ids in lower case at the head of a key or a key's part (e19_, c7_, d2b_, r14_, e16e17_), as
 # a released CSV would carry them in a key column. Case-sensitive, and CSV cells only.
