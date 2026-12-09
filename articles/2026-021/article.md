@@ -760,7 +760,7 @@ The suite, draft 0.1, is published as a data set, DOI 10.5281/zenodo.25003868, w
 maker, the case writer, the scorer, the claims rule, the Python version and the format document. The
 data set holds each problem's small files, a SHA-256 list of every problem file and the steps to
 remake the problems' bulk files, which a full remake of all 610 structures matched; the bulk files
-themselves, about 213 GB, are not in it, since a Zenodo record holds at most 50 GB. The study's,
+themselves, about 216 GB, are not in it, since a Zenodo record holds at most 50 GB. The study's,
 Amendment 1's and the audit's run records and scorecards with each batch's log (the study's with the
 3,000 first linear runs that Amendment 1 superseded), the readings file, the claims file, the auditor's verdicts and its
 readings of the audit runs, the second agreement's proof runs, and the run records, scorecards and

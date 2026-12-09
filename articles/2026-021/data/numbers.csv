@@ -1112,7 +1112,7 @@ audit_runs,6900,"6,900",data/facts.csv
 jobs,11400,"11,400",data/facts.csv
 a1_runs,3000,"3,000",data/facts.csv
 suite_remade_structures,610,610,data/facts.csv
-suite_bulk_gb,213,213,data/facts.csv
+suite_bulk_gb,216,216,data/facts.csv
 a1_median_lo_a,4.2,4.2,data/facts.csv
 a1_median_lo_b,5.0,5.0,data/facts.csv
 a1_max_a,16.0,16,data/facts.csv
