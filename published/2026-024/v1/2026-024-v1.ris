@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Multi-Shaker Time Waveform Replication: Control Laws That Failed a Pre-Build Screen in Simulation, and Why
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-024
+PY  - 2026
+DA  - 2026/12/09
+ET  - Version 1
+DO  - 10.5281/zenodo.25003924
+UR  - https://hertzforge.com/journal/2026-024/v1/
+AB  - Multi-shaker time waveform replication corrects every drive between plays of a record until the controls reproduce it. Before Hertzforge's MIMO TWR module was built, candidate control laws were run against its default law, matrix, in a screen with a pass rule set in its plan: 1,080 runs on 18 simulated structures. This article reports what failed that rule and why, as far as the record shows. leasteffort, a norm-optimal step with a penalty on the drive, was the one candidate eligible for the build that the screen rejected: its error on the linear structures was 15.55 dB over matrix’s in the median against a line of 0.5 dB, and on the nonlinear Field references it cut the drive but raised the error past its line. An offline closed form shows that its step size sets what the screen read, and that its drive penalty alone would fail the same test even fully converged. The band transition, which gives up half the controls above a chosen frequency, was slow on references the shakers can reach, losing on the controls it gave up; on references they cannot fully reach it lost on every control and moves toward a wrong fixed point. Two built-in laws run as baselines, gradient and paired, and the fixed-gain iteration in its published form, at a gain and threshold this effort chose, also failed the rule; for the built-ins this is a testbed result that does not stand for the shipped laws. Every law ran at one untuned setting with one noise sequence: what is claimed is that each did not work as built, not that it cannot work.
+ER  - 

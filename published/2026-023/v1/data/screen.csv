@@ -1,0 +1,5 @@
+arm,shipped_as,test1_db,test2_db,test3,test4,overall,ends_linear,diverged_linear,ends_realistic,diverged_realistic,ends_strong,diverged_strong
+matrix_updating,followed,0.06,-0.78,pass,pass,pass,26,0,18,0,8,0
+gain_rule,tempered,0.07,-0.02,pass,pass,pass,24,0,18,0,0,2
+gradient,gradient,14.76,-2.06,pass,fail,fail,0,0,0,1,0,6
+paired,paired,28.05,0.76,pass,fail,fail,0,36,0,36,0,36

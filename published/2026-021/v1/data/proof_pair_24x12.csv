@@ -1,0 +1,5 @@
+arm,ident,noise_rms,law_misses,detail,plays,engine_class,law_calls,first_call_s,longest_call_s,calls_over_budget,over_budget_s,budget_s
+"engine, exact model, in the proof batch",ideal_frf,0.0,3,8 plays at 0 dB without a pass,30,not_passed,30,5.82,5.82,3,4.34 4.84 4.13,16 4
+"engine, exact model, run again on its own",ideal_frf,0.0,3,8 plays at 0 dB without a pass,32,not_passed,32,3.21,9.09,3,4.47 9.09 4.07,16 4
+"Python loop, exact model (no budget)",,0.0,,rung 0.0,29,not_passed,28,7.91,14.81,0,,
+"engine, its own identification, in the proof batch",engine,0.0,3,"the law missed 3 calls in a row: the control law took 4220.9 ms, over its 4000.0 ms budget",3,law_fault,3,4.3,4.51,2,4.51 4.16,16 4

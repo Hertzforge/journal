@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - The MIMO TWR Suite of the Open Benchmark Set: Waveform Replication Problems on the Random Suite's Structures
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-021
+PY  - 2026
+DA  - 2026/12/09
+ET  - Version 1
+DO  - 10.5281/zenodo.25003916
+UR  - https://hertzforge.com/journal/2026-021/v1/
+AB  - The Open Benchmark Set gives control laws for multi-shaker vibration tests shared simulated problems, a fair run and a fixed scorecard. This article proposes its fourth suite, MIMO time waveform replication (TWR): 16 s records played on the MIMO Random suite's structures, 380 in all, each with three kinds of record (stationary, a changing level, transients on a background) and two kinds of reference, one the shakers can reach exactly and one forced from points the shakers do not drive, whose unreachable part is stored with the problem. Full level is sized so that a record moves each structure's modes as far as Random's full level does. Runs are scored under several readings against stated lines. Only the 5 percent line comes from the standard (MIL-STD-810H Method 525.2, paragraph 4.5.3); the 10 percent line is the engine's gate and the exposure and drive lines are the benchmark's own, since Method 527.2 Annex C applies 525.2's metrics to several exciters but leaves the tolerance not well quantified. Before any audit run, a fixed rule turned the study's 11,400 runs of record into claims, and an independent audit tested each on 230 held-back structures. This article's own claims are the 83 effects of the structure: every one says the level-dependent structures are harder, 82 hold on the held-back structures and 1 holds weaker. On the largest system the engine's result can depend on the machine's speed, because its law-call budget is wall-clock time: on one proof case, a run with the engine's own identification ended as a fault after three missed calls in a row. Everything here is simulation.
+ER  - 

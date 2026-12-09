@@ -1,0 +1,193 @@
+structure,ref_kind,setting,plays,worst_pct
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",1,89.5113
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",8,69.9815
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",16,65.9837
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",24,63.4149
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",40,59.6537
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",100,51.3429
+frame-6x6_s00,own,"screen (rho 0.01, mu 3.0)",200,44.8459
+frame-6x6_s00,own,mu 1.0,1,80.2586
+frame-6x6_s00,own,mu 1.0,8,63.5417
+frame-6x6_s00,own,mu 1.0,16,58.2446
+frame-6x6_s00,own,mu 1.0,24,54.5964
+frame-6x6_s00,own,mu 1.0,40,49.6389
+frame-6x6_s00,own,fixed point,inf,38.3824
+frame-6x6_s00,own,recorded level,18,62.4943
+frame-6x6_s00,own,recorded stationary,18,64.7922
+frame-6x6_s00,own,recorded transient,18,61.7560
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",1,90.7475
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",8,75.5312
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",16,75.3778
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",24,75.2822
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",40,74.9936
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",100,74.4660
+frame-6x6_s00,field,"screen (rho 0.01, mu 3.0)",200,72.3363
+frame-6x6_s00,field,mu 1.0,1,82.7413
+frame-6x6_s00,field,mu 1.0,8,75.1207
+frame-6x6_s00,field,mu 1.0,16,74.7338
+frame-6x6_s00,field,mu 1.0,24,74.5960
+frame-6x6_s00,field,mu 1.0,40,74.0980
+frame-6x6_s00,field,fixed point,inf,65.9870
+frame-6x6_s00,field,recorded level,17,73.1037
+frame-6x6_s00,field,recorded stationary,17,74.9300
+frame-6x6_s00,field,recorded transient,17,75.0400
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",1,88.4037
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",8,63.2762
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",16,56.0086
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",24,51.4641
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",40,45.5309
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",100,35.4557
+frame-6x6_s01,own,"screen (rho 0.01, mu 3.0)",200,29.5896
+frame-6x6_s01,own,mu 1.0,1,77.3785
+frame-6x6_s01,own,mu 1.0,8,51.7669
+frame-6x6_s01,own,mu 1.0,16,43.6197
+frame-6x6_s01,own,mu 1.0,24,39.0223
+frame-6x6_s01,own,mu 1.0,40,33.8093
+frame-6x6_s01,own,fixed point,inf,24.9773
+frame-6x6_s01,own,recorded level,19,55.5196
+frame-6x6_s01,own,recorded stationary,19,56.4938
+frame-6x6_s01,own,recorded transient,19,56.5031
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",1,93.5438
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",8,77.6885
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",16,71.2969
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",24,67.0379
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",40,63.5948
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",100,56.6151
+frame-6x6_s01,field,"screen (rho 0.01, mu 3.0)",200,51.1327
+frame-6x6_s01,field,mu 1.0,1,87.0191
+frame-6x6_s01,field,mu 1.0,8,67.2901
+frame-6x6_s01,field,mu 1.0,16,62.3615
+frame-6x6_s01,field,mu 1.0,24,59.3101
+frame-6x6_s01,field,mu 1.0,40,55.1819
+frame-6x6_s01,field,fixed point,inf,45.5224
+frame-6x6_s01,field,recorded level,16,74.5511
+frame-6x6_s01,field,recorded stationary,16,73.8858
+frame-6x6_s01,field,recorded transient,17,72.8813
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",1,87.8474
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",8,58.8260
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",16,49.3957
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",24,43.5872
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",40,36.2327
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",100,25.4231
+frame-6x6_s02,own,"screen (rho 0.01, mu 3.0)",200,20.8166
+frame-6x6_s02,own,mu 1.0,1,75.6715
+frame-6x6_s02,own,mu 1.0,8,44.0241
+frame-6x6_s02,own,mu 1.0,16,34.0223
+frame-6x6_s02,own,mu 1.0,24,28.9285
+frame-6x6_s02,own,mu 1.0,40,24.0198
+frame-6x6_s02,own,fixed point,inf,17.9862
+frame-6x6_s02,own,recorded level,20,47.7350
+frame-6x6_s02,own,recorded stationary,20,47.8837
+frame-6x6_s02,own,recorded transient,20,48.4410
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",1,91.7074
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",8,76.5703
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",16,72.6905
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",24,70.0750
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",40,66.3978
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",100,59.2269
+frame-6x6_s02,field,"screen (rho 0.01, mu 3.0)",200,54.5346
+frame-6x6_s02,field,mu 1.0,1,84.4205
+frame-6x6_s02,field,mu 1.0,8,70.1528
+frame-6x6_s02,field,mu 1.0,16,65.0707
+frame-6x6_s02,field,mu 1.0,24,61.8661
+frame-6x6_s02,field,mu 1.0,40,57.9375
+frame-6x6_s02,field,fixed point,inf,49.8787
+frame-6x6_s02,field,recorded level,17,73.6766
+frame-6x6_s02,field,recorded stationary,17,74.3940
+frame-6x6_s02,field,recorded transient,17,73.6445
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",1,88.4788
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",8,59.8271
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",16,50.4372
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",24,45.1186
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",40,38.6989
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",100,28.4971
+frame-12x6_s00,own,"screen (rho 0.01, mu 3.0)",200,22.8784
+frame-12x6_s00,own,mu 1.0,1,76.6657
+frame-12x6_s00,own,mu 1.0,8,45.5329
+frame-12x6_s00,own,mu 1.0,16,36.7364
+frame-12x6_s00,own,mu 1.0,24,32.0536
+frame-12x6_s00,own,mu 1.0,40,26.8943
+frame-12x6_s00,own,fixed point,inf,19.4783
+frame-12x6_s00,own,recorded level,19,51.3609
+frame-12x6_s00,own,recorded stationary,19,51.0493
+frame-12x6_s00,own,recorded transient,20,48.9081
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",1,93.5537
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",8,79.2942
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",16,74.1171
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",24,70.3907
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",40,64.6479
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",100,51.6026
+frame-12x6_s00,field,"screen (rho 0.01, mu 3.0)",200,43.3936
+frame-12x6_s00,field,mu 1.0,1,87.3707
+frame-12x6_s00,field,mu 1.0,8,70.5620
+frame-12x6_s00,field,mu 1.0,16,62.4436
+frame-12x6_s00,field,mu 1.0,24,56.6904
+frame-12x6_s00,field,mu 1.0,40,49.0541
+frame-12x6_s00,field,fixed point,inf,37.7569
+frame-12x6_s00,field,recorded level,16,77.7013
+frame-12x6_s00,field,recorded stationary,16,76.6440
+frame-12x6_s00,field,recorded transient,17,73.2843
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",1,88.0775
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",8,55.2580
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",16,43.0146
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",24,36.2978
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",40,28.8689
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",100,18.9886
+frame-12x6_s01,own,"screen (rho 0.01, mu 3.0)",200,14.6709
+frame-12x6_s01,own,mu 1.0,1,75.1911
+frame-12x6_s01,own,mu 1.0,8,36.9223
+frame-12x6_s01,own,mu 1.0,16,26.8446
+frame-12x6_s01,own,mu 1.0,24,22.1932
+frame-12x6_s01,own,mu 1.0,40,17.6841
+frame-12x6_s01,own,fixed point,inf,12.3831
+frame-12x6_s01,own,recorded level,21,41.1090
+frame-12x6_s01,own,recorded stationary,21,41.1659
+frame-12x6_s01,own,recorded transient,21,41.8164
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",1,88.1822
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",8,57.7120
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",16,47.5442
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",24,41.9471
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",40,37.0252
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",100,30.1440
+frame-12x6_s01,field,"screen (rho 0.01, mu 3.0)",200,25.6123
+frame-12x6_s01,field,mu 1.0,1,75.7061
+frame-12x6_s01,field,mu 1.0,8,42.3533
+frame-12x6_s01,field,mu 1.0,16,35.7064
+frame-12x6_s01,field,mu 1.0,24,32.5910
+frame-12x6_s01,field,mu 1.0,40,28.9380
+frame-12x6_s01,field,fixed point,inf,21.2800
+frame-12x6_s01,field,recorded level,20,45.8444
+frame-12x6_s01,field,recorded stationary,20,45.9250
+frame-12x6_s01,field,recorded transient,20,49.0540
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",1,83.9050
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",8,49.8704
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",16,43.1789
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",24,39.4736
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",40,34.8667
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",100,27.6717
+frame-12x6_s02,own,"screen (rho 0.01, mu 3.0)",200,23.6602
+frame-12x6_s02,own,mu 1.0,1,68.6565
+frame-12x6_s02,own,mu 1.0,8,39.7409
+frame-12x6_s02,own,mu 1.0,16,33.4524
+frame-12x6_s02,own,mu 1.0,24,30.1386
+frame-12x6_s02,own,mu 1.0,40,26.5529
+frame-12x6_s02,own,fixed point,inf,20.0799
+frame-12x6_s02,own,recorded level,20,41.6163
+frame-12x6_s02,own,recorded stationary,21,40.9515
+frame-12x6_s02,own,recorded transient,20,43.2991
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",1,89.3164
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",8,68.5409
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",16,63.6323
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",24,60.4626
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",40,56.2361
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",100,49.1252
+frame-12x6_s02,field,"screen (rho 0.01, mu 3.0)",200,44.8287
+frame-12x6_s02,field,mu 1.0,1,79.6326
+frame-12x6_s02,field,mu 1.0,8,60.6511
+frame-12x6_s02,field,mu 1.0,16,54.8750
+frame-12x6_s02,field,mu 1.0,24,51.6306
+frame-12x6_s02,field,mu 1.0,40,47.9466
+frame-12x6_s02,field,fixed point,inf,40.5462
+frame-12x6_s02,field,recorded level,18,65.6949
+frame-12x6_s02,field,recorded stationary,18,65.6491
+frame-12x6_s02,field,recorded transient,18,64.4101

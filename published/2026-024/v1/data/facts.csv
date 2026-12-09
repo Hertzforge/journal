@@ -1,0 +1,99 @@
+key,value,label
+review_rows,1182,the screen's independent review
+review_diffs,0,the screen's independent review
+review_tests,12,the screen's independent review
+review_least_effort_t1_dom,16.02,the screen's independent review
+review_least_effort_drive_dom,-13.96,the screen's independent review
+review_least_effort_err_dom,4.33,the screen's independent review
+review_least_effort_t2_dom,-4.53,the screen's independent review
+review_reruns,3,the screen's independent review
+le_closed_form_check_diff,5.934e-16,the diagnosis: the closed form's check
+le_terms_horizon,200,the diagnosis: least_effort's terms alone
+diag_expect_drive_rise_up,487,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_pairs,631,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_pct,77,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_expected,90,the diagnosis's scoring of its expectations
+diag_expect_fixed_gap_expected_db,10,the diagnosis's scoring of its expectations
+diag_expect_lower_cases,2,the diagnosis's scoring of its expectations
+diag_expect_lower_of,12,the diagnosis's scoring of its expectations
+diag_expect_fixed_point_line,9.35,the diagnosis's scoring of its expectations
+diag_expect_subset_within,1,the diagnosis's scoring of its expectations
+diag_expect_growth_lo,7,the diagnosis's scoring of its expectations
+diag_expect_growth_hi,10,the diagnosis's scoring of its expectations
+diag_expect_growth_ratio_lo,1.13,the diagnosis's scoring of its expectations
+diag_expect_growth_ratio_hi,1.20,the diagnosis's scoring of its expectations
+diag_expect_outside_met,5,the diagnosis's scoring of its expectations
+diag_expect_outside_of,6,the diagnosis's scoring of its expectations
+diag_expect_outside_s00,70.2,the diagnosis's scoring of its expectations
+diag_expect_outside_lo,85.1,the diagnosis's scoring of its expectations
+diag_expect_outside_hi,109.4,the diagnosis's scoring of its expectations
+diag_expect_times_times,5,the diagnosis's scoring of its expectations
+diag_expect_times_met,1,the diagnosis's scoring of its expectations
+gradient_rate_gradient_plays,459.4,the derivation record
+gradient_rate_matrix_plays,8.1,the derivation record
+paired_coupling_radius,1.0499,the derivation record
+paired_coupling_cross,1.1,the derivation record
+tuning_run_time_expect,100,the record of what did not work
+tuning_run_time_lo,2,the record of what did not work
+tuning_run_time_hi,3,the record of what did not work
+tuning_run_time_s_lo,1.0,the record of what did not work
+tuning_run_time_s_hi,1.4,the record of what did not work
+tuning_run_time_frames,131 072,the record of what did not work
+tuning_tikhonov_floor,0.05,the record of what did not work
+tuning_tikhonov_from,53,the record of what did not work
+tuning_tikhonov_to,33,the record of what did not work
+tuning_tikhonov_plays,eight,the record of what did not work
+tuning_rung_rung,-12 dB,the record of what did not work
+tuning_rung_n,four,the record of what did not work
+tuning_truncation_a,100,the record of what did not work
+tuning_truncation_b,1 000,the record of what did not work
+tuning_off_lo,109,the record of what did not work
+tuning_off_hi,238,the record of what did not work
+tuning_off_plays,8.4,the record of what did not work
+tuning_gain_gain,1,the record of what did not work
+tuning_gain_pct,479,the record of what did not work
+tuning_gain_pts,0.5,the record of what did not work
+tuning_full_level_pct,2 977,the record of what did not work
+tuning_tall_lo,1.2,the record of what did not work
+tuning_tall_hi,8.6,the record of what did not work
+tuning_tall_n,8,the record of what did not work
+tuning_realistic_lo,5.6,the record of what did not work
+tuning_realistic_hi,8.2,the record of what did not work
+tuning_realistic_n,3,the record of what did not work
+tuning_realistic_of,4,the record of what did not work
+tuning_realistic_dlo,3.5,the record of what did not work
+tuning_realistic_dhi,6.4,the record of what did not work
+tuning_square_frame_n,10,the record of what did not work
+tuning_square_frame_of,12,the record of what did not work
+tuning_square_frame_lo,11.9,the record of what did not work
+tuning_square_frame_hi,186.4,the record of what did not work
+tuning_square_frame_div,12,the record of what did not work
+tuning_square_frame_div0,8,the record of what did not work
+tuning_square_frame_drive,30.49,the record of what did not work
+tuning_rows_m,7,the record of what did not work
+tuning_rows_mof,12,the record of what did not work
+tuning_rows_g,1,the record of what did not work
+tuning_rows_gof,12,the record of what did not work
+tuning_rows_p,0,the record of what did not work
+tuning_rows_pof,11,the record of what did not work
+le_mu_from,1.0,the record of what did not work
+le_mu_to,3.0,the record of what did not work
+tuning_expect_realistic_lo,9.3,the experiment log
+tuning_expect_realistic_hi,17.6,the experiment log
+tuning_expect_tall_lo,5.2,the experiment log
+tuning_expect_tall_hi,13.7,the experiment log
+batch_done,1162,the experiment log
+batch_skipped,20,the experiment log
+batch_failed,0,the experiment log
+batch_hours,2.0,the experiment log
+fit_prep,36,the second agreement's plan
+fit_runs,360,the second agreement's plan
+fit_failed,0,the second agreement's plan
+fit_bt_ends,15,the second agreement's plan
+fit_bt_ends_screen,13,the second agreement's plan
+fit_mx_ends,24,the second agreement's plan
+fit_mx_ends_screen,25,the second agreement's plan
+fitted_rerun_prep,72,the experiment log
+fitted_rerun_runs,288,the experiment log
+t45_min,27,the fitted step's tests 2 to 5
+t45_s,32,the fitted step's tests 2 to 5

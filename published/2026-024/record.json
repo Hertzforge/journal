@@ -1,0 +1,28 @@
+{
+  "id": "2026-024",
+  "title": "Multi-Shaker Time Waveform Replication: Control Laws That Failed a Pre-Build Screen in Simulation, and Why",
+  "type": "Negative Result",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "first_published": "2026-12-09",
+  "latest": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "First published.",
+      "doi": "10.5281/zenodo.25003924"
+    }
+  ],
+  "doi_latest": "10.5281/zenodo.25003923",
+  "status": "Review open",
+  "retraction": "",
+  "thread": "",
+  "reviews": [],
+  "sample": false
+}

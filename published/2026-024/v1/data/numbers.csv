@@ -1,0 +1,468 @@
+key,value,text,source
+least_effort_t1_db,15.55246100734162,+15.55,"the screen's verdicts, least_effort.t1.median_db"
+least_effort_t2_db,-3.7793122609328593,-3.78,"the screen's verdicts, least_effort.t2.median_db"
+least_effort_t3_med,40.0,40,"the screen's verdicts, least_effort.t3.median_candidate"
+least_effort_t3_played,17.0,17,"the screen's verdicts, least_effort.proposed_t3.median_candidate"
+least_effort_overall,fail,fail,"the screen's verdicts, least_effort.overall"
+least_effort_t4_realistic/level/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_realistic/level/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_realistic/stationary/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_realistic/stationary/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_realistic/transient/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_realistic/transient/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/level/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/level/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/stationary/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/stationary/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/transient/field_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+least_effort_t4_strong/transient/own_ends,0,0,"the screen's verdicts, least_effort.t4.cells"
+band_transition_t1_db,0.03193862516945524,+0.03,"the screen's verdicts, band_transition.t1.median_db"
+band_transition_t2_db,0.0,+0.00,"the screen's verdicts, band_transition.t2.median_db"
+band_transition_t3_med,40.0,40,"the screen's verdicts, band_transition.t3.median_candidate"
+band_transition_t3_played,18.0,18,"the screen's verdicts, band_transition.proposed_t3.median_candidate"
+band_transition_overall,fail,fail,"the screen's verdicts, band_transition.overall"
+band_transition_t4_realistic/level/field_ends,1,1,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_realistic/level/own_ends,4,4,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_realistic/stationary/field_ends,1,1,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_realistic/stationary/own_ends,3,3,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_realistic/transient/field_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_realistic/transient/own_ends,4,4,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/level/field_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/level/own_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/stationary/field_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/stationary/own_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/transient/field_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+band_transition_t4_strong/transient/own_ends,0,0,"the screen's verdicts, band_transition.t4.cells"
+gradient_t1_db,14.764469459911737,+14.76,"the screen's verdicts, gradient.t1.median_db"
+gradient_t2_db,-2.063810350575439,-2.06,"the screen's verdicts, gradient.t2.median_db"
+gradient_t3_med,40.0,40,"the screen's verdicts, gradient.t3.median_candidate"
+gradient_t3_played,16.0,16,"the screen's verdicts, gradient.proposed_t3.median_candidate"
+gradient_overall,fail,fail,"the screen's verdicts, gradient.overall"
+gradient_t4_realistic/level/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_realistic/level/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_realistic/stationary/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_realistic/stationary/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_realistic/transient/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_realistic/transient/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/level/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/level/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/stationary/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/stationary/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/transient/field_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+gradient_t4_strong/transient/own_ends,0,0,"the screen's verdicts, gradient.t4.cells"
+paired_t1_db,28.053539731641976,+28.05,"the screen's verdicts, paired.t1.median_db"
+paired_t2_db,0.7644296794763652,+0.76,"the screen's verdicts, paired.t2.median_db"
+paired_t3_med,40.0,40,"the screen's verdicts, paired.t3.median_candidate"
+paired_t3_played,4.0,4,"the screen's verdicts, paired.proposed_t3.median_candidate"
+paired_overall,fail,fail,"the screen's verdicts, paired.overall"
+paired_t4_realistic/level/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_realistic/level/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_realistic/stationary/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_realistic/stationary/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_realistic/transient/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_realistic/transient/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/level/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/level/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/stationary/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/stationary/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/transient/field_ends,0,0,"the screen's verdicts, paired.t4.cells"
+paired_t4_strong/transient/own_ends,0,0,"the screen's verdicts, paired.t4.cells"
+published_t1_db,-3.0432017518605257,-3.04,"the screen's verdicts, published.t1.median_db"
+published_t2_db,0.38578715138798847,+0.39,"the screen's verdicts, published.t2.median_db"
+published_t3_med,40.0,40,"the screen's verdicts, published.t3.median_candidate"
+published_t3_played,14.0,14,"the screen's verdicts, published.proposed_t3.median_candidate"
+published_overall,fail,fail,"the screen's verdicts, published.overall"
+published_t4_realistic/level/field_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_realistic/level/own_ends,2,2,"the screen's verdicts, published.t4.cells"
+published_t4_realistic/stationary/field_ends,1,1,"the screen's verdicts, published.t4.cells"
+published_t4_realistic/stationary/own_ends,2,2,"the screen's verdicts, published.t4.cells"
+published_t4_realistic/transient/field_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_realistic/transient/own_ends,3,3,"the screen's verdicts, published.t4.cells"
+published_t4_strong/level/field_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_strong/level/own_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_strong/stationary/field_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_strong/stationary/own_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_strong/transient/field_ends,0,0,"the screen's verdicts, published.t4.cells"
+published_t4_strong/transient/own_ends,0,0,"the screen's verdicts, published.t4.cells"
+matrix_t3_played,24.0,24,"the screen's verdicts, proposed_t3.median_matrix"
+le_t5_drive_db,-11.665516195708875,-11.67,"the screen's verdicts, least_effort.t5"
+le_t5_err_db,4.012678147760814,+4.01,"the screen's verdicts, least_effort.t5"
+le_t5_n,36,36,"the screen's verdicts, least_effort.t5.n"
+le_t5_drive_cut_db,11.665516195708875,11.67,"the screen's verdicts, least_effort.t5 (drive under matrix, as a cut)"
+gradient_t5_drive_db,-9.553717687149634,-9.55,"the screen's verdicts, gradient.t5 (not judged)"
+gradient_t5_err_db,3.8486363244319506,+3.85,"the screen's verdicts, gradient.t5 (not judged)"
+paired_t5_drive_db,4.182190978104747,+4.18,"the screen's verdicts, paired.t5 (not judged)"
+paired_t5_err_db,16.053430604930078,+16.05,"the screen's verdicts, paired.t5 (not judged)"
+published_t5_drive_db,1.5816910899679417,+1.58,"the screen's verdicts, published.t5 (not judged)"
+published_t5_err_db,2.4547277407048385,+2.45,"the screen's verdicts, published.t5 (not judged)"
+band_transition_t5_drive_db,0.0,+0.00,"the screen's verdicts, band_transition.t5 (not judged)"
+band_transition_t5_err_db,2.0653797398090217,+2.07,"the screen's verdicts, band_transition.t5 (not judged)"
+matrix_linear_ends_in_tolerance,25,25,the screen's outcomes
+matrix_linear_diverged,0,0,the screen's outcomes
+matrix_linear_rung_not_passed,11,11,the screen's outcomes
+matrix_realistic_ends_in_tolerance,17,17,the screen's outcomes
+matrix_realistic_diverged,3,3,the screen's outcomes
+matrix_realistic_rung_not_passed,16,16,the screen's outcomes
+matrix_strong_ends_in_tolerance,0,0,the screen's outcomes
+matrix_strong_diverged,14,14,the screen's outcomes
+matrix_strong_rung_not_passed,22,22,the screen's outcomes
+published_linear_ends_in_tolerance,36,36,the screen's outcomes
+published_linear_diverged,0,0,the screen's outcomes
+published_linear_rung_not_passed,0,0,the screen's outcomes
+published_realistic_ends_in_tolerance,8,8,the screen's outcomes
+published_realistic_diverged,19,19,the screen's outcomes
+published_realistic_rung_not_passed,9,9,the screen's outcomes
+published_strong_ends_in_tolerance,0,0,the screen's outcomes
+published_strong_diverged,32,32,the screen's outcomes
+published_strong_rung_not_passed,4,4,the screen's outcomes
+gradient_linear_ends_in_tolerance,0,0,the screen's outcomes
+gradient_linear_diverged,0,0,the screen's outcomes
+gradient_linear_rung_not_passed,36,36,the screen's outcomes
+gradient_realistic_ends_in_tolerance,0,0,the screen's outcomes
+gradient_realistic_diverged,1,1,the screen's outcomes
+gradient_realistic_rung_not_passed,35,35,the screen's outcomes
+gradient_strong_ends_in_tolerance,0,0,the screen's outcomes
+gradient_strong_diverged,6,6,the screen's outcomes
+gradient_strong_rung_not_passed,30,30,the screen's outcomes
+paired_linear_ends_in_tolerance,0,0,the screen's outcomes
+paired_linear_diverged,36,36,the screen's outcomes
+paired_linear_rung_not_passed,0,0,the screen's outcomes
+paired_realistic_ends_in_tolerance,0,0,the screen's outcomes
+paired_realistic_diverged,36,36,the screen's outcomes
+paired_realistic_rung_not_passed,0,0,the screen's outcomes
+paired_strong_ends_in_tolerance,0,0,the screen's outcomes
+paired_strong_diverged,36,36,the screen's outcomes
+paired_strong_rung_not_passed,0,0,the screen's outcomes
+least_effort_linear_ends_in_tolerance,0,0,the screen's outcomes
+least_effort_linear_diverged,0,0,the screen's outcomes
+least_effort_linear_rung_not_passed,36,36,the screen's outcomes
+least_effort_realistic_ends_in_tolerance,0,0,the screen's outcomes
+least_effort_realistic_diverged,0,0,the screen's outcomes
+least_effort_realistic_rung_not_passed,36,36,the screen's outcomes
+least_effort_strong_ends_in_tolerance,0,0,the screen's outcomes
+least_effort_strong_diverged,0,0,the screen's outcomes
+least_effort_strong_rung_not_passed,36,36,the screen's outcomes
+band_transition_linear_ends_in_tolerance,13,13,the screen's outcomes
+band_transition_linear_diverged,6,6,the screen's outcomes
+band_transition_linear_rung_not_passed,17,17,the screen's outcomes
+band_transition_realistic_ends_in_tolerance,13,13,the screen's outcomes
+band_transition_realistic_diverged,9,9,the screen's outcomes
+band_transition_realistic_rung_not_passed,14,14,the screen's outcomes
+band_transition_strong_ends_in_tolerance,0,0,the screen's outcomes
+band_transition_strong_diverged,19,19,the screen's outcomes
+band_transition_strong_rung_not_passed,17,17,the screen's outcomes
+ident_ss_matrix_strong_runs,18,18,the screen's outcomes
+ident_ss_matrix_strong_ends_in_tolerance,0,0,the screen's outcomes
+ident_ss_matrix_strong_diverged,12,12,the screen's outcomes
+ident_ss_matrix_strong_envelope_abort,0,0,the screen's outcomes
+ident_ss_published_strong_runs,18,18,the screen's outcomes
+ident_ss_published_strong_ends_in_tolerance,0,0,the screen's outcomes
+ident_ss_published_strong_diverged,18,18,the screen's outcomes
+ident_ss_published_strong_envelope_abort,0,0,the screen's outcomes
+ident_ss_gain_rule_strong_runs,18,18,the screen's outcomes
+ident_ss_gain_rule_strong_ends_in_tolerance,0,0,the screen's outcomes
+ident_ss_gain_rule_strong_diverged,0,0,the screen's outcomes
+ident_ss_gain_rule_strong_envelope_abort,0,0,the screen's outcomes
+ident_ss_matrix_updating_strong_runs,18,18,the screen's outcomes
+ident_ss_matrix_updating_strong_ends_in_tolerance,9,9,the screen's outcomes
+ident_ss_matrix_updating_strong_diverged,0,0,the screen's outcomes
+ident_ss_matrix_updating_strong_envelope_abort,0,0,the screen's outcomes
+ident_ss_least_effort_strong_runs,18,18,the screen's outcomes
+ident_ss_least_effort_strong_ends_in_tolerance,0,0,the screen's outcomes
+ident_ss_least_effort_strong_diverged,3,3,the screen's outcomes
+ident_ss_least_effort_strong_envelope_abort,0,0,the screen's outcomes
+product_guards_matrix_realistic_runs,2,2,the screen's outcomes
+product_guards_matrix_realistic_ends_in_tolerance,1,1,the screen's outcomes
+product_guards_matrix_realistic_diverged,1,1,the screen's outcomes
+product_guards_matrix_realistic_envelope_abort,0,0,the screen's outcomes
+product_guards_matrix_strong_runs,2,2,the screen's outcomes
+product_guards_matrix_strong_ends_in_tolerance,0,0,the screen's outcomes
+product_guards_matrix_strong_diverged,0,0,the screen's outcomes
+product_guards_matrix_strong_envelope_abort,0,0,the screen's outcomes
+product_guards_gradient_realistic_runs,2,2,the screen's outcomes
+product_guards_gradient_realistic_ends_in_tolerance,0,0,the screen's outcomes
+product_guards_gradient_realistic_diverged,0,0,the screen's outcomes
+product_guards_gradient_realistic_envelope_abort,0,0,the screen's outcomes
+product_guards_gradient_strong_runs,2,2,the screen's outcomes
+product_guards_gradient_strong_ends_in_tolerance,0,0,the screen's outcomes
+product_guards_gradient_strong_diverged,0,0,the screen's outcomes
+product_guards_gradient_strong_envelope_abort,0,0,the screen's outcomes
+product_guards_paired_realistic_runs,2,2,the screen's outcomes
+product_guards_paired_realistic_ends_in_tolerance,0,0,the screen's outcomes
+product_guards_paired_realistic_diverged,1,1,the screen's outcomes
+product_guards_paired_realistic_envelope_abort,1,1,the screen's outcomes
+product_guards_paired_strong_runs,2,2,the screen's outcomes
+product_guards_paired_strong_ends_in_tolerance,0,0,the screen's outcomes
+product_guards_paired_strong_diverged,1,1,the screen's outcomes
+product_guards_paired_strong_envelope_abort,1,1,the screen's outcomes
+main_ends_in_tolerance,306,306,the screen's outcomes
+main_rung_not_passed,540,540,the screen's outcomes
+main_diverged,234,234,the screen's outcomes
+least_effort_diverged_total,0,0,the screen's outcomes
+least_effort_rnp_total,108,108,the screen's outcomes
+band_transition_diverged_total,34,34,the screen's outcomes
+band_transition_rnp_total,48,48,the screen's outcomes
+gradient_diverged_total,7,7,the screen's outcomes
+gradient_rnp_total,101,101,the screen's outcomes
+paired_diverged_total,108,108,the screen's outcomes
+paired_rnp_total,0,0,the screen's outcomes
+published_diverged_total,51,51,the screen's outcomes
+published_rnp_total,13,13,the screen's outcomes
+rows_total,1182,"1,182",the screen's runs
+runs_main,1080,"1,080",the screen's runs
+runs_ident_ss,90,90,the screen's runs
+runs_product_guards,12,12,the screen's runs
+arms_main,10,10,the screen's runs
+runs_per_arm,108,108,the screen's runs
+structures,18,18,the screen's runs
+commit,d4718a1,d4718a1,the screen's runs
+least_effort_t1_over_line,36,36,data/test1_pairs.csv
+band_transition_t1_over_line,17,17,data/test1_pairs.csv
+gradient_t1_over_line,36,36,data/test1_pairs.csv
+paired_t1_over_line,36,36,data/test1_pairs.csv
+published_t1_over_line,0,0,data/test1_pairs.csv
+matrix_linear_e_median,9.345506297245098,9.3,the screen's runs
+matrix_realistic/level/own_ends,5,5,the screen's ends by cell
+matrix_realistic/stationary/own_ends,4,4,the screen's ends by cell
+matrix_realistic/transient/own_ends,6,6,the screen's ends by cell
+matrix_nonlinear_ends,17,17,the screen's ends by cell
+nonlinear_runs,72,72,the screen's ends by cell
+screen_expect_clauses,36,36,the screen's scoring of its expectations
+screen_expect_met,30,30,the screen's scoring of its expectations
+screen_expect_missed,6,6,the screen's scoring of its expectations
+screen_expect_band_transition_tall_worse,48,48,the screen's scoring of its expectations
+screen_expect_band_transition_square_same,54,54,the screen's scoring of its expectations
+matrix_square_ends,20,20,the screen's scoring of its expectations
+published_exposure_db,0.39,+0.39,the screen's scoring of its expectations
+div_paired,108,108,the screen's scoring of its expectations
+div_published,51,51,the screen's scoring of its expectations
+screen_expect_gradient,missed,missed,the screen's scoring of its expectations
+published_strong_div,32,32,the screen's scoring of its expectations
+tall_field_unreach_lo,23.098844289366347,23.1,the screen's unreachable references
+tall_field_unreach_hi,37.495656425571674,37.5,the screen's unreachable references
+square_field_unreach_hi,1.8348684388483707,1.8,the screen's unreachable references
+review_rows,1182,"1,182",the screen's independent review
+review_diffs,0,0,the screen's independent review
+review_tests,12,12,the screen's independent review
+review_least_effort_t1_dom,16.02,+16.02,the screen's independent review
+review_least_effort_drive_dom,-13.96,-13.96,the screen's independent review
+review_least_effort_err_dom,4.33,+4.33,the screen's independent review
+review_least_effort_t2_dom,-4.53,-4.53,the screen's independent review
+review_reruns,3,three,the screen's independent review
+least_effort_fitted_t1,15.777950569476713,+15.778,"the fitted step's test 1, least_effort.new.median_db"
+least_effort_fitted_verdict,fail,fail,the fitted step's test 1
+band_transition_fitted_t1,0.09199573544722393,+0.092,"the fitted step's test 1, band_transition.new.median_db"
+band_transition_fitted_verdict,pass,pass,the fitted step's test 1
+gradient_fitted_t1,15.169627874613942,+15.170,"the fitted step's test 1, gradient.new.median_db"
+gradient_fitted_verdict,fail,fail,the fitted step's test 1
+paired_fitted_t1,28.130755333781106,+28.131,"the fitted step's test 1, paired.new.median_db"
+paired_fitted_verdict,fail,fail,the fitted step's test 1
+published_fitted_t1,-2.7480190746659643,-2.748,"the fitted step's test 1, published.new.median_db"
+published_fitted_verdict,pass,pass,the fitted step's test 1
+le_closed_form_check_diff,5.934e-16,5.9e-16,the diagnosis: the closed form's check
+le_first_min_linear,83.37680357486425,83.4,the diagnosis: least_effort's run files
+le_first_med_linear,88.2416598257961,88.2,the diagnosis: least_effort's run files
+mx_first_med_linear,20.633256400034497,20.6,the diagnosis: least_effort's run files
+le_falling_linear,36,36,the diagnosis: least_effort's run files
+le_last3_linear,0.9882048937150654,0.988,the diagnosis: least_effort's run files
+le_first_above_mx_linear,36,36,the diagnosis: least_effort's run files
+le_first_min_realistic,85.24133447269041,85.2,the diagnosis: least_effort's run files
+le_first_med_realistic,91.06646113826142,91.1,the diagnosis: least_effort's run files
+mx_first_med_realistic,25.35870440647734,25.4,the diagnosis: least_effort's run files
+le_falling_realistic,34,34,the diagnosis: least_effort's run files
+le_last3_realistic,0.9866022622159596,0.987,the diagnosis: least_effort's run files
+le_first_above_mx_realistic,36,36,the diagnosis: least_effort's run files
+le_first_min_strong,88.49677109901056,88.5,the diagnosis: least_effort's run files
+le_first_med_strong,92.43787694595548,92.4,the diagnosis: least_effort's run files
+mx_first_med_strong,41.47062167054781,41.5,the diagnosis: least_effort's run files
+le_falling_strong,32,32,the diagnosis: least_effort's run files
+le_last3_strong,0.9919388600651247,0.992,the diagnosis: least_effort's run files
+le_first_above_mx_strong,36,36,the diagnosis: least_effort's run files
+le_plateau_exits,144,144,the diagnosis: least_effort's run files
+le_plateau_then_lower,104,104,the diagnosis: least_effort's run files
+le_fall_pairs,591,591,the diagnosis: least_effort's run files
+le_total_pairs,631,631,the diagnosis: least_effort's run files
+le_drive_up,487,487,the diagnosis: least_effort's run files
+le_plays_played_lin,18.5,18.5,the diagnosis: least_effort's run files
+mx_plays_played_lin,10.5,10.5,the diagnosis: least_effort's run files
+le_tuning_runs,8,8,the diagnosis: least_effort's run files
+le_tuning_higher,7,7,the diagnosis: least_effort's run files
+le_tuning_lo,0.8769905477750922,+0.88,the diagnosis: least_effort's run files
+le_tuning_hi,2.5478349735147754,+2.55,the diagnosis: least_effort's run files
+le_tuning_neg,-1.5615298262286472,-1.56,the diagnosis: least_effort's run files
+le_fixed_point_cases,12,12,the diagnosis: least_effort's fixed point
+le_fixed_point_runs,36,36,the diagnosis: least_effort's fixed point
+le_fixed_point_pmr_lo,-0.8608594670573906,-0.9,the diagnosis: least_effort's fixed point
+le_fixed_point_pmr_hi,0.4806394299020573,+0.5,the diagnosis: least_effort's fixed point
+le_fixed_point_pmr_abs,0.8608594670573906,0.9,the diagnosis: least_effort's fixed point
+le_fixed_point_smf_lo,1.1547063605764394,1.2,the diagnosis: least_effort's fixed point
+le_fixed_point_smf_hi,9.839925633671541,9.8,the diagnosis: least_effort's fixed point
+le_fixed_point_rho0_lo,-0.1928638469376786,-0.19,the diagnosis: least_effort's fixed point
+le_fixed_point_rho0_hi,0.014187895710271892,+0.01,the diagnosis: least_effort's fixed point
+le_fixed_point_mu1_lo,-0.08126473391620254,-0.1,the diagnosis: least_effort's fixed point
+le_fixed_point_mu1_hi,-4.230160532797406,-4.2,the diagnosis: least_effort's fixed point
+le_fixed_point_fp_lo,12.383095584071988,12.4,the diagnosis: least_effort's fixed point
+le_fixed_point_fp_hi,65.98701444914192,66.0,the diagnosis: least_effort's fixed point
+le_fixed_point_ptw_lo,126,126,the diagnosis: least_effort's fixed point
+le_fixed_point_ptw_hi,178,178,the diagnosis: least_effort's fixed point
+le_fixed_point_ptw_never,9,9,the diagnosis: least_effort's fixed point
+le_terms_fixed_rho0.001,0.05689279722641305,+0.06,the diagnosis: least_effort's terms alone
+le_terms_fixed_rho0.003,4.293372895346945,+4.29,the diagnosis: least_effort's terms alone
+le_terms_fixed_rho0.01,8.282408633011443,+8.28,the diagnosis: least_effort's terms alone
+le_terms_rho0_mu3_at_plays,15.023638528113462,+15.02,the diagnosis: least_effort's terms alone
+le_terms_screen_at_plays,15.113748730699765,+15.11,the diagnosis: least_effort's terms alone
+le_terms_mu1_lo,105,105,the diagnosis: least_effort's terms alone
+le_terms_mu1_hi,109,109,the diagnosis: least_effort's terms alone
+le_terms_mu1_count,3,3,the diagnosis: least_effort's terms alone
+le_terms_mu3_under40,0,0,the diagnosis: least_effort's terms alone
+le_terms_mu3_under200,0,0,the diagnosis: least_effort's terms alone
+le_terms_horizon,200,200,the diagnosis: least_effort's terms alone
+bt_runs_runs,54,54,the diagnosis: the band transition's run files
+bt_runs_worst_outside,53,53,the diagnosis: the band transition's run files
+bt_runs_sub_db,2.2028617439632,+2.20,the diagnosis: the band transition's run files
+bt_runs_non_db,5.5788845878219515,+5.58,the diagnosis: the band transition's run files
+bt_runs_first_worse,53,53,the diagnosis: the band transition's run files
+bt_runs_first_db,6.762795353252367,+6.76,the diagnosis: the band transition's run files
+bt_runs_db_own,2.2748846021507876,+2.27,the diagnosis: the band transition's run files
+bt_runs_over1_own,21,21,the diagnosis: the band transition's run files
+bt_runs_db_field,11.07899676945922,+11.08,the diagnosis: the band transition's run files
+bt_runs_over1_field,27,27,the diagnosis: the band transition's run files
+bt_runs_n_ref,27,27,the diagnosis: the band transition's run files
+bt_runs_subset_s00,"(0, 3, 4, 5, 7, 11)","0, 3, 4, 5, 7, 11",the diagnosis: the band transition's run files
+bt_runs_subset_s01,"(2, 4, 8, 9, 10, 11)","2, 4, 8, 9, 10, 11",the diagnosis: the band transition's run files
+bt_runs_subset_s02,"(0, 2, 3, 4, 7, 8)","0, 2, 3, 4, 7, 8",the diagnosis: the band transition's run files
+bt_runs_lin_div,6,6,the diagnosis: the band transition's run files
+bt_runs_rec_frame-12x6_s00_1,53.709822541786636,53.7,the diagnosis: the band transition's run files
+bt_runs_rec_frame-12x6_s00_3,61.37102988652994,61.4,the diagnosis: the band transition's run files
+bt_runs_rec_frame-12x6_s01_1,76.01963094075465,76.0,the diagnosis: the band transition's run files
+bt_runs_rec_frame-12x6_s01_3,91.36133489497324,91.4,the diagnosis: the band transition's run files
+bt_closed_form_pred_frame-12x6_s00_1,51.665158895659516,51.7,the diagnosis: the band transition's closed form
+bt_closed_form_pred_frame-12x6_s00_3,58.09941999868392,58.1,the diagnosis: the band transition's closed form
+bt_closed_form_pred_frame-12x6_s01_1,79.66074797415321,79.7,the diagnosis: the band transition's closed form
+bt_closed_form_pred_frame-12x6_s01_3,95.52137959895465,95.5,the diagnosis: the band transition's closed form
+bt_closed_form_runs,18,18,the diagnosis: the band transition's closed form
+bt_closed_form_within3,17,17,the diagnosis: the band transition's closed form
+bt_closed_form_a707_lo,91.14620864472194,91,the diagnosis: the band transition's closed form
+bt_closed_form_a707_hi,110.76945999090204,111,the diagnosis: the band transition's closed form
+bt_closed_form_blend_lo,-1.2934424332528889,-1.3,the diagnosis: the band transition's closed form
+bt_closed_form_blend_hi,6.481645089123821,+6.5,the diagnosis: the band transition's closed form
+bt_closed_form_wsh_lo,46.53905645784996,47,the diagnosis: the band transition's closed form
+bt_closed_form_wsh_hi,58.46867749419954,58,the diagnosis: the band transition's closed form
+bt_closed_form_fsh_lo,0.0,0,the diagnosis: the band transition's closed form
+bt_closed_form_fsh_hi,16.105955143078113,16,the diagnosis: the band transition's closed form
+bt_closed_form_ffp_lo,220.12126550875558,220,the diagnosis: the band transition's closed form
+bt_closed_form_ffp_hi,396.5612030906625,397,the diagnosis: the band transition's closed form
+bt_closed_form_ofp_hi,3.523490411198652e-13,0.00,the diagnosis: the band transition's closed form
+gradient_rate_gradient_plays,459.4,459.4,the derivation record
+gradient_rate_matrix_plays,8.1,8.1,the derivation record
+paired_coupling_radius,1.0499,1.0499,the derivation record
+paired_coupling_cross,1.1,1.1,the derivation record
+tuning_run_time_expect,100,100,the record of what did not work
+tuning_run_time_lo,2,2,the record of what did not work
+tuning_run_time_hi,3,3,the record of what did not work
+tuning_run_time_s_lo,1.0,1.0,the record of what did not work
+tuning_run_time_s_hi,1.4,1.4,the record of what did not work
+tuning_run_time_frames,131 072,"131,072",the record of what did not work
+tuning_tikhonov_floor,0.05,0.05,the record of what did not work
+tuning_tikhonov_from,53,53,the record of what did not work
+tuning_tikhonov_to,33,33,the record of what did not work
+tuning_tikhonov_plays,eight,eight,the record of what did not work
+tuning_rung_rung,-12 dB,-12 dB,the record of what did not work
+tuning_rung_n,four,four,the record of what did not work
+tuning_truncation_a,100,100,the record of what did not work
+tuning_truncation_b,1 000,"1,000",the record of what did not work
+tuning_off_lo,109,109,the record of what did not work
+tuning_off_hi,238,238,the record of what did not work
+tuning_off_plays,8.4,8.4,the record of what did not work
+tuning_gain_gain,1,1,the record of what did not work
+tuning_gain_pct,479,479,the record of what did not work
+tuning_gain_pts,0.5,0.5,the record of what did not work
+tuning_full_level_pct,2 977,"2,977",the record of what did not work
+tuning_tall_lo,1.2,1.2,the record of what did not work
+tuning_tall_hi,8.6,8.6,the record of what did not work
+tuning_tall_n,8,8,the record of what did not work
+tuning_realistic_lo,5.6,5.6,the record of what did not work
+tuning_realistic_hi,8.2,8.2,the record of what did not work
+tuning_realistic_n,3,3,the record of what did not work
+tuning_realistic_of,4,4,the record of what did not work
+tuning_realistic_dlo,3.5,3.5,the record of what did not work
+tuning_realistic_dhi,6.4,6.4,the record of what did not work
+tuning_square_frame_n,10,10,the record of what did not work
+tuning_square_frame_of,12,12,the record of what did not work
+tuning_square_frame_lo,11.9,11.9,the record of what did not work
+tuning_square_frame_hi,186.4,186.4,the record of what did not work
+tuning_square_frame_div,12,12,the record of what did not work
+tuning_square_frame_div0,8,8,the record of what did not work
+tuning_square_frame_drive,30.49,30.49,the record of what did not work
+tuning_rows_m,7,7,the record of what did not work
+tuning_rows_mof,12,12,the record of what did not work
+tuning_rows_g,1,1,the record of what did not work
+tuning_rows_gof,12,12,the record of what did not work
+tuning_rows_p,0,0,the record of what did not work
+tuning_rows_pof,11,11,the record of what did not work
+le_mu_from,1.0,1.0,the record of what did not work
+le_mu_to,3.0,3.0,the record of what did not work
+tuning_expect_realistic_lo,9.3,9.3,the experiment log
+tuning_expect_realistic_hi,17.6,17.6,the experiment log
+tuning_expect_tall_lo,5.2,5.2,the experiment log
+tuning_expect_tall_hi,13.7,13.7,the experiment log
+batch_done,1162,"1,162",the experiment log
+batch_skipped,20,20,the experiment log
+batch_failed,0,0,the experiment log
+batch_hours,2.0,2.0,the experiment log
+fit_prep,36,36,the second agreement's plan
+fit_runs,360,360,the second agreement's plan
+fit_failed,0,0,the second agreement's plan
+fit_bt_ends,15,15,the second agreement's plan
+fit_bt_ends_screen,13,13,the second agreement's plan
+diag_expect_drive_rise_up,487,487,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_pairs,631,631,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_pct,77,77,the diagnosis's scoring of its expectations
+diag_expect_drive_rise_expected,90,90,the diagnosis's scoring of its expectations
+diag_expect_fixed_gap_expected_db,10,10,the diagnosis's scoring of its expectations
+diag_expect_lower_cases,2,2,the diagnosis's scoring of its expectations
+diag_expect_lower_of,12,12,the diagnosis's scoring of its expectations
+diag_expect_fixed_point_line,9.35,9.35,the diagnosis's scoring of its expectations
+diag_expect_subset_within,1,1,the diagnosis's scoring of its expectations
+diag_expect_growth_lo,7,7,the diagnosis's scoring of its expectations
+diag_expect_growth_hi,10,10,the diagnosis's scoring of its expectations
+diag_expect_growth_ratio_lo,1.13,1.13,the diagnosis's scoring of its expectations
+diag_expect_growth_ratio_hi,1.20,1.20,the diagnosis's scoring of its expectations
+diag_expect_outside_met,5,5,the diagnosis's scoring of its expectations
+diag_expect_outside_of,6,6,the diagnosis's scoring of its expectations
+diag_expect_outside_s00,70.2,70.2,the diagnosis's scoring of its expectations
+diag_expect_outside_lo,85.1,85.1,the diagnosis's scoring of its expectations
+diag_expect_outside_hi,109.4,109.4,the diagnosis's scoring of its expectations
+diag_expect_times_times,5,5,the diagnosis's scoring of its expectations
+diag_expect_times_met,1,1,the diagnosis's scoring of its expectations
+bt_own_kept_db,-2.9398,-2.94,"data/band_transition_runs.csv median_db_subset, median over the 27 own runs"
+bt_own_kept_over1,8,8,data/band_transition_runs.csv median_db_subset over 1 dB
+bt_own_given_up_db,3.7345,+3.73,"data/band_transition_runs.csv median_db_outside, median over the 27 own runs"
+bt_own_given_up_over1,18,18,data/band_transition_runs.csv median_db_outside over 1 dB
+bt_field_kept_db,7.5198,+7.52,"data/band_transition_runs.csv median_db_subset, median over the 27 field runs"
+bt_field_kept_over1,23,23,data/band_transition_runs.csv median_db_subset over 1 dB
+bt_field_given_up_db,12.8274,+12.83,"data/band_transition_runs.csv median_db_outside, median over the 27 field runs"
+bt_field_given_up_over1,27,27,data/band_transition_runs.csv median_db_outside over 1 dB
+bt_closed_form_mx_gap_own_lo,3.139798757019649,3.14,the diagnosis: the band transition's closed form
+bt_closed_form_mx_gap_own_hi,6.34437160881781,6.34,the diagnosis: the band transition's closed form
+bt_closed_form_mx_gap_field_lo,0.542341919451183,0.54,the diagnosis: the band transition's closed form
+bt_closed_form_mx_gap_field_hi,3.9320636089893295,3.93,the diagnosis: the band transition's closed form
+fit_mx_ends,24,24,the second agreement's plan
+fit_mx_ends_screen,25,25,the second agreement's plan
+fitted_rerun_prep,72,72,the experiment log
+fitted_rerun_runs,288,288,the experiment log
+sine_paired_completed,0,0,Hertzforge Journal 2026-018 article.md line 76
+sine_stepped,380,380,Hertzforge Journal 2026-018 article.md line 76
+t45_runs,288,288,the fitted step's tests 2 to 5
+t45_bit_equal,288,288,the fitted step's tests 2 to 5
+t45_run_diffs,0,0,the fitted step's tests 2 to 5
+t45_hash_diffs,0,0,the fitted step's tests 2 to 5
+t45_arms_same,3,3,the fitted step's tests 2 to 5
+t45_le_t5_drive,-11.665516195708875,-11.666,the fitted step's tests 2 to 5
+t45_le_t5_err,4.012678147760814,+4.013,the fitted step's tests 2 to 5
+t45_le_t2,-3.7793122609328593,-3.779,the fitted step's tests 2 to 5
+t45_gain_rule_overall,pass,pass,the fitted step's tests 2 to 5
+t45_matrix_updating_overall,pass,pass,the fitted step's tests 2 to 5
+t45_least_effort_overall,fail,fail,the fitted step's tests 2 to 5
+t45_min,27,27,the fitted step's tests 2 to 5
+t45_s,32,32,the fitted step's tests 2 to 5

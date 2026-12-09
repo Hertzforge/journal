@@ -1,0 +1,15 @@
+kind,ref,runs,ends10,ends10_pct
+linear,own,300,139,46.3
+linear,field,300,30,10.0
+realistic,own,300,111,37.0
+realistic,field,300,0,0.0
+strong,own,300,35,11.7
+strong,field,300,2,0.7
+realistic_soft,own,300,112,37.3
+realistic_soft,field,300,0,0.0
+realistic_hard,own,300,140,46.7
+realistic_hard,field,300,31,10.3
+strong_soft,own,300,35,11.7
+strong_soft,field,300,3,1.0
+strong_hard,own,300,147,49.0
+strong_hard,field,300,46,15.3

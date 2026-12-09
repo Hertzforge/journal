@@ -1,0 +1,28 @@
+{
+  "id": "2026-022",
+  "title": "Five Control Laws for Multi-Shaker Time Waveform Replication: What Each Does and How It Is Built",
+  "type": "System Description",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "first_published": "2026-12-09",
+  "latest": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "First published.",
+      "doi": "10.5281/zenodo.25003920"
+    }
+  ],
+  "doi_latest": "10.5281/zenodo.25003919",
+  "status": "Review open",
+  "retraction": "",
+  "thread": "",
+  "reviews": [],
+  "sample": false
+}

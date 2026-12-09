@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-023
+PY  - 2026
+DA  - 2026/12/09
+ET  - Version 1
+DO  - 10.5281/zenodo.25003922
+UR  - https://hertzforge.com/journal/2026-023/v1/
+AB  - Hertzforge's MIMO time waveform replication engine ships five control laws: matrix, the default; gradient and paired, two baselines; and followed and tempered, two variants of matrix that passed a pre-build screen in simulation. This article reports how each scored on the MIMO TWR suite of the Open Benchmark Set: 11,400 runs of record on 380 structures, and 6,900 runs on 230 held-back structures that no run of the study had seen. A rule fixed in code before any result was read made 5,072 claims about the laws, and an independent audit on the held-back structures found that 4,218 hold, 731 hold weaker and 123 do not hold. On structures whose stiffness changes with level, followed has the lower error against tempered in 46 held claims and the higher in 2, and matrix has the higher error against followed in 45 held claims and the lower in 5; on linear structures, mostly with Field references, matrix has the lower error against followed in 10 held claims and against tempered in 10. Most of gradient’s runs never leave the first rung of the ladder (1,957 of 2,280), and none completed; its exposure, read at the rung reached, is the lowest. paired never left the first rung. No law is graded as a whole. Everything here is simulation.
+ER  - 

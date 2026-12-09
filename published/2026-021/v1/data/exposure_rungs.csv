@@ -1,0 +1,7 @@
+claim,frame,record,ref,kind,runs,reached_full_level,pct
+T05125,24x12,level,own,strong,100,52,52.0
+T05125,24x12,level,own,linear,100,60,60.0
+T05136,24x12,transient,own,strong,100,52,52.0
+T05136,24x12,transient,own,realistic,100,60,60.0
+T05138,24x12,transient,own,strong,100,52,52.0
+T05138,24x12,transient,own,linear,100,60,60.0

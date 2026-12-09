@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en" data-register="reading"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite | Hertzforge Journal</title>
+<meta name="description" content="Hertzforge's MIMO time waveform replication engine ships five control laws: matrix, the default; gradient and paired, two baselines; and followed and tempered, two variants of matrix that passed a pre-build screen in simulation. This article reports how each scored on the MIMO TWR suite of the...">
+<link rel="canonical" href="https://hertzforge.com/journal/2026-023/v1/">
+<meta name="citation_title" content="Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite">
+<meta name="citation_author" content="Kevin Cross">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_journal_title" content="Hertzforge Journal">
+<meta name="citation_volume" content="1">
+<meta name="citation_firstpage" content="2026-023">
+<meta name="citation_doi" content="10.5281/zenodo.25003922">
+<meta name="citation_pdf_url" content="https://hertzforge.com/journal/2026-023/v1/2026-023-v1.pdf">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hertzforge Journal">
+<meta property="og:url" content="https://hertzforge.com/journal/2026-023/v1/">
+<meta property="og:title" content="Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite">
+<meta property="og:description" content="Hertzforge's MIMO time waveform replication engine ships five control laws: matrix, the default; gradient and paired, two baselines; and followed and tempered, two variants of matrix that passed a pre-build screen in simulation. This article reports how each scored on the MIMO TWR suite of the...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/article.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var s=localStorage.getItem('hf-theme');if(s==='light'||s==='dark')r.dataset.theme=s;}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="bar"><a class="brand" href="/" aria-label="Hertzforge, home"><svg class="brand-mark" viewbox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="6"></rect><path d="M4 16h4l3-8 4 16 4-12 3 6 2-2h4"></path></svg><span class="wordmark"><span class="w-hertz">HERTZ</span><span class="w-forge">FORGE</span></span></a><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button><nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/documentation/">Documentation</a></li><li><a href="/learn/">Learn</a></li><li><a href="/reference/">Reference</a></li><li><a href="/benchmarks/">Benchmarks</a></li><li><a href="/journal/" aria-current="page">Journal</a></li><li><a href="/community/">Community</a></li><li><a href="/about/">About</a></li></ul><div class="nav-actions"><a class="icon-btn" href="/search/" aria-label="Search the site"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13Zm5 11.500L20 20"></path></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark reading"><svg class="i-moon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500Z"></path></svg><svg class="i-sun" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2M3 12h2m14 0h2M5.600 5.600 7 7m10 10 1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"></path></svg></button><a class="icon-btn" href="https://github.com/Hertzforge/Hertzforge" aria-label="Hertzforge on GitHub"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 7 4 12l5 5m6-10 5 5-5 5"></path></svg></a><a class="btn btn-primary btn-sm" href="/download/"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"></path></svg>Download</a></div></nav></div></header>
+
+<main id="main" data-pagefind-body="">
+<article class="hf-article" data-id="2026-023" data-version="1" data-record="../record.json">
+<div class="hf-status dark" id="hf-status" data-status="review-open"><div class="wrap"><span class="hf-status-mark" aria-hidden="true"><svg data-for="review-open" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"></circle></svg><svg data-for="reviewed" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M8 12.4l2.7 2.7L16 9.6"></path></svg><svg data-for="retracted" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M6 18L18 6"></path></svg></span><strong class="hf-status-name">Review open</strong><span class="hf-status-text">Published; reviews and comments are welcome.</span> <span class="hf-status-asof">As of 2026-12-09, when this version was published; the status now is at <a href="https://hertzforge.com/journal/2026-023/">hertzforge.com/journal/2026-023/</a>.</span><a class="hf-status-link" href="#hf-reviews">Reviews</a></div></div>
+<div class="page-head dark"><div class="wrap"><p class="eyebrow">Hertzforge Journal</p><h1 class="steel">Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite</h1><p class="hf-kind" id="hf-type"><span class="tag tag-strong">Research Article</span></p><ul class="hf-authors" id="hf-authors"><li><span class="hf-author-name">Kevin Cross</span> <a class="hf-orcid" href="https://orcid.org/0009-0002-6608-9426" rel="noopener">ORCID 0009-0002-6608-9426</a></li></ul><p class="hf-evidence" id="hf-evidence"><span class="tag">Evidence</span><strong>Simulator.</strong> The scorecards of the 11,400 runs of record and the 6,900 held-back runs of the MIMO TWR suite, draft 0.1, all made by the shipped Hertzforge MIMO TWR engine's runner built from commit 6eea7186, each law at its shipped defaults, on the engine's widened guards and one sequence of measurement noise a problem, and, as counts, the independently audited sets of 1,080 runs on the engine's default guards and with other noise sequences; the 5,072 claims the suite's claims rule made about the laws, and the independent audit's verdict on each; the pre-build screen's tables, from the Python research testbed. No hardware tests.</p></div><svg class="trace" viewbox="0 0 1200 100" preserveaspectratio="none" aria-hidden="true" focusable="false"><path class="trace-glow" d="M0 50.0L3 49.1L6 48.3L9 47.7L12 47.4L15 47.6L18 48.2L21 49.3L24 50.6L27 52.0L30 53.3L33 54.0L36 54.1L39 53.5L42 52.1L45 50.2L48 48.0L51 45.9L54 44.3L57 43.6L60 44.0L63 45.5L66 48.1L69 51.2L72 54.5L75 57.3L78 59.1L81 59.3L84 57.9L87 54.9L90 50.7L93 46.0L96 41.6L99 38.3L102 36.8L105 37.6L108 40.7L111 45.7L114 51.9L117 58.3L120 63.7L123 67.0L126 67.6L129 65.0L132 59.5L135 52.0L138 43.6L141 35.7L144 29.9L147 27.3L150 28.6L153 33.8L156 42.1L159 52.3L162 62.7L165 71.4L168 76.7L171 77.6L174 73.7L177 65.4L180 54.0L183 41.4L186 29.8L189 21.3L192 17.5L195 19.2L198 26.4L201 38.0L204 52.1L207 66.2L210 77.9L213 85.0L216 86.3L219 81.2L222 70.6L225 56.3L228 40.5L231 26.2L234 15.7L237 11.0L240 13.0L243 21.5L246 34.9L249 51.0L252 67.1L255 80.3L258 88.3L261 89.7L264 84.3L267 73.1L270 57.9L273 41.4L276 26.6L279 15.8L282 11.1L285 13.0L288 21.2L291 34.2L294 49.7L297 65.0L300 77.4L303 84.9L306 86.3L309 81.5L312 71.4L315 58.1L318 43.7L321 30.8L324 21.6L327 17.5L330 19.1L333 25.8L336 36.3L339 48.8L342 60.9L345 70.7L348 76.5L351 77.6L354 74.1L357 66.6L360 56.7L363 46.2L366 36.9L369 30.3L372 27.4L375 28.5L378 33.0L381 40.2L384 48.5L387 56.6L390 63.0L393 66.8L396 67.6L399 65.3L402 60.7L405 54.6L408 48.2L411 42.6L414 38.6L417 36.9L420 37.5L423 40.1L426 44.1L429 48.8L432 53.3L435 56.8L438 58.9L441 59.3L444 58.2L447 55.8L450 52.6L453 49.4L456 46.5L459 44.5L462 43.6L465 43.9L468 45.2L471 47.1L474 49.3L477 51.4L480 53.0L483 54.0L486 54.2L489 53.7L492 52.6L495 51.2L498 49.8L501 48.6L504 47.8L507 47.4L510 47.5L513 48.0L516 48.7L519 49.6L522 50.5L525 51.2L528 51.6L531 51.7L534 51.5L537 51.1L540 50.6L543 50.0L546 49.4L549 49.0L552 48.8L555 48.7L558 48.9L561 49.3L564 49.7L567 50.3L570 50.7L573 51.1L576 51.3L579 51.3L582 51.1L585 50.6L588 50.0L591 49.4L594 48.7L597 48.3L600 48.1L603 48.2L606 48.7L609 49.5L612 50.4L615 51.5L618 52.4L621 52.9L624 53.0L627 52.6L630 51.6L633 50.2L636 48.6L639 47.0L642 45.8L645 45.3L648 45.5L651 46.6L654 48.5L657 50.8L660 53.3L663 55.4L666 56.7L669 56.9L672 55.9L675 53.7L678 50.7L681 47.2L684 44.1L687 41.7L690 40.7L693 41.2L696 43.4L699 46.9L702 51.2L705 55.5L708 59.1L711 61.2L714 61.5L717 59.8L720 56.2L723 51.4L726 46.2L729 41.5L732 38.1L735 36.7L738 37.6L741 40.7L744 45.4L747 51.1L750 56.6L753 61.0L756 63.6L759 63.8L762 61.6L765 57.5L768 52.0L771 46.3L774 41.3L777 37.8L780 36.5L783 37.5L786 40.6L789 45.2L792 50.6L795 55.6L798 59.6L801 61.7L804 61.8L807 59.9L810 56.4L813 52.0L816 47.5L819 43.6L822 41.1L825 40.2L828 41.0L831 43.2L834 46.5L837 50.1L840 53.4L843 55.9L846 57.2L849 57.2L852 56.0L855 53.9L858 51.3L861 48.8L864 46.7L867 45.3L870 44.9L873 45.3L876 46.5L879 48.2L882 49.9L885 51.5L888 52.6L891 53.2L894 53.2L897 52.6L900 51.7L903 50.6L906 49.6L909 48.8L912 48.3L915 48.1L918 48.3L921 48.7L924 49.3L927 49.9L930 50.5L933 50.8L936 51.0L939 51.0L942 50.8L945 50.5L948 50.2L951 49.9L954 49.7L957 49.5L960 49.5L963 49.5L966 49.7L969 49.8L972 50.0L975 50.1L978 50.2L981 50.2L984 50.2L987 50.2L990 50.1L993 50.0L996 50.0L999 49.9L1002 49.9L1005 49.9L1008 49.9L1011 49.9L1014 50.0L1017 50.0L1020 50.0L1023 50.0L1026 50.0L1029 50.0L1032 50.0L1035 50.0L1038 50.0L1041 50.0L1044 50.0L1047 50.0L1050 50.0L1053 50.0L1056 50.0L1059 50.0L1062 50.0L1065 50.0L1068 50.0L1071 50.0L1074 50.0L1077 50.0L1080 50.0L1083 50.0L1086 50.0L1089 50.0L1092 50.0L1095 50.0L1098 50.0L1101 50.0L1104 50.0L1107 50.0L1110 50.0L1113 50.0L1116 50.0L1119 50.0L1122 50.0L1125 50.0L1128 50.0L1131 50.0L1134 50.0L1137 50.0L1140 50.0L1143 50.0L1146 50.0L1149 50.0L1152 50.0L1155 50.0L1158 50.0L1161 50.0L1164 50.0L1167 50.0L1170 50.0L1173 50.0L1176 50.0L1179 50.0L1182 50.0L1185 50.0L1188 50.0L1191 50.0L1194 50.0L1197 50.0L1200 50.0"></path><path class="trace-line" d="M0 50.0L3 49.1L6 48.3L9 47.7L12 47.4L15 47.6L18 48.2L21 49.3L24 50.6L27 52.0L30 53.3L33 54.0L36 54.1L39 53.5L42 52.1L45 50.2L48 48.0L51 45.9L54 44.3L57 43.6L60 44.0L63 45.5L66 48.1L69 51.2L72 54.5L75 57.3L78 59.1L81 59.3L84 57.9L87 54.9L90 50.7L93 46.0L96 41.6L99 38.3L102 36.8L105 37.6L108 40.7L111 45.7L114 51.9L117 58.3L120 63.7L123 67.0L126 67.6L129 65.0L132 59.5L135 52.0L138 43.6L141 35.7L144 29.9L147 27.3L150 28.6L153 33.8L156 42.1L159 52.3L162 62.7L165 71.4L168 76.7L171 77.6L174 73.7L177 65.4L180 54.0L183 41.4L186 29.8L189 21.3L192 17.5L195 19.2L198 26.4L201 38.0L204 52.1L207 66.2L210 77.9L213 85.0L216 86.3L219 81.2L222 70.6L225 56.3L228 40.5L231 26.2L234 15.7L237 11.0L240 13.0L243 21.5L246 34.9L249 51.0L252 67.1L255 80.3L258 88.3L261 89.7L264 84.3L267 73.1L270 57.9L273 41.4L276 26.6L279 15.8L282 11.1L285 13.0L288 21.2L291 34.2L294 49.7L297 65.0L300 77.4L303 84.9L306 86.3L309 81.5L312 71.4L315 58.1L318 43.7L321 30.8L324 21.6L327 17.5L330 19.1L333 25.8L336 36.3L339 48.8L342 60.9L345 70.7L348 76.5L351 77.6L354 74.1L357 66.6L360 56.7L363 46.2L366 36.9L369 30.3L372 27.4L375 28.5L378 33.0L381 40.2L384 48.5L387 56.6L390 63.0L393 66.8L396 67.6L399 65.3L402 60.7L405 54.6L408 48.2L411 42.6L414 38.6L417 36.9L420 37.5L423 40.1L426 44.1L429 48.8L432 53.3L435 56.8L438 58.9L441 59.3L444 58.2L447 55.8L450 52.6L453 49.4L456 46.5L459 44.5L462 43.6L465 43.9L468 45.2L471 47.1L474 49.3L477 51.4L480 53.0L483 54.0L486 54.2L489 53.7L492 52.6L495 51.2L498 49.8L501 48.6L504 47.8L507 47.4L510 47.5L513 48.0L516 48.7L519 49.6L522 50.5L525 51.2L528 51.6L531 51.7L534 51.5L537 51.1L540 50.6L543 50.0L546 49.4L549 49.0L552 48.8L555 48.7L558 48.9L561 49.3L564 49.7L567 50.3L570 50.7L573 51.1L576 51.3L579 51.3L582 51.1L585 50.6L588 50.0L591 49.4L594 48.7L597 48.3L600 48.1L603 48.2L606 48.7L609 49.5L612 50.4L615 51.5L618 52.4L621 52.9L624 53.0L627 52.6L630 51.6L633 50.2L636 48.6L639 47.0L642 45.8L645 45.3L648 45.5L651 46.6L654 48.5L657 50.8L660 53.3L663 55.4L666 56.7L669 56.9L672 55.9L675 53.7L678 50.7L681 47.2L684 44.1L687 41.7L690 40.7L693 41.2L696 43.4L699 46.9L702 51.2L705 55.5L708 59.1L711 61.2L714 61.5L717 59.8L720 56.2L723 51.4L726 46.2L729 41.5L732 38.1L735 36.7L738 37.6L741 40.7L744 45.4L747 51.1L750 56.6L753 61.0L756 63.6L759 63.8L762 61.6L765 57.5L768 52.0L771 46.3L774 41.3L777 37.8L780 36.5L783 37.5L786 40.6L789 45.2L792 50.6L795 55.6L798 59.6L801 61.7L804 61.8L807 59.9L810 56.4L813 52.0L816 47.5L819 43.6L822 41.1L825 40.2L828 41.0L831 43.2L834 46.5L837 50.1L840 53.4L843 55.9L846 57.2L849 57.2L852 56.0L855 53.9L858 51.3L861 48.8L864 46.7L867 45.3L870 44.9L873 45.3L876 46.5L879 48.2L882 49.9L885 51.5L888 52.6L891 53.2L894 53.2L897 52.6L900 51.7L903 50.6L906 49.6L909 48.8L912 48.3L915 48.1L918 48.3L921 48.7L924 49.3L927 49.9L930 50.5L933 50.8L936 51.0L939 51.0L942 50.8L945 50.5L948 50.2L951 49.9L954 49.7L957 49.5L960 49.5L963 49.5L966 49.7L969 49.8L972 50.0L975 50.1L978 50.2L981 50.2L984 50.2L987 50.2L990 50.1L993 50.0L996 50.0L999 49.9L1002 49.9L1005 49.9L1008 49.9L1011 49.9L1014 50.0L1017 50.0L1020 50.0L1023 50.0L1026 50.0L1029 50.0L1032 50.0L1035 50.0L1038 50.0L1041 50.0L1044 50.0L1047 50.0L1050 50.0L1053 50.0L1056 50.0L1059 50.0L1062 50.0L1065 50.0L1068 50.0L1071 50.0L1074 50.0L1077 50.0L1080 50.0L1083 50.0L1086 50.0L1089 50.0L1092 50.0L1095 50.0L1098 50.0L1101 50.0L1104 50.0L1107 50.0L1110 50.0L1113 50.0L1116 50.0L1119 50.0L1122 50.0L1125 50.0L1128 50.0L1131 50.0L1134 50.0L1137 50.0L1140 50.0L1143 50.0L1146 50.0L1149 50.0L1152 50.0L1155 50.0L1158 50.0L1161 50.0L1164 50.0L1167 50.0L1170 50.0L1173 50.0L1176 50.0L1179 50.0L1182 50.0L1185 50.0L1188 50.0L1191 50.0L1194 50.0L1197 50.0L1200 50.0"></path></svg></div>
+<div class="page-body"><div class="wrap"><div class="prose hf-prose">
+<section class="hf-meta" aria-label="About this version">
+<div class="hf-panel hf-version" id="hf-version"><h2 class="hf-label">Version</h2><p class="hf-version-line"><span><strong>Version 1</strong>, published 2026-12-09. First published 2026-12-09.</span><label class="hf-select-label" for="hf-version-select" id="hf-version-select-slot" hidden=""></label></p><p class="hf-note">Change note: First published. <a href="#version-history">Version history</a></p><p class="hf-versions">Versions: <strong>1 (this version)</strong>. Any later version is listed at <a href="../">the article's address</a>.</p><div class="note hf-notlatest" hidden=""></div></div>
+<div class="hf-panel" id="hf-doi"><h2 class="hf-label">Identifiers</h2><dl class="hf-ids"><dt>DOI of this version</dt><dd><a href="https://doi.org/10.5281/zenodo.25003922" rel="noopener">10.5281/zenodo.25003922</a></dd><dt>DOI that always gives the latest version</dt><dd><a href="https://doi.org/10.5281/zenodo.25003921" rel="noopener">10.5281/zenodo.25003921</a></dd></dl></div>
+<div class="hf-panel hf-cite" id="hf-cite"><h2 class="hf-label">Cite This Version</h2><p class="hf-citation">Cross, K. (2026). Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite. <em>Hertzforge Journal</em> 1, <span class="hf-nowrap">2026-023</span>, version 1. <a href="https://doi.org/10.5281/zenodo.25003922" rel="noopener">https://doi.org/10.5281/zenodo.25003922</a></p><p class="hf-cite-files"><a class="btn btn-ghost btn-sm" href="2026-023-v1.bib" download="2026-023-v1.bib">BibTeX</a><a class="btn btn-ghost btn-sm" href="2026-023-v1.ris" download="2026-023-v1.ris">RIS</a></p><details><summary>Show the BibTeX entry</summary><pre><code>@article{cross2026hf2026023v1,
+  author = {Cross, Kevin},
+  title = {{Five Control Laws for Multi-Shaker Time Waveform Replication: How Each Scores on the MIMO TWR Suite}},
+  journal = {Hertzforge Journal},
+  year = {2026},
+  volume = {1},
+  number = {2026-023},
+  note = {Version 1},
+  doi = {10.5281/zenodo.25003922},
+  url = {https://hertzforge.com/journal/2026-023/v1/}
+}
+</code></pre></details></div>
+<div class="hf-downloads" id="hf-downloads"><h2 class="hf-label">Downloads</h2><ul class="dl"><li><a href="2026-023-v1.html" download="2026-023-v1.html">The Article in One File</a><span class="size">1.8 MB</span><span class="d">Opens without a network connection. It asks nothing of any server, so it can be carried onto a closed network.</span></li><li><a href="2026-023-v1.pdf" download="2026-023-v1.pdf">PDF Print Copy</a><span class="size">631 kB</span><span class="d">Static figures, from the same source as this page.</span></li><li><a href="2026-023-v1-bundle.zip" download="2026-023-v1-bundle.zip">Data and Code Bundle</a><span class="size">537 kB</span><span class="d">The data behind every figure and the code that draws it, with what is needed to run it again.</span></li></ul></div>
+</section>
+<nav class="hf-contents" id="hf-contents" aria-label="Contents">
+<details>
+<summary>Contents</summary>
+<ul>
+<li><a href="#summary" id="toc-summary">Summary</a></li>
+<li><a href="#the-laws-and-the-test" id="toc-the-laws-and-the-test">1. The Laws and the Test</a></li>
+<li><a href="#the-screen" id="toc-the-screen">2. The Screen</a></li>
+<li><a href="#the-build-and-how-the-study-ran-it" id="toc-the-build-and-how-the-study-ran-it">3. The Build and How the Study Ran It</a></li>
+<li><a href="#the-study-the-claims-and-the-audit" id="toc-the-study-the-claims-and-the-audit">4. The Study, the Claims and the Audit</a></li>
+<li><a href="#results" id="toc-results">5. Results</a>
+<ul>
+<li><a href="#ends-inside-the-10-percent-line" id="toc-ends-inside-the-10-percent-line">5.1 Ends Inside the 10 Percent Line</a></li>
+<li><a href="#the-engines-own-classes" id="toc-the-engines-own-classes">5.2 The Engine’s Own Classes</a></li>
+<li><a href="#cell-by-cell-the-level-claims" id="toc-cell-by-cell-the-level-claims">5.3 Cell by Cell: The Level Claims</a></li>
+<li><a href="#error-law-against-law" id="toc-error-law-against-law">5.4 Error, Law Against Law</a></li>
+<li><a href="#exposure-read-at-the-rung-reached" id="toc-exposure-read-at-the-rung-reached">5.5 Exposure, Read at the Rung Reached</a></li>
+<li><a href="#plays-and-ends-law-against-law" id="toc-plays-and-ends-law-against-law">5.6 Plays and Ends, Law Against Law</a></li>
+<li><a href="#repeats-and-the-engines-default-guards" id="toc-repeats-and-the-engines-default-guards">5.7 Repeats and the Engine’s Default Guards</a></li>
+<li><a href="#the-audit" id="toc-the-audit">5.8 The Audit</a></li>
+</ul></li>
+<li><a href="#where-each-law-is-good-and-where-it-falls-short" id="toc-where-each-law-is-good-and-where-it-falls-short">6. Where Each Law Is Good and Where It Falls Short</a></li>
+<li><a href="#limits" id="toc-limits">7. Limits</a></li>
+<li><a href="#data-availability" id="toc-data-availability">Data Availability</a></li>
+<li><a href="#contribution-statement" id="toc-contribution-statement">Contribution Statement</a></li>
+<li><a href="#how-this-was-made" id="toc-how-this-was-made">How This Was Made</a></li>
+<li><a href="#acknowledgments" id="toc-acknowledgments">Acknowledgments</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#implemented-in" id="toc-implemented-in">Implemented In</a></li>
+<li><a href="#version-history" id="toc-version-history">Version History</a></li>
+</ul>
+</details>
+</nav>
+<section id="abstract" class="unnumbered unlisted hf-abstract">
+<h2 class="unnumbered unlisted">Abstract</h2>
+<p>Hertzforge’s MIMO time waveform replication engine ships five control laws: <code>matrix</code>, the default; <code>gradient</code> and <code>paired</code>, two baselines; and <code>followed</code> and <code>tempered</code>, two variants of <code>matrix</code> that passed a pre-build screen in simulation. This article reports how each scored on the MIMO TWR suite of the Open Benchmark Set: 11,400 runs of record on 380 structures, and 6,900 runs on 230 held-back structures that no run of the study had seen. A rule fixed in code before any result was read made 5,072 claims about the laws, and an independent audit on the held-back structures found that 4,218 hold, 731 hold weaker and 123 do not hold. On structures whose stiffness changes with level, <code>followed</code> has the lower error against <code>tempered</code> in 46 held claims and the higher in 2, and <code>matrix</code> has the higher error against <code>followed</code> in 45 held claims and the lower in 5; on linear structures, mostly with Field references, <code>matrix</code> has the lower error against <code>followed</code> in 10 held claims and against <code>tempered</code> in 10. Most of <code>gradient</code>’s runs never leave the first rung of the ladder (1,957 of 2,280), and none completed; its exposure, read at the rung reached, is the lowest. <code>paired</code> never left the first rung. No law is graded as a whole. Everything here is simulation.</p>
+</section>
+<h2 id="summary">Summary</h2>
+<p>A time waveform replication (TWR) test plays a recorded or synthesized time history on a test article so that its accelerometers reproduce it. With several shakers, every drive moves every control, and a control law corrects all the drives at once between plays. Hertzforge ships five such laws, described in a companion primer <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>. This article reports how each scored on the MIMO TWR suite of the Open Benchmark Set, draft 0.1, proposed in a second companion article <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>. Statements that place a law inside or outside a line, or one law against another, are claims of the suite’s claims rule, cited by their ids in <code>data/claims.csv</code>, and each is given with the audit’s verdict. Counts of runs are not claims and are marked as counts. No law is graded as a whole: Section 6 says where each is good and where it falls short.</p>
+<ul>
+<li><strong>The audit.</strong> Of the 5,072 claims about the laws, 4,218 hold on the held-back structures, 731 hold weaker (the direction held and the size fell outside the study’s quartiles) and 123 do not hold (Section 5.8).</li>
+<li><strong>Ends inside the 10 percent line.</strong> <code>followed</code>’s median run is inside the line on 54 cells, and 45 of those claims hold; <code>matrix</code>’s on 44, with 38 holding; <code>tempered</code>’s on 38, with 35 holding. Nearly all are on Own references. <code>gradient</code> and <code>paired</code> are outside on every cell; no run of either ends inside (Sections 5.1 and 5.3).</li>
+<li><strong>Error, law against law.</strong> On the structures whose stiffness changes with level, <code>followed</code> has the lower error against <code>tempered</code> in 46 held claims and <code>tempered</code> against <code>matrix</code> in 15. Going the other way there, <code>followed</code> has the higher error against <code>tempered</code> in 2 held claims and <code>matrix</code> the lower error against <code>followed</code> in 5, all with Field references. On linear structures, mostly with Field references, <code>matrix</code> has the lower error against <code>followed</code> in 10 held claims and against <code>tempered</code> in 10 (Section 5.4).</li>
+<li><strong>Exposure is read at the rung reached.</strong> <code>gradient</code> has the lower exposure against <code>followed</code> in 103 held claims and against <code>tempered</code> in 101, and it is inside the 3 dB line on 114 held cells. This comes with never completing: in the claims’ cells only 6.1 percent of <code>gradient</code>’s runs reached 0 dB, against 82.0 percent of <code>followed</code>’s (Section 5.5).</li>
+<li><strong>The engine and the card disagree by design.</strong> The card’s ends are the benchmark’s judgment; the engine’s own pass is a different test, and the two disagree on 797 runs of record (Section 5.2).</li>
+<li><strong>One limit.</strong> On the 12 x 12 system with linear structures and Field references, no run of any law completed or ended inside the line, in the study or the audit (Section 7).</li>
+</ul>
+<h2 id="the-laws-and-the-test">1. The Laws and the Test</h2>
+<p>The primer describes the five laws, what they share and how each is built <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>; this section names only what the results need.</p>
+<ul>
+<li><code>matrix</code>, the default, corrects every drive through a regularized inverse of the model identified before the run, and keeps that model.</li>
+<li><code>gradient</code> steps along the model’s adjoint and forms no inverse. It is a baseline.</li>
+<li><code>paired</code> corrects each drive from one control alone. It is a baseline.</li>
+<li><code>followed</code> is <code>matrix</code> with a model that moves toward what each play measures.</li>
+<li><code>tempered</code> is <code>matrix</code> with a gain set line by line from the model’s margin and a step back when the error grows.</li>
+</ul>
+<p>The suite’s problems play 16 s records on the MIMO Random suite’s structures <span class="citation" data-cites="twrsuite2026 obsdata2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>, <a href="#ref-obsdata2026" role="doc-biblioref">2026b</a>)</span>. Each structure is played with three kinds of record (stationary, a level that changes in steps, transients on a quiet background) and two kinds of reference: Own, which the shakers can reach exactly, and Field, forced from points the shakers do not drive, whose unreachable part the scorer sets aside. The five systems are written shakers by controls: 3 x 12, 6 x 12, 12 x 24, 6 x 6 and 12 x 12. Each has linear, realistic and strong structures (the strong ones stiffen or soften most with level), and the 6 x 12 and 6 x 6 systems also have soft-only and hard-only variants of the realistic and strong tiers.</p>
+<p>A run climbs a ladder of rungs at -12, -9, -6, -3 and 0 dB below full level, with at most 8 plays a rung; the law corrects the drives between plays. The scorer reads every run against stated lines <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>:</p>
+<ul>
+<li><strong>Ends:</strong> the worst control’s error on the last full-level play, inside or outside the 10 percent line, with a 5 percent line beside it taken from MIL-STD-810H Method 525.2 <span class="citation" data-cites="mil810h2022">(<a href="#ref-mil810h2022" role="doc-biblioref">U.S. Department of Defense 2022</a>)</span>. A run that never played at full level is outside. This reading is the benchmark’s judgment of a run.</li>
+<li><strong>Error:</strong> the worst control’s error on the last play at the highest rung the run reached, in dB (20 times the logarithm to base ten of the error in percent).</li>
+<li><strong>Exposure:</strong> how far the article was driven past its full-level reference during the run, in dB, against a 3 dB line.</li>
+<li><strong>Plays:</strong> the plays to the first full-level pass, 40 when full level never passed.</li>
+<li><strong>Drive:</strong> the largest drive peak over a small-signal yardstick, against a 6 dB headroom line.</li>
+</ul>
+<p>The 10 percent line is the engine’s own gate; the 3 dB and 6 dB lines are the benchmark’s.</p>
+<h2 id="the-screen">2. The Screen</h2>
+<p>Before anything was built in the engine, candidate laws were screened on the Python research testbed, on 18 structures, against the testbed’s <code>matrix</code> <span class="citation" data-cites="twrdnw2026">(<a href="#ref-twrdnw2026" role="doc-biblioref">Cross 2026c</a>)</span>. The screen’s rule judged each candidate on four tests; the first asks that, on linear structures, its median error at the highest rung reached be no more than 0.5 dB over <code>matrix</code>’s, and the fourth that it be better than <code>matrix</code> in at least one cell of the jointed structures and worse in none.</p>
+<ul>
+<li><strong><code>followed</code></strong> entered as the updating-model candidate. It passed: its median on the first test was +0.06 dB, and it was better than <code>matrix</code> in 7 cells and worse in none. On the screen’s strong structures it ended 8 of 36 runs inside the 10 percent line, where <code>matrix</code> ended 0.</li>
+<li><strong><code>tempered</code></strong> entered as the gain-rule candidate. It passed narrowly: +0.07 dB on the first test, and better in one cell only, strong structures with level records and Own references, at -2.57 dB, with 5 of 6 runs below zero. On the strong structures its diverged runs were 2, against 14 for <code>matrix</code>. The screen supports it as a guard against divergence, not as a law that holds the error closer.</li>
+<li><strong><code>gradient</code> and <code>paired</code></strong> are shipped baselines. Screened by the same rule, both failed the first and fourth tests: +14.76 dB and +28.05 dB on the first, and worse than <code>matrix</code> in 3 cells each. These are the screen’s original medians, which this article uses throughout; the did-not-work article also gives a rerun on the testbed’s fitted step, which changed no verdict. They stay in the engine as baselines, and the did-not-work article gives the screen’s account of them with the candidates that were not built <span class="citation" data-cites="twrdnw2026">(<a href="#ref-twrdnw2026" role="doc-biblioref">Cross 2026c</a>)</span>.</li>
+</ul>
+<p>The screen ran on the testbed, not on the shipped engine, and its results do not stand for the shipped laws; the rest of this article is about the shipped laws only.</p>
+<h2 id="the-build-and-how-the-study-ran-it">3. The Build and How the Study Ran It</h2>
+<p>Every run of record and every held-back run was made by the engine’s study runner built from the Hertzforge repository’s commit <code>6eea7186</code>; each run’s file records that commit and the runner’s SHA-256, <code>bd9bc7feed5aae8ff289642e787f1a9a2309c07969fe188944c91190f45e747c</code>. The laws’ source is unchanged on main at <code>5f78e193</code>: the diff over the laws’ paths between the two commits is 0 lines <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>. Main’s engine crate has changed since <code>6eea7186</code> (the primer counts 2 files changed in the controller crate), and so have the runner and crates in its build closure, among them other modules’ crates; whether those changes reach a MIMO TWR run was not traced, so main is not shown to reproduce the runs of record. To reproduce them, build the runner from <code>6eea7186</code>.</p>
+<p><strong>Defaults.</strong> Every run gave its law no parameters (the <code>params</code> block of all 18,300 run files is empty), so each law ran at the defaults it ships with, as the primer reads them from the code <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>:</p>
+<ul>
+<li><code>matrix</code>, <code>followed</code> and <code>tempered</code> ship a gain of 0.25, a regularization floor of 0.01 and a step limit of 120 dB a play, which does not bind;</li>
+<li><code>gradient</code> ships a gain of 0.5 and a step limit of 6 dB a play;</li>
+<li><code>paired</code> ships a gain of 0.5, a floor of 0.05 and a step limit of 6 dB a play.</li>
+</ul>
+<p>The defaults of the three <code>matrix</code>-family laws are not those of the law mathematics they are built on; the primer gives both, and Hertzforge PR #624, merged on main, corrected the code’s comments to say which is which. This article reports the laws as they ship.</p>
+<p><strong><code>followed</code>’s noise test.</strong> Before <code>followed</code> updates its model on a frequency line, it checks that the play’s drive is above the noise. The check compares the root of the drives’ summed power with <code>noise_multiple</code> (10 by default) times one drive’s noise, so on noise alone it passes at 10, 5 and 2.9 times the total for one, four and twelve drives <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>. Whether it should compare total with total is open as Hertzforge issue #625. The study ran the test as it is, and the results here are for it as studied.</p>
+<p><strong>Guards and noise.</strong> All runs used the engine’s widened guards, and measurement noise was one sequence a problem, seed 11.</p>
+<h2 id="the-study-the-claims-and-the-audit">4. The Study, the Claims and the Audit</h2>
+<p>The study ran each of the five laws on every problem: 380 structures, each with three records and two references, 11,400 runs of record in all, 2,280 a law. Each system’s linear, realistic and strong tiers have 20 structures each, and its soft-only and hard-only variants 10. The audit ran the same 30 cases a structure on 230 held-back structures, 10 for each tier or variant of each system, 6,900 runs in all, 1,380 a law <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>.</p>
+<p>The claims rule, <code>twr/make_claims.py</code>, was committed before any study result was read and then run on the study’s readings <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>. It makes two kinds of claim about the laws, one per cell (a system, a tier, a record kind and a reference kind):</p>
+<ul>
+<li><strong>Level claims</strong> place a law’s median run inside or outside one line: ends at 10 percent, ends at 5 percent, exposure at 3 dB, drive at 6 dB. There are 138 cells, so a law has 552 level claims and there are 2,760 in all.</li>
+<li><strong>Pair claims</strong> say that one law reads lower or higher than another on error, exposure, ends or plays, structure by structure. The rule makes one only when the median difference passes a threshold (0.2 dB for error and exposure, 0.05 for the ends share, 2 plays) and a clear majority of the structures lie on its side and few on the other, as the suite article sets out. There are 2,312.</li>
+</ul>
+<p>The rule made 5,155 claims; the 83 effects of the structure belong to the suite article, and the 5,072 here are the laws’. The audit was a separate agent, given only its brief, writing its own code, kept from the study’s tables. For each claim it computed the same statistic on the held-back structures. A claim <strong>holds</strong> if the audit’s median has the claim’s sign or side and lies inside the study’s quartiles; it <strong>holds weaker</strong> if it has the sign or side but lies outside them; it <strong>does not hold</strong> otherwise. The claims and their verdicts are in <code>data/claims.csv</code>.</p>
+<h2 id="results">5. Results</h2>
+<h3 id="ends-inside-the-10-percent-line">5.1 Ends Inside the 10 Percent Line</h3>
+<p><a href="#fig-ends" class="quarto-xref">Figure&nbsp;1</a> gives the share of runs that end inside the 10 percent line, law by law, by tier and reference. These are counts of runs, not claims.</p>
+<div id="fig-ends" class="quarto-float quarto-figure quarto-figure-center" data="data/ends_by_law.csv" alt="Grouped bars for six groups: linear, realistic and strong structures with Own references, then the same with Field references. On linear Own all three laws are near 70 percent. On realistic Own followed is highest at about 80 percent, matrix about 50 and tempered about 40. On strong Own followed is about 34 percent and the others about 1. With Field references every law is under about 30 percent on linear structures and under about 5 on realistic and strong. The held-back markers sit near the bars.">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-ends-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="fig1_ends">
+<img class="hf-static" src="figures/fig1_ends.png" alt="Grouped bars for six groups: linear, realistic and strong structures with Own references, then the same with Field references. On linear Own all three laws are near 70 percent. On realistic Own followed is highest at about 80 percent, matrix about 50 and tempered about 40. On strong Own followed is about 34 percent and the others about 1. With Field references every law is under about 30 percent on linear structures and under about 5 on realistic and strong. The held-back markers sit near the bars.">
+<p class="hf-figure-links">This figure: <a href="data/ends_by_law.csv" download="ends_by_law.csv">Data (CSV)</a> <a href="figures/fig1_ends.png" download="fig1_ends.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ends-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The share of runs ending inside the 10 percent line, by tier and reference, for <code>matrix</code> (plain bars, circles), <code>followed</code> (bars hatched with forward slashes, squares) and <code>tempered</code> (bars hatched with back slashes, triangles). Bars are the study’s runs of record; the open markers are the held-back runs. The soft-only and hard-only variants are left out. <code>gradient</code> and <code>paired</code> end no run inside, in either set.
+</figcaption>
+</figure>
+</div>
+<p>Over all its runs of record, <code>followed</code> ends 835 of 2,280 inside (36.6 percent), <code>matrix</code> 623 (27.3 percent) and <code>tempered</code> 558 (24.5 percent). On the held-back structures the shares are 42.5, 29.9 and 27.6 percent. With Own references the three end 64.8, 44.8 and 39.9 percent of their runs inside; with Field references 8.4, 9.8 and 9.0 percent. The difference among the three is largest on the strong tier with Own references: <code>followed</code> ends 102 of 300 runs inside (34.0 percent), <code>matrix</code> and <code>tempered</code> 3 each. Inside the 5 percent line, <code>followed</code> ends 163 runs, <code>matrix</code> 108 and <code>tempered</code> 83. <code>gradient</code> and <code>paired</code> end none of their runs inside either line, in the study or the audit.</p>
+<h3 id="the-engines-own-classes">5.2 The Engine’s Own Classes</h3>
+<p>The engine also classes each run by how it ended. Its pass is a different test from the card’s ends: it judges against the reachable reference on the lines it trusts, from the low-level model, while the card judges every control against the stored reachable reference on the last full-level play. The two disagree by design, as issue #610 on Hertzforge’s public repository records. This article takes the card’s ends as the benchmark’s judgment and gives the engine’s classes separately (<a href="#tbl-engine" class="quarto-xref">Table&nbsp;1</a>).</p>
+<div id="tbl-engine" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-engine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: The engine’s classes of the 2,280 runs of record of each law. Each law also has 12 station faults, all on one structure number of the 12 x 24 system, in each of its three tiers. The last two columns count the runs where the engine’s class and the card’s ends disagree.
+</figcaption>
+<div aria-describedby="tbl-engine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 9">
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Law</th>
+<th>Completed</th>
+<th>Not passed</th>
+<th>Rung not left</th>
+<th>Diverged</th>
+<th>Law fault</th>
+<th>Tripped</th>
+<th>Completed, outside 10 percent</th>
+<th>Not passed, inside 10 percent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>matrix</code></td>
+<td>689</td>
+<td>951</td>
+<td>445</td>
+<td>179</td>
+<td>0</td>
+<td>4</td>
+<td>158</td>
+<td>92</td>
+</tr>
+<tr class="even">
+<td><code>gradient</code></td>
+<td>0</td>
+<td>288</td>
+<td>1,944</td>
+<td>31</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td><code>paired</code></td>
+<td>0</td>
+<td>0</td>
+<td>67</td>
+<td>1,323</td>
+<td>690</td>
+<td>188</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td><code>followed</code></td>
+<td>747</td>
+<td>1,146</td>
+<td>344</td>
+<td>31</td>
+<td>0</td>
+<td>0</td>
+<td>139</td>
+<td>227</td>
+</tr>
+<tr class="odd">
+<td><code>tempered</code></td>
+<td>633</td>
+<td>1,142</td>
+<td>474</td>
+<td>19</td>
+<td>0</td>
+<td>0</td>
+<td>128</td>
+<td>53</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<p>Over the five laws, 425 runs the engine completed end outside the card’s line and 372 it did not pass end inside it; on the held-back runs the counts are 231 and 187. For <code>followed</code> the second kind outnumbers the first (227 against 139). On the strong tier and its variants, <code>matrix</code> diverged in 145 of 840 runs, <code>followed</code> in 19 and <code>tempered</code> in 18; on the held-back runs, 94 of 540, 10 and 5. These are counts, not claims; the rule makes none about divergence.</p>
+<h3 id="cell-by-cell-the-level-claims">5.3 Cell by Cell: The Level Claims</h3>
+<p><a href="#fig-level" class="quarto-xref">Figure&nbsp;2</a> gives every law’s level claims by line and side, with the audit’s verdicts.</p>
+<div id="fig-level" class="quarto-float quarto-figure quarto-figure-center" data="data/level_counts.csv" alt="Five panels of stacked horizontal bars, one per law, eight bars each (four lines, inside and outside). gradient and paired are outside both ends lines on every cell. gradient is inside the exposure line on nearly every cell and paired outside it on every cell. matrix, followed and tempered are inside the drive line on every cell, outside the 5 percent ends line on nearly every cell, and split between inside and outside on the 10 percent ends and the exposure lines, where most of the claims that do not hold are.">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-level-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="fig2_level_claims">
+<img class="hf-static" src="figures/fig2_level_claims.png" alt="Five panels of stacked horizontal bars, one per law, eight bars each (four lines, inside and outside). gradient and paired are outside both ends lines on every cell. gradient is inside the exposure line on nearly every cell and paired outside it on every cell. matrix, followed and tempered are inside the drive line on every cell, outside the 5 percent ends line on nearly every cell, and split between inside and outside on the 10 percent ends and the exposure lines, where most of the claims that do not hold are.">
+<p class="hf-figure-links">This figure: <a href="data/level_counts.csv" download="level_counts.csv">Data (CSV)</a> <a href="figures/fig2_level_claims.png" download="fig2_level_claims.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-level-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Each law’s 552 level claims, by line and side, split by the audit’s verdict: holds (solid), holds weaker (light, hatched with slashes) and does not hold (white, cross-hatched). Each line has 138 cells, so the two sides of a line sum to 138.
+</figcaption>
+</figure>
+</div>
+<p><strong>Ends at 10 percent.</strong> <code>followed</code>’s median run is inside the line on 54 cells: 45 claims hold, 7 hold weaker and 2 do not hold. <code>matrix</code>’s is inside on 44 (38 hold, 6 do not hold) and <code>tempered</code>’s on 38 (35 hold, 1 holds weaker, 2 do not hold). Almost all are on Own references: 53 of <code>followed</code>’s, 38 of <code>matrix</code>’s and 33 of <code>tempered</code>’s. With Field references, 3 of <code>matrix</code>’s 6 inside claims hold, 3 of <code>tempered</code>’s 5, and <code>followed</code>’s one does not hold. On strong structures, <code>followed</code> is inside on 5 cells and 4 of those claims hold, for example T01139 (3 x 12, stationary, Own); one holds weaker, T00464 (12 x 12, stationary, Own). Neither <code>matrix</code> nor <code>tempered</code> is inside on a cell of the strong tier itself. On the hard-only strong variant with Own references, all three laws are inside on all 6 cells and every one of those claims holds. <code>gradient</code> is outside on all 138 cells (137 hold, 1 holds weaker) and <code>paired</code> on all 138 (all hold).</p>
+<p><strong>Ends at 5 percent.</strong> No law’s median run is inside the 5 percent line on any cell in a claim that holds. <code>followed</code> has the only two inside claims, T00845 and T00919, both on the 3 x 12 system with realistic structures and Own references, and neither holds: the study’s median excursions were -1.165 and -0.513 dB, the audit’s +0.943 and +2.777 dB.</p>
+<p><strong>Exposure at 3 dB.</strong> <code>gradient</code> is inside the line on 136 cells (114 hold, 22 hold weaker); its 2 outside claims, T00986 and T01205, do not hold. <code>paired</code> is outside on all 138 (108 hold, 30 hold weaker). The three <code>matrix</code>-family laws are split: <code>matrix</code> inside on 63 cells and outside on 75, <code>followed</code> 70 and 68, <code>tempered</code> 61 and 77. Their exposure claims fail more often than those on any other line (12 of <code>matrix</code>’s, 17 of <code>followed</code>’s and 18 of <code>tempered</code>’s do not hold), and Section 5.5 gives why.</p>
+<p><strong>Drive at 6 dB.</strong> <code>matrix</code>, <code>gradient</code>, <code>followed</code> and <code>tempered</code> are inside the headroom line on all 138 cells: 96, 121, 83 and 94 claims hold, and the rest hold weaker. <code>paired</code> is inside on 59 (40 hold) and outside on 79 (53 hold).</p>
+<h3 id="error-law-against-law">5.4 Error, Law Against Law</h3>
+<p>The error claims compare the worst control’s error at the highest rung each run reached. <a href="#fig-pairs" class="quarto-xref">Figure&nbsp;3</a> gives the claims among the three <code>matrix</code>-family laws; the rest are in <code>data/pair_counts.csv</code>.</p>
+<div id="fig-pairs" class="quarto-float quarto-figure quarto-figure-center" data="data/pair_counts.csv" alt="Three panels of stacked horizontal bars. matrix against followed: error lower 21 claims, error higher 53, exposure higher 34, ends lower 8, plays higher 11. matrix against tempered: error lower 15, error higher 18, exposure lower 3, exposure higher 6. followed against tempered: error lower 55, error higher 4, exposure lower 47, ends higher 15, plays lower 18. Most bars are mostly solid; the exposure bars have the most cross-hatching.">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="fig3_pair_claims">
+<img class="hf-static" src="figures/fig3_pair_claims.png" alt="Three panels of stacked horizontal bars. matrix against followed: error lower 21 claims, error higher 53, exposure higher 34, ends lower 8, plays higher 11. matrix against tempered: error lower 15, error higher 18, exposure lower 3, exposure higher 6. followed against tempered: error lower 55, error higher 4, exposure lower 47, ends higher 15, plays lower 18. Most bars are mostly solid; the exposure bars have the most cross-hatching.">
+<p class="hf-figure-links">This figure: <a href="data/pair_counts.csv" download="pair_counts.csv">Data (CSV)</a> <a href="figures/fig3_pair_claims.png" download="fig3_pair_claims.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: The pair claims among <code>matrix</code>, <code>followed</code> and <code>tempered</code>, by reading and side (“lower” means the first law named reads lower), split by the audit’s verdict: holds (solid), holds weaker (light, hatched with slashes) and does not hold (white, cross-hatched). The numbers beside each bar are holds, holds weaker and does not hold.
+</figcaption>
+</figure>
+</div>
+<p><strong><code>followed</code> against <code>tempered</code>.</strong> <code>followed</code> has the lower error in 55 claims: 46 hold, 7 hold weaker and 2 do not hold. All 46 that hold are on the realistic and strong tiers and their variants, 35 with Own references and 11 with Field. The study’s median differences of the held claims run from -13.10 to -0.36 dB. <code>followed</code> has the higher error in 4 claims, all holding, from +0.21 to +0.35 dB: 2 on linear structures and 2, T01782 and T01861, on hard-only realistic structures with Field references.</p>
+<p><strong><code>matrix</code> against <code>followed</code>.</strong> <code>matrix</code> has the higher error in 53 claims (45 hold, 8 hold weaker, none fails), all on the jointed tiers; the held ones run from +0.78 to +15.09 dB. It has the lower error in 21 (15 hold, 5 hold weaker, 1 does not hold): 10 of the held ones are on linear structures, 8 of them with Field references, and the other 5 are on jointed structures with Field references (2 realistic, and 1 each soft-only realistic, hard-only realistic and hard-only strong). They run from -1.86 to -0.29 dB.</p>
+<p><strong><code>matrix</code> against <code>tempered</code>.</strong> <code>matrix</code> has the higher error in 18 claims, all on the jointed tiers: 15 hold and 3 do not hold. Two that hold are T00387 (12 x 12, strong, level records, Own), whose study median was +0.490 dB with quartiles +0.000 to +1.536 and audit median +0.645, and T03287 (12 x 24, strong, level, Own). <code>matrix</code> has the lower error in 15 claims (10 hold, 3 hold weaker, 2 do not hold), and all 10 that hold are on linear structures, 7 with Field references. The held differences (<code>matrix</code> minus <code>tempered</code>) are small either way: +0.47 to +2.29 dB and -1.23 to -0.25 dB.</p>
+<p><strong>The baselines.</strong> <code>gradient</code> has the higher error against <code>followed</code> in 135 claims and against <code>tempered</code> in 135, with 103 holding in each and none failing; <code>matrix</code> has the lower error against <code>gradient</code> in 134 (104 hold, none fails). <code>paired</code> has the higher error against <code>followed</code> in 100 claims (87 hold) and against <code>tempered</code> in 100 (88 hold), and the lower error goes to <code>matrix</code> in 100 (89 hold) and to <code>gradient</code> in 100 (80 hold). No error claim against either baseline fails. At the rung each run reached, the median error of <code>gradient</code>’s runs of record is 70.9 percent and of <code>paired</code>’s 1,013 percent, against 23.3 for <code>matrix</code>, 15.3 for <code>followed</code> and 24.2 for <code>tempered</code>; these medians are counts over runs, not claims.</p>
+<h3 id="exposure-read-at-the-rung-reached">5.5 Exposure, Read at the Rung Reached</h3>
+<p>Exposure is read on every play at the rung it was played. A run that never leaves -12 dB reads about 12 dB below a run that reached full level with the same over-test relative to its own level, so the rung a run reached is part of what the reading reflects <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>. Where a cell holds runs that ended on different rungs, its readings fall in groups, and the cell’s median lies in whichever group holds the middle structure. Each exposure result below is therefore given with the share of runs that reached 0 dB and the median of each group: the runs that reached 0 dB, and those that ended below it on any rung. Runs that made no play carry no exposure and are counted apart. The groups for every set of exposure claims are in <code>data/exposure_groups.csv</code>. <a href="#fig-rungs" class="quarto-xref">Figure&nbsp;4</a> gives the rungs each law’s runs reached and its group medians.</p>
+<div id="fig-rungs" class="quarto-float quarto-figure quarto-figure-center" data="data/rungs_by_law.csv" alt="Left, stacked bars: matrix, followed and tempered reach 0 dB in most runs, gradient in about one run in eight and paired in none; most of gradient's runs and all of paired's played runs end at -12 dB. Right, markers: for matrix, followed and tempered the runs that reached 0 dB have medians a little over the 3 dB line and the runs below a few dB under 0 dB, and the all-runs median sits with the 0 dB group. For gradient the all-runs median sits with the runs below, about -9 dB. For paired, which never reached 0 dB, the median is about 13 dB.">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-rungs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="fig4_rungs_exposure">
+<img class="hf-static" src="figures/fig4_rungs_exposure.png" alt="Left, stacked bars: matrix, followed and tempered reach 0 dB in most runs, gradient in about one run in eight and paired in none; most of gradient's runs and all of paired's played runs end at -12 dB. Right, markers: for matrix, followed and tempered the runs that reached 0 dB have medians a little over the 3 dB line and the runs below a few dB under 0 dB, and the all-runs median sits with the 0 dB group. For gradient the all-runs median sits with the runs below, about -9 dB. For paired, which never reached 0 dB, the median is about 13 dB.">
+<p class="hf-figure-links">This figure: <a href="data/rungs_by_law.csv" download="rungs_by_law.csv">Data (CSV)</a> <a href="figures/fig4_rungs_exposure.png" download="fig4_rungs_exposure.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rungs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Left: each law’s 2,280 runs of record by the highest rung reached: 0 dB (solid), -3, -6 or -9 dB (dotted), -12 dB (hatched with slashes) and no play (cross-hatched). Right: each law’s median exposure over the runs that reached 0 dB (filled circles), over those that ended below 0 dB (open squares), both on the law’s row, and over all its runs (grey diamonds, just below the row), with the 3 dB line dotted.
+</figcaption>
+</figure>
+</div>
+<p><strong><code>gradient</code>’s low exposure comes with never completing.</strong> <code>gradient</code> has the lower exposure against <code>followed</code> in 120 claims (103 hold, 17 hold weaker) and against <code>tempered</code> in 122 (101 hold, 21 hold weaker), and <code>matrix</code> has the higher exposure against <code>gradient</code> in 122 (104 hold). In the cells of the held claims against <code>followed</code>, 6.1 percent of <code>gradient</code>’s runs of record reached 0 dB, against 82.0 percent of <code>followed</code>’s; <code>gradient</code>’s runs below 0 dB had a median exposure of -9.34 dB and its runs at 0 dB +2.84 dB, against -3.59 and +3.74 dB for <code>followed</code>. On the held-back structures the shares were 3.6 and 86.1 percent, with 0 dB medians of +2.75 and +3.47 dB and medians below of -9.67 and -5.44 dB. Against <code>tempered</code> the picture is the same: in the held claims’ cells 6.5 percent of <code>gradient</code>’s runs and 77.1 percent of <code>tempered</code>’s reached 0 dB, with 0 dB medians of +2.69 and +4.30 dB and medians below of -9.26 and -1.85 dB (held back: 4.2 and 82.4 percent; +2.71 and +3.73 dB; -9.52 and -4.77 dB). Of <code>matrix</code>’s 122 higher-exposure claims against <code>gradient</code>, 104 hold, 17 hold weaker and 1, T01038, does not hold (study median +6.024 dB, audit -0.459 dB). In the held claims’ cells 75.7 percent of <code>matrix</code>’s runs and 6.1 percent of <code>gradient</code>’s reached 0 dB, with 0 dB medians of +4.65 and +2.84 dB and medians below of -1.40 and -9.22 dB (held back: 81.2 and 3.8 percent; +4.08 and +2.79 dB; -2.98 and -9.51 dB). Over all its runs, <code>gradient</code> reached 0 dB in 301 of 2,280 (13.2 percent) and completed none; 1,957 ended at -12 dB. Its low exposure is a reading taken at the first rung, not evidence that it over-tests less at full level. The same holds for its 114 held level claims inside the 3 dB line: in those cells 9.7 percent of its runs reached 0 dB, with medians of +2.20 dB at 0 dB and -9.13 dB below (held back: 7.2 percent; +2.62 and -9.51 dB).</p>
+<p><strong><code>paired</code>.</strong> <code>paired</code> never reached 0 dB: 1,578 of its runs ended at -12 dB and 702 made no play. Its runs that played have a median exposure of 12.93 dB, all read at -12 dB, so it is outside the 3 dB line on every cell (108 claims hold, 30 hold weaker) while playing 12 dB below full level.</p>
+<p><strong><code>followed</code> against <code>tempered</code>.</strong> <code>followed</code> has the lower exposure in 47 claims: 35 hold, 3 hold weaker and 9 do not hold. In the cells of the held claims, 93.8 percent of <code>followed</code>’s runs and 86.2 percent of <code>tempered</code>’s reached 0 dB, and the medians of those groups were 1.90 and 3.08 dB; the runs below 0 dB had -0.64 and 0.46 dB. On the held-back structures the shares were 96.3 and 90.3 percent and the 0 dB medians 1.84 and 2.73 dB. Here the shares are close and the 0 dB groups differ, so the difference is not the rung.</p>
+<p><strong><code>matrix</code> against <code>followed</code>.</strong> <code>matrix</code> has the higher exposure in 34 claims: 20 hold, 5 hold weaker and 9 do not hold. In the held claims’ cells 75.0 percent of <code>matrix</code>’s runs and 86.8 percent of <code>followed</code>’s reached 0 dB, with 0 dB medians of 5.34 and 3.05 dB and medians below of 0.91 and -0.90 dB; on the held-back structures 83.5 and 87.0 percent, with 0 dB medians of 4.76 and 2.58 dB. <code>matrix</code> against <code>tempered</code> has 9 exposure claims, 6 of which hold. In 3 <code>matrix</code> has the lower exposure (2 hold); in the held ones’ cells every run of both laws reached 0 dB, in the study and the audit, with 0 dB medians of 0.98 and 2.06 dB (held back 0.80 and 1.51 dB). In 6 it has the higher (4 hold); in those cells 67.1 percent of <code>matrix</code>’s runs and 70.0 percent of <code>tempered</code>’s reached 0 dB, with 0 dB medians of 4.19 and 3.57 dB and medians below of 1.09 and -0.28 dB (held back: 70.0 percent each; 0 dB medians 4.87 and 3.57 dB).</p>
+<p><strong>The <code>matrix</code> family against the 3 dB line.</strong> Over all runs of record, 77.4 percent of <code>matrix</code>’s, 83.9 percent of <code>followed</code>’s and 78.3 percent of <code>tempered</code>’s reached 0 dB. Their runs that reached 0 dB had median exposures of 3.90, 3.21 and 3.74 dB, over the 3 dB line, and their runs below 0 dB -1.11, -3.57 and -1.51 dB. In the cells of their held level claims inside the line, 80.6, 84.2 and 78.3 percent of the runs reached 0 dB, with 0 dB medians of 1.63, 1.51 and 1.81 dB and medians below of -3.91, -4.77 and -3.91 dB; in the cells of their held claims outside it, 76.6, 86.1 and 79.1 percent, with 0 dB medians of 6.03, 5.78 and 5.85 dB and medians below of 0.20, -1.01 and 0.36 dB. On the held-back structures the shares were 81.7, 87.8 and 80.9 percent inside and 83.4, 93.4 and 85.7 percent outside. The shares are close on both sides of the line; what sets a cell inside or outside is the 0 dB group’s own exposure. Their level claims on the 3 dB line fail more often than those on any other line (Section 5.3), and Section 5.8 gives how many of those that fail are explained by a shift in the share of runs that reached 0 dB.</p>
+<h3 id="plays-and-ends-law-against-law">5.6 Plays and Ends, Law Against Law</h3>
+<p><code>followed</code> reaches its first full-level pass in fewer plays than <code>tempered</code> in 18 claims (14 hold, 4 hold weaker), and <code>matrix</code> takes more plays than <code>followed</code> in 11 (10 hold, 1 holds weaker). On the ends share, <code>followed</code> ends more runs inside the line than <code>tempered</code> in 15 claims and than <code>matrix</code> in 8, all holding. <code>matrix</code>, <code>followed</code> and <code>tempered</code> end more runs inside than <code>gradient</code> in 35, 51 and 33 claims, and the same numbers against <code>paired</code>; of those, 33, 51 and 32 hold against each.</p>
+<h3 id="repeats-and-the-engines-default-guards">5.7 Repeats and the Engine’s Default Guards</h3>
+<p>A later fix to the scorer, for a full-level play cut short, changes no card of record: a scan of all 18,300 run files of record found none on which it changes the scorer’s path.</p>
+<p>Two further sets were run after the study and judged by an independent audit of their own; the suite article gives the full account <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>. What follows are counts, not claims: every claim and verdict above is on the widened guards and noise seed 11. The default-guard set covers 24 structures of the 6 x 12 and 6 x 6 systems, 12 of the study’s and 12 held back; the noise set covers 4 of them.</p>
+<p><strong>The engine’s default guards.</strong> Each of those 720 runs of record was run again with the engine’s default guard setting in place of the widened one; the case changes in nothing else. The guard setting sets more than the guards: it also sets the identification drive and the alarms and stops on the unseen part of the response. The suite article gives the full list of what each setting sets (Section 2.5 of <span class="citation" data-cites="twrsuite2026">(<a href="#ref-twrsuite2026" role="doc-biblioref">Cross 2026f</a>)</span>). Each default run is compared with its widened partner.</p>
+<ul>
+<li><strong>Ends.</strong> 139 widened runs and 90 default runs end inside the 10 percent line; 49 pairs are inside on the widened run only and none on the default run only. Widened against default: <code>followed</code> 61 and 30, <code>matrix</code> 41 and 31, <code>tempered</code> 37 and 29, <code>gradient</code> and <code>paired</code> 0 and 0.</li>
+<li><strong>Top rung.</strong> 396 widened runs and 206 default runs reached 0 dB; the default run’s top rung is lower on 340 pairs, the same on 380 and higher on none. Widened against default: <code>followed</code> 137 and 72, <code>tempered</code> 125 and 67, <code>matrix</code> 122 and 67, <code>gradient</code> 12 and 0, <code>paired</code> 0 and 0. <code>followed</code> completed 60 and 38 runs, <code>matrix</code> 51 and 39, <code>tempered</code> 51 and 39.</li>
+<li><strong>How the default runs ended.</strong> 175 are <code>held</code>, 109 are law faults, 243 tripped on the envelope, 7 diverged and 186 ended on the ladder. All 109 law faults are <code>paired</code>’s, so each of <code>paired</code>’s 144 default runs either held or faulted; of its 42 widened runs that faulted, the default partners of 35 faulted too and 7 held. The 109 default runs of <code>gradient</code> that did not hold tripped on the envelope at -12 dB; <code>matrix</code>’s 46, <code>followed</code>’s 42 and <code>tempered</code>’s 46 default runs tripped on the envelope as well.</li>
+<li><strong>The <code>held</code> ending.</strong> The run file of each <code>held</code> run records the class <code>held</code>, with no outcome from the engine, no reason and no guard named, 0 plays, and a detail saying that a control’s reference is out of reach over its 10 percent gate; the sets audit labels these runs <code>hold:out_of_reach</code>. They are the same 35 combinations of structure, record and reference for every law, all with Own references: 35 of each law’s 72 Own pairs. The guard table of the suite’s format document (its Section 5) does not list this ending.</li>
+<li><strong>Error and exposure.</strong> Held and faulted runs carry no reading, and most tripped runs carry none (of the 243 default runs that tripped, 32 carry an exposure and 1 an error), so only 194 of the 720 pairs have the error at the top rung on both sides, and only 225 the exposure. Of the 194, 189 differ by 0.2 dB or less; the 5 beyond are on the study side in the realistic tier, 4 of <code>followed</code>’s and 1 of <code>matrix</code>’s. Of the 225, 189 are within 0.2 dB, 2 are higher on the default run (both <code>followed</code>’s) and 34 lower (<code>matrix</code> 12, <code>tempered</code> 12, <code>followed</code> 10). On 17 of those 34 the default run stopped on a lower rung, 12 of them in the strong tier, where the median difference is 4.97 dB lower over 24 pairs; exposure is read at the rung reached, so that lower exposure comes with less of the test played. Of the widened runs, 55.0 percent reached 0 dB, with a median exposure of 4.86 dB over those 396, and -0.54 dB over the 282 that stopped below 0 dB. Of the default runs, 28.6 percent reached 0 dB, with 5.90 dB over those 206, and 2.43 dB over only 19 below 0 dB: 495 default runs carry no exposure. 42 widened and 284 default runs have no top rung: they held or faulted before any play.</li>
+</ul>
+<p><strong>Another noise sequence.</strong> On two of those structures a side, one of the 6 x 12 system’s strong tier and one of the 6 x 6 system’s realistic tier, each of the 60 widened jobs a side was run three more times with a new noise sequence, four runs a job. A span is the largest minus the smallest of the four.</p>
+<ul>
+<li><strong>Endings.</strong> The outcome and the ends are the same in all four runs on 57 of 60 study jobs and 59 of 60 held-back jobs. The four that change are 2 of <code>paired</code>’s and 2 of <code>followed</code>’s, and neither the ends nor the plays change: in each, the ends are outside and 40 plays are scored in every run.</li>
+<li><strong>Spans.</strong> Over the 54 jobs a side with readings in all four (the other 6 are law-fault jobs with none), the median error span is 0.006 dB in the study and 0.009 dB held back, the largest 5.997 and 6.660 dB, and 5 and 5 jobs span more than 0.2 dB. The median exposure span is 0.011 and 0.023 dB, the largest 5.980 and 5.013 dB, and 7 and 6 jobs span more than 0.2 dB. No job’s plays scored span more than 2. The largest error and exposure spans on each side are <code>paired</code>’s; of the 15 jobs over a threshold, 8 are <code>followed</code>’s, 3 <code>matrix</code>’s, 3 <code>paired</code>’s, 1 <code>tempered</code>’s and none <code>gradient</code>’s.</li>
+<li><strong>One job crosses rungs.</strong> <code>followed</code> on the study’s 6 x 6 realistic structure with a stationary record and a Field reference has its top rung at -6 dB in two runs and at 0 dB in the other two, so its error span of 2.74 dB compares readings taken on different rungs.</li>
+</ul>
+<h3 id="the-audit">5.8 The Audit</h3>
+<p>The audit ran every law on the 230 held-back structures, 6,900 runs. Of the 5,072 claims about the laws, 4,218 hold (83.2 percent), 731 hold weaker (14.4 percent) and 123 do not hold (2.4 percent). Of the 2,760 level claims, 2,300 hold, 381 hold weaker and 79 do not hold; of the 2,312 pair claims, 1,918, 350 and 44. <a href="#tbl-pairs" class="quarto-xref">Table&nbsp;2</a> gives the pair claims by law pair and the level claims by law, as the auditor’s report gives them.</p>
+<div id="tbl-pairs" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: The laws’ claims by the audit’s verdict: pair claims by law pair, level claims by law.
+</figcaption>
+<div aria-describedby="tbl-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 5">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Claims</th>
+<th>Holds</th>
+<th>Holds weaker</th>
+<th>Does not hold</th>
+<th>All</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>matrix</code> against <code>gradient</code></td>
+<td>273</td>
+<td>51</td>
+<td>5</td>
+<td>329</td>
+</tr>
+<tr class="even">
+<td><code>matrix</code> against <code>paired</code></td>
+<td>213</td>
+<td>35</td>
+<td>4</td>
+<td>252</td>
+</tr>
+<tr class="odd">
+<td><code>matrix</code> against <code>followed</code></td>
+<td>98</td>
+<td>19</td>
+<td>10</td>
+<td>127</td>
+</tr>
+<tr class="even">
+<td><code>matrix</code> against <code>tempered</code></td>
+<td>31</td>
+<td>3</td>
+<td>8</td>
+<td>42</td>
+</tr>
+<tr class="odd">
+<td><code>gradient</code> against <code>paired</code></td>
+<td>155</td>
+<td>45</td>
+<td>0</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td><code>gradient</code> against <code>followed</code></td>
+<td>306</td>
+<td>53</td>
+<td>1</td>
+<td>360</td>
+</tr>
+<tr class="odd">
+<td><code>gradient</code> against <code>tempered</code></td>
+<td>268</td>
+<td>53</td>
+<td>2</td>
+<td>323</td>
+</tr>
+<tr class="even">
+<td><code>paired</code> against <code>followed</code></td>
+<td>244</td>
+<td>43</td>
+<td>1</td>
+<td>288</td>
+</tr>
+<tr class="odd">
+<td><code>paired</code> against <code>tempered</code></td>
+<td>216</td>
+<td>34</td>
+<td>2</td>
+<td>252</td>
+</tr>
+<tr class="even">
+<td><code>followed</code> against <code>tempered</code></td>
+<td>114</td>
+<td>14</td>
+<td>11</td>
+<td>139</td>
+</tr>
+<tr class="odd">
+<td><code>matrix</code>, level</td>
+<td>455</td>
+<td>77</td>
+<td>20</td>
+<td>552</td>
+</tr>
+<tr class="even">
+<td><code>gradient</code>, level</td>
+<td>509</td>
+<td>41</td>
+<td>2</td>
+<td>552</td>
+</tr>
+<tr class="odd">
+<td><code>paired</code>, level</td>
+<td>477</td>
+<td>69</td>
+<td>6</td>
+<td>552</td>
+</tr>
+<tr class="even">
+<td><code>followed</code>, level</td>
+<td>416</td>
+<td>107</td>
+<td>29</td>
+<td>552</td>
+</tr>
+<tr class="odd">
+<td><code>tempered</code>, level</td>
+<td>443</td>
+<td>87</td>
+<td>22</td>
+<td>552</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<p>By reading, the claims that fail most are on exposure: 49 level claims on the 3 dB line and 22 pair claims. Then come the ends at 10 percent, with 20 level claims, and the error and the plays, with 8 pair claims each. Counting a pair claim for both its laws, the claims that do not hold touch <code>followed</code> 52 times, <code>matrix</code> 47, <code>tempered</code> 45, <code>paired</code> 13 and <code>gradient</code> 10. The baselines’ claims fail least because most of them place a law far outside a line or far from another law.</p>
+<p>A follow-up read the existing cards of the 71 exposure claims and the 24 level ends claims that do not hold (95 of the 101 laws claims on exposure or ends that do not hold; the 6 pair ends claims were not in it), to ask whether a claim’s median moved because a different share of structures reached 0 dB. It changed no verdict. It put each claim in one of three classes:</p>
+<ul>
+<li><strong>The share of structures reaching 0 dB moved</strong> against the claim: 34 claims, 33 of them on exposure. Among them are the 9 exposure claims on the 12 x 12 system with linear structures and Field references (Section 7).</li>
+<li><strong>The groups agree and the share did not move</strong>; the claim turned on the spread within the groups: 3 claims.</li>
+<li><strong>A real difference within the groups</strong>, where a group’s median itself changed side between the study and the audit: 58 claims, among them 23 of the 24 level ends claims.</li>
+</ul>
+<p>So about a third of these claims fail for the rung share, and the rest are differences between the structures that remain when runs that reached the same rung are compared.</p>
+<h2 id="where-each-law-is-good-and-where-it-falls-short">6. Where Each Law Is Good and Where It Falls Short</h2>
+<p><strong><code>matrix</code>.</strong> It is good on linear structures: there it holds the lower error against both <code>followed</code> and <code>tempered</code> in the claims that hold, most with Field references, and it is inside the 10 percent line on 38 held cells, all but 3 with Own references. It falls short on the strong tier itself, where its median run is inside the line on no cell, it has the higher error against <code>followed</code> in 45 held claims and against <code>tempered</code> in 15, and it diverged in 145 of 840 strong-family runs of record. On jointed structures with Field references it holds the lower error against <code>followed</code> in 5 claims. It reads the higher exposure against <code>followed</code> in 20 held claims.</p>
+<p><strong><code>gradient</code>.</strong> It falls short on every reading that needs full level: it is outside both ends lines on every cell, has the higher error against each <code>matrix</code>-family law in more than 100 held claims, and completed no run of record. Its low exposure comes with staying on the first rung, not with control at full level (Section 5.5). Its drive is inside the headroom line on every cell; this article does not show how that reading splits by rung.</p>
+<p><strong><code>paired</code>.</strong> It never left the first rung, is outside both ends lines and the 3 dB line on every cell, and ended 1,323 runs as diverged and 690 as law faults. Its drive is inside the 6 dB headroom line on 59 cells, 40 of those claims holding, and outside on 79, 53 holding. It corrects each drive from one control, and on these structures every drive moves every control.</p>
+<p><strong><code>followed</code>.</strong> It is good where the structure changes with level: on the jointed tiers it holds the lower error against <code>tempered</code> in 46 claims (the higher in 2, on hard-only realistic structures with Field references) and against <code>matrix</code> in 45 (the higher in 5, all with Field references), it is the only law whose median run is inside the 10 percent line on cells of the strong tier itself (4 held claims), and it ends the most runs inside the line, 36.6 percent of the study’s and 42.5 percent of the held-back runs. It falls short with Field references, where it is inside the line on one cell and that claim does not hold, and on linear structures, where <code>matrix</code> holds the lower error in 10 claims. Its level claims include the most that do not hold, 29, mostly on the exposure line, and its only 5 percent claims, T00845 and T00919, do not hold.</p>
+<p><strong><code>tempered</code>.</strong> It is good as a guard against divergence: 18 of its 840 strong-family runs of record diverged, against 145 for <code>matrix</code>, and it holds the lower error against <code>matrix</code> on the jointed tiers in 15 claims, with <code>matrix</code>’s error over <code>tempered</code>’s from +0.47 to +2.29 dB. It falls short of <code>followed</code> on the jointed tiers (46 held claims against it on error, 15 on ends), is inside the 10 percent line on no cell of the strong tier itself, and on linear structures <code>matrix</code> holds the lower error against it in 10 claims.</p>
+<h2 id="limits">7. Limits</h2>
+<ul>
+<li><strong>The 12 x 12 system with linear structures and Field references.</strong> No run of any law completed there or ended inside the 10 percent line: 0 of 300 runs of record and 0 of 150 held-back runs. All 30 of its ends claims, 15 on each line, place the median run outside and hold, and 9 of its exposure claims do not hold because the share of structures reaching 0 dB differed between the sets. This is a limit of what the study can say about those cells, not a result about any law.</li>
+<li><strong>One noise sequence, one guard setting.</strong> Every claim rests on one sequence of measurement noise a problem and on the widened guards. The sets of Section 5.7 test the guards on 24 structures of two systems and the noise on 4 of them, as counts only: on the engine’s default guards fewer runs reach 0 dB or end inside the line, and most pairs have no error or exposure reading on both sides to compare; with another noise sequence the median spans are 0.023 dB or less, and 15 of 120 jobs move by more than a threshold.</li>
+<li><strong>Defaults only.</strong> Every law ran at its shipped defaults; no tuning of any law was tried.</li>
+<li><strong>The ends are the card’s.</strong> The engine’s own pass disagrees with the card on 797 runs of record by design; a reader who takes the engine’s classes as the judgment would count completions differently (Section 5.2).</li>
+<li><strong>Medians of cells, not runs.</strong> A claim is about a cell’s median structure. A law can hold a claim inside a line while a third of its runs in the cell end outside it.</li>
+<li><strong>Simulation only.</strong> The structures, the shakers and the noise are simulated; no claim here has been tested on hardware.</li>
+</ul>
+<h2 id="data-availability">Data Availability</h2>
+<p>The suite, draft 0.1, is published as a data set, DOI 10.5281/zenodo.25003868, and the run records and scorecards of the study, of the linear tier’s rerun (whose runs replace the study’s first linear runs, which are released too) and of the audit, the readings file, the claims file and the auditor’s verdicts as a separate results record, DOI 10.5281/zenodo.25003872. The claims file’s SHA-256 is <code>b5281990dfd74c620dcf89ddfaf000ff7bae3be2609bdb7bf4153abbf4209909</code>, the readings file’s <code>f759a6a2a7ed491356ad5241de10c5d1bc2f874f753f5b8ebdfdb9be4a996e80</code> and the verdicts file’s <code>aa80f164f35d3b964410888474d0d2ac3f15634b72e1c733b2c5a4fb51680eca</code>; <code>code/laws_results.py</code> checks all three before it reads them.</p>
+<p>The data behind every figure and every number, and the code that computes and draws them, are with this article in <code>data/</code> and <code>code/</code>. <code>data/claims.csv</code> holds the 5,072 claims about the laws with their verdicts. Every number in the text is in <code>data/numbers.csv</code> with its key and its source, and <code>code/check_numbers.py</code> checks the text against it. The default-guard pairs and the repeat jobs of Section 5.7 are in <code>data/sets_pairs.csv</code> and <code>data/sets_repeats.csv</code>, from the sets audit’s files without their case ids and paths. Most numbers are read from what the results record releases: the claims file, the verdicts, the readings files, the run folders with their scorecards and run files, the screen’s tables and the sets audit’s files. The follow-up’s classes are in <code>data/not_holding_follow_up.csv</code>, released here, and the shipped defaults come from the laws primer article’s released <code>data/numbers.csv</code>; <code>data/README.md</code> lists every source. The code is under the MIT license; the data under CC BY 4.0.</p>
+<h2 class="unnumbered" id="contribution-statement">Contribution Statement</h2>
+<p>Kevin Cross is the sole author. He directed the laws’ design and build, the screen, the study, the claims rule, the audit and the follow-up, and their analysis.</p>
+<h2 class="unnumbered" id="how-this-was-made">How This Was Made</h2>
+<p>The text, the figures and the code that computes and draws them were written with Claude Code, an AI coding assistant running Anthropic’s Claude models, under Kevin Cross’s direction: a lead session configured as <code>claude-fable-5-2</code>, the serving model not checked, with building, review and audit agents. The project’s log of who did each step records: the study runner, built by a building agent (Opus tier) while the lead reviewed and ran the checks; the study batch, run by the batch under the operating system’s scheduler while the lead watched counts only; the claims rule, written by a building agent (Opus tier) kept from the results until the rule was committed; the held-back audit batch, run by the batch under the scheduler, with nobody reading a card before the auditor; the independent audit, by a separate agent (Opus tier) given only its brief, writing its own code, kept from the lead’s scripts and the study’s tables; the default-guard and repeat sets, prepared by a building agent (Opus tier as configured) and checked and launched by the lead; the rerun of the screen’s tests 4 and 5 on the fitted step, by a building agent (Opus tier as configured); the scorer fix, the sets’ rescore and the scan of the run files, by a building agent (Opus tier as configured; the serving model not checked); the Field 12 x 12 analysis and its follow-up on every exposure and ends claim that does not hold, by a building agent (Opus tier as configured; the serving model not checked); this article’s first draft, by a drafting agent (Opus tier as configured; the serving model not checked); the independent audit of the sets, by an auditing agent (Opus tier as configured; the serving model not checked) with its own code, not the lead’s; this article’s review, by a reviewing agent (Opus tier as configured; the serving model not checked); the revision for the review’s 14 findings, by the drafting agent (Opus tier as configured; the serving model not checked); and the sets section (5.7) filled from the sets audit, by the drafting agent (Opus tier as configured; the serving model not checked). The log has no row for the original screen, and none for the building of the five laws, so how they were done is not stated here. The author is responsible for every word, number and line of code.</p>
+<h2 class="unnumbered" id="acknowledgments">Acknowledgments</h2>
+<p>The 5 percent line is drawn from MIL-STD-810H with Change 1, a standard of the U.S. Department of Defense <span class="citation" data-cites="mil810h2022">(<a href="#ref-mil810h2022" role="doc-biblioref">U.S. Department of Defense 2022</a>)</span>. The structures and the way a benchmark problem is made, run, scored and audited come from the Open Benchmark Set’s program <span class="citation" data-cites="obs2026">(<a href="#ref-obs2026" role="doc-biblioref">Cross 2026g</a>)</span> and its MIMO Random suite <span class="citation" data-cites="obsdata2026">(<a href="#ref-obsdata2026" role="doc-biblioref">Cross 2026b</a>)</span>, and the claims rule and the shape of this article from the series’ earlier laws articles <span class="citation" data-cites="randomlaws2026 sinelaws2026">(<a href="#ref-randomlaws2026" role="doc-biblioref">Cross 2026d</a>, <a href="#ref-sinelaws2026" role="doc-biblioref">2026e</a>)</span>. The published sources of each law’s ideas are credited in the primer <span class="citation" data-cites="twrprimer2026">(<a href="#ref-twrprimer2026" role="doc-biblioref">Cross 2026a</a>)</span>. The computations use NumPy <span class="citation" data-cites="harris2020">(<a href="#ref-harris2020" role="doc-biblioref">Harris et al. 2020</a>)</span> and the figures Matplotlib <span class="citation" data-cites="hunter2007">(<a href="#ref-hunter2007" role="doc-biblioref">Hunter 2007</a>)</span>.</p>
+<h2 class="unnumbered" id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-twrprimer2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026a. <span>“Five Control Laws for Multi-Shaker Time Waveform Replication: What Each Does and How It Is Built.”</span> <em>Hertzforge Journal</em> 1: 2026–22. <a href="https://doi.org/10.5281/zenodo.25003920">https://doi.org/10.5281/zenodo.25003920</a>.
+</div>
+<div id="ref-obsdata2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026b. <em>Hertzforge Open Benchmark Set: MIMO Random Suite</em>. Version 0.2. Data set, version 0.2, Zenodo. <a href="https://doi.org/10.5281/zenodo.24310742">https://doi.org/10.5281/zenodo.24310742</a>.
+</div>
+<div id="ref-twrdnw2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026c. <span>“Multi-Shaker Time Waveform Replication: Control Laws That Failed a Pre-Build Screen in Simulation, and Why.”</span> <em>Hertzforge Journal</em> 1: 2026–24. <a href="https://doi.org/10.5281/zenodo.25003924">https://doi.org/10.5281/zenodo.25003924</a>.
+</div>
+<div id="ref-randomlaws2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026d. <span>“Six Control Laws for Multi-Shaker Random Vibration: How Each Scores on the Open Benchmark Set.”</span> <em>Hertzforge Journal</em> 1: 2026–09. <a href="https://doi.org/10.5281/zenodo.24311107">https://doi.org/10.5281/zenodo.24311107</a>.
+</div>
+<div id="ref-sinelaws2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026e. <span>“Six Control Laws for Multi-Shaker Sine Testing: The Laws, Their Build in Hertzforge, and How Each Scores on the MIMO Sine Suite.”</span> <em>Hertzforge Journal</em> 1: 2026–17. <a href="https://doi.org/10.5281/zenodo.24595042">https://doi.org/10.5281/zenodo.24595042</a>.
+</div>
+<div id="ref-twrsuite2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026f. <span>“The MIMO TWR Suite of the Open Benchmark Set: Waveform Replication Problems on the Random Suite’s Structures.”</span> <em>Hertzforge Journal</em> 1: 2026–21. <a href="https://doi.org/10.5281/zenodo.25003916">https://doi.org/10.5281/zenodo.25003916</a>.
+</div>
+<div id="ref-obs2026" class="csl-entry" role="listitem">
+Cross, Kevin. 2026g. <span>“The Open Benchmark Set: Public Test Problems, a Fair Run and a Scorecard for Multi-Shaker Control Laws.”</span> <em>Hertzforge Journal</em> 1: 2026–08. <a href="https://doi.org/10.5281/zenodo.24311105">https://doi.org/10.5281/zenodo.24311105</a>.
+</div>
+<div id="ref-harris2020" class="csl-entry" role="listitem">
+Harris, Charles R., K. Jarrod Millman, Stéfan J. van der Walt, et al. 2020. <span>“Array Programming with <span>NumPy</span>.”</span> <em>Nature</em> 585: 357–62. <a href="https://doi.org/10.1038/s41586-020-2649-2">https://doi.org/10.1038/s41586-020-2649-2</a>.
+</div>
+<div id="ref-hunter2007" class="csl-entry" role="listitem">
+Hunter, J. D. 2007. <span>“Matplotlib: A 2D Graphics Environment.”</span> <em>Computing in Science &amp; Engineering</em> 9 (3): 90–95. <a href="https://doi.org/10.1109/MCSE.2007.55">https://doi.org/10.1109/MCSE.2007.55</a>.
+</div>
+<div id="ref-mil810h2022" class="csl-entry" role="listitem">
+U.S. Department of Defense. 2022. <em>MIL-STD-810H w/Change 1, Environmental Engineering Considerations and Laboratory Tests</em>. U.S. Department of Defense.
+</div>
+</div>
+<h2 class="unnumbered" id="implemented-in">Implemented In</h2>
+<p>The five laws are in Hertzforge, https://github.com/Hertzforge/Hertzforge, main branch at commit <code>5f78e193f20682f42f1ede43cdd46df9bb97cc81</code>: <code>crates/hertzforge-mimo-twr-law-math</code>, <code>crates/hertzforge-mimo-twr-laws</code> and the engine, <code>crates/hertzforge-mimo-twr</code>. The runs of record were made by the study runner built from commit <code>6eea718640db86ab35b098a33c97518d41a16cf8</code>, whose program SHA-256 is recorded in every run file; to reproduce them, build from that commit. The suite, the claims rule (<code>twr/make_claims.py</code> at commit <code>700312e</code>) and the scorer are in the Hertzforge Open Benchmark Set’s repository, https://github.com/Hertzforge/benchmarks, folder <code>twr/</code>, tag <code>twr-v0.1-draft</code> at commit <code>b4f7914</code>. This article’s code is in its <code>code/</code>.</p>
+<h2 class="unnumbered" id="version-history">Version History</h2>
+<p><strong>Version 1, 2026-12-09.</strong> DOI <a href="https://doi.org/10.5281/zenodo.25003922">10.5281/zenodo.25003922</a>. First published.</p>
+<div id="hf-history-later"></div>
+
+<section class="hf-end" id="hf-reviews"><h2>Reviews</h2><p>Review is public and signed, and stays open after publication.</p><div id="hf-reviews-static"><p>No invited review had been posted when this version was published.</p><p>Reviews posted since are listed at <a href="https://hertzforge.com/journal/2026-023/">https://hertzforge.com/journal/2026-023/</a>.</p></div><div id="hf-reviews-live"></div></section>
+<p class="hf-license" id="hf-license">Copyright 2026 Kevin Cross. Text, figures and data <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; code <a href="https://opensource.org/license/mit" rel="license noopener">MIT</a>.<br>Methods are published for research. Anyone who applies one to a test is responsible for protecting the equipment and the article under test.</p>
+</div></div></div></article></main>
+<footer class="site-footer dark"><svg class="trace" viewbox="0 0 1200 100" preserveaspectratio="none" aria-hidden="true" focusable="false"><path class="trace-glow" d="M0.0 50.0L1.7 49.8L3.3 50.9L5.0 52.4L6.7 53.7L8.3 54.4L10.0 54.3L11.7 53.4L13.3 52.2L15.0 51.0L16.7 50.1L18.3 49.4L20.0 49.1L21.7 48.7L23.3 48.2L25.0 47.4L26.7 46.5L28.3 45.7L30.0 45.4L31.7 45.6L33.3 46.4L35.0 47.7L36.7 49.2L38.3 50.4L40.0 51.4L41.7 51.9L43.3 52.1L45.0 52.3L46.7 52.7L48.3 53.4L50.0 54.4L51.7 55.4L53.3 56.2L55.0 56.5L56.7 56.4L58.3 56.1L60.0 55.8L61.7 55.8L63.3 56.2L65.0 57.0L66.7 57.8L68.3 58.2L70.0 58.0L71.7 57.0L73.3 55.5L75.0 54.0L76.7 53.1L78.3 53.1L80.0 53.9L81.7 55.2L83.3 56.1L85.0 55.8L86.7 53.6L88.3 49.5L90.0 44.1L91.7 38.5L93.3 34.0L95.0 31.8L96.7 32.6L98.3 36.2L100.0 41.5L101.7 47.2L103.3 52.0L105.0 54.9L106.7 55.6L108.3 54.7L110.0 53.2L111.7 52.2L113.3 52.2L115.0 53.2L116.7 54.5L118.3 55.0L120.0 53.6L121.7 49.9L123.3 44.3L125.0 38.1L126.7 32.8L128.3 30.2L130.0 31.3L131.7 36.0L133.3 42.9L135.0 50.2L136.7 55.6L138.3 57.5L140.0 55.4L141.7 50.3L143.3 43.9L145.0 38.5L146.7 36.0L148.3 37.3L150.0 42.0L151.7 48.4L153.3 54.3L155.0 57.8L156.7 57.6L158.3 54.0L160.0 48.4L161.7 42.8L163.3 39.6L165.0 40.1L166.7 44.4L168.3 51.3L170.0 58.7L171.7 64.0L173.3 65.3L175.0 62.1L176.7 54.8L178.3 45.5L180.0 36.6L181.7 30.5L183.3 28.7L185.0 31.7L186.7 38.5L188.3 47.4L190.0 56.4L191.7 63.6L193.3 67.7L195.0 68.4L196.7 66.1L198.3 61.4L200.0 55.4L201.7 48.9L203.3 42.7L205.0 37.4L206.7 33.6L208.3 31.8L210.0 32.3L211.7 35.3L213.3 40.3L215.0 46.5L216.7 52.6L218.3 57.2L220.0 59.4L221.7 58.8L223.3 55.8L225.0 52.0L226.7 49.2L228.3 49.0L230.0 52.6L231.7 59.8L233.3 69.4L235.0 79.2L236.7 86.9L238.3 90.5L240.0 88.9L241.7 82.5L243.3 72.7L245.0 61.7L246.7 51.7L248.3 44.3L250.0 40.2L251.7 39.2L253.3 40.6L255.0 43.1L256.7 46.1L258.3 49.3L260.0 52.6L261.7 56.2L263.3 59.9L265.0 63.1L266.7 64.6L268.3 63.3L270.0 58.2L271.7 49.5L273.3 38.4L275.0 27.4L276.7 19.4L278.3 16.9L280.0 21.1L281.7 31.7L283.3 46.2L285.0 61.0L286.7 72.2L288.3 76.9L290.0 74.0L291.7 64.8L293.3 52.3L295.0 40.7L296.7 33.6L298.3 33.0L300.0 38.8L301.7 48.5L303.3 58.4L305.0 64.4L306.7 63.6L308.3 55.6L310.0 42.0L311.7 26.5L313.3 13.4L315.0 6.5L316.7 7.6L318.3 16.4L320.0 30.2L321.7 45.3L323.3 57.7L325.0 64.5L326.7 64.6L328.3 59.1L330.0 50.4L331.7 41.5L333.3 35.4L335.0 33.5L336.7 36.0L338.3 42.1L340.0 49.9L341.7 57.7L343.3 64.3L345.0 68.9L346.7 71.6L348.3 72.7L350.0 72.1L351.7 69.9L353.3 65.7L355.0 59.2L356.7 50.4L358.3 40.2L360.0 29.9L361.7 21.4L363.3 16.2L365.0 15.6L366.7 19.4L368.3 26.5L370.0 34.9L371.7 42.4L373.3 47.3L375.0 48.8L376.7 47.3L378.3 44.4L380.0 41.7L381.7 41.0L383.3 43.3L385.0 48.4L386.7 55.3L388.3 62.5L390.0 68.5L391.7 72.1L393.3 73.0L395.0 71.5L396.7 68.3L398.3 64.1L400.0 59.5L401.7 54.7L403.3 49.9L405.0 45.2L406.7 41.5L408.3 39.7L410.0 41.0L411.7 46.5L413.3 56.0L415.0 68.5L416.7 81.7L418.3 92.5L420.0 98.1L421.7 96.4L423.3 87.4L425.0 72.8L426.7 56.0L428.3 40.9L430.0 31.1L431.7 28.6L433.3 33.0L435.0 42.3L436.7 52.7L438.3 60.7L440.0 63.9L441.7 61.7L443.3 55.5L445.0 48.3L446.7 43.4L448.3 43.1L450.0 48.0L451.7 56.3L453.3 65.1L455.0 70.8L456.7 70.5L458.3 63.6L460.0 51.4L461.7 37.4L463.3 25.7L465.0 20.1L466.7 22.3L468.3 31.7L470.0 45.4L471.7 59.3L473.3 69.0L475.0 71.7L476.7 66.8L478.3 55.9L480.0 42.4L481.7 30.2L483.3 22.5L485.0 20.8L486.7 24.5L488.3 31.5L490.0 38.8L491.7 43.7L493.3 44.9L495.0 42.7L496.7 38.6L498.3 34.9L500.0 33.8L501.7 36.2L503.3 41.8L505.0 49.1L506.7 56.0L508.3 60.6L510.0 61.9L511.7 59.9L513.3 55.9L515.0 51.4L516.7 48.0L518.3 46.7L520.0 47.5L521.7 49.6L523.3 51.7L525.0 52.9L526.7 52.9L528.3 51.7L530.0 50.1L531.7 49.1L533.3 49.1L535.0 49.9L536.7 50.8L538.3 50.7L540.0 48.5L541.7 44.0L543.3 37.5L545.0 30.3L546.7 24.0L548.3 20.0L550.0 19.1L551.7 21.1L553.3 25.1L555.0 29.6L556.7 33.5L558.3 36.0L560.0 37.6L561.7 39.3L563.3 42.3L565.0 47.7L566.7 55.7L568.3 65.5L570.0 75.5L571.7 83.9L573.3 89.0L575.0 90.4L576.7 88.2L578.3 83.9L580.0 78.7L581.7 73.7L583.3 69.3L585.0 64.8L586.7 59.2L588.3 51.4L590.0 41.6L591.7 30.8L593.3 21.7L595.0 17.2L596.7 19.8L598.3 30.6L600.0 48.3L601.7 69.4L603.3 88.8L605.0 101.6L606.7 104.1L608.3 95.1L610.0 76.9L611.7 54.3L613.3 33.5L615.0 20.3L616.7 18.3L618.3 28.1L620.0 46.6L621.7 68.6L623.3 87.9L625.0 99.3L626.7 100.1L628.3 90.6L630.0 74.1L631.7 55.2L633.3 38.9L635.0 28.7L636.7 25.8L638.3 29.1L640.0 35.8L641.7 42.6L643.3 46.8L645.0 47.2L646.7 44.1L648.3 39.3L650.0 34.8L651.7 32.3L653.3 32.5L655.0 34.9L656.7 38.2L658.3 40.9L660.0 42.2L661.7 42.0L663.3 41.1L665.0 40.8L666.7 42.2L668.3 45.7L670.0 50.5L671.7 55.2L673.3 58.1L675.0 57.7L676.7 53.9L678.3 47.5L680.0 40.6L681.7 35.6L683.3 34.6L685.0 38.5L686.7 46.7L688.3 57.1L690.0 67.0L691.7 73.5L693.3 74.8L695.0 70.5L696.7 61.6L698.3 50.3L700.0 39.2L701.7 30.3L703.3 25.1L705.0 23.8L706.7 25.6L708.3 29.2L710.0 33.4L711.7 37.1L713.3 39.8L715.0 41.5L716.7 42.3L718.3 42.3L720.0 41.6L721.7 40.3L723.3 38.6L725.0 37.2L726.7 36.9L728.3 38.6L730.0 42.9L731.7 49.5L733.3 57.3L735.0 64.2L736.7 67.8L738.3 66.0L740.0 58.2L741.7 45.3L743.3 30.2L745.0 17.0L746.7 9.9L748.3 12.1L750.0 24.4L751.7 45.1L753.3 69.7L755.0 92.7L756.7 108.8L758.3 114.1L760.0 107.7L761.7 91.7L763.3 70.5L765.0 49.6L766.7 33.9L768.3 26.3L770.0 27.3L771.7 34.9L773.3 45.4L775.0 54.9L776.7 60.7L778.3 61.8L780.0 59.1L781.7 55.0L783.3 52.1L785.0 52.1L786.7 55.5L788.3 61.2L790.0 66.9L791.7 70.6L793.3 70.7L795.0 67.2L796.7 61.7L798.3 56.4L800.0 53.7L801.7 55.1L803.3 60.3L805.0 67.8L806.7 74.8L808.3 78.4L810.0 76.9L811.7 69.7L813.3 58.5L815.0 45.9L816.7 34.9L818.3 28.0L820.0 26.1L821.7 28.6L823.3 33.6L825.0 38.3L826.7 40.6L828.3 39.4L830.0 35.1L831.7 29.3L833.3 24.5L835.0 22.8L836.7 25.4L838.3 32.2L840.0 41.8L841.7 52.1L843.3 60.9L845.0 66.8L846.7 69.0L848.3 68.3L850.0 65.7L851.7 62.7L853.3 60.2L855.0 58.8L856.7 58.0L858.3 57.2L860.0 55.8L861.7 53.3L863.3 49.9L865.0 46.1L866.7 42.6L868.3 40.0L870.0 38.6L871.7 38.2L873.3 38.4L875.0 38.6L876.7 38.8L878.3 39.1L880.0 39.8L881.7 41.3L883.3 43.7L885.0 46.5L886.7 48.6L888.3 48.9L890.0 46.5L891.7 41.2L893.3 33.9L895.0 26.2L896.7 20.5L898.3 18.8L900.0 22.4L901.7 30.9L903.3 42.9L905.0 55.5L906.7 65.9L908.3 71.6L910.0 71.9L911.7 67.5L913.3 60.3L915.0 53.1L916.7 48.2L918.3 46.8L920.0 48.6L921.7 51.9L923.3 54.2L925.0 53.5L926.7 48.8L928.3 40.8L930.0 31.6L931.7 24.4L933.3 21.9L935.0 26.0L936.7 36.3L938.3 50.7L940.0 65.8L941.7 77.8L943.3 83.8L945.0 82.8L946.7 75.5L948.3 64.6L950.0 53.6L951.7 45.8L953.3 43.1L955.0 45.9L956.7 52.8L958.3 61.3L960.0 68.7L961.7 73.1L963.3 73.7L965.0 70.9L966.7 66.4L968.3 61.7L970.0 58.2L971.7 56.3L973.3 55.6L975.0 55.2L976.7 53.9L978.3 51.4L980.0 47.9L981.7 44.4L983.3 42.3L985.0 42.7L986.7 45.8L988.3 51.2L990.0 57.2L991.7 61.8L993.3 63.4L995.0 61.1L996.7 55.3L998.3 47.3L1000.0 39.4L1001.7 33.7L1003.3 31.7L1005.0 33.9L1006.7 39.5L1008.3 46.6L1010.0 53.1L1011.7 57.2L1013.3 57.8L1015.0 54.9L1016.7 49.7L1018.3 43.5L1020.0 38.2L1021.7 35.2L1023.3 35.1L1025.0 38.2L1026.7 43.7L1028.3 50.8L1030.0 58.4L1031.7 65.4L1033.3 70.9L1035.0 74.1L1036.7 74.4L1038.3 71.5L1040.0 65.6L1041.7 57.3L1043.3 47.7L1045.0 38.2L1046.7 30.7L1048.3 26.3L1050.0 25.9L1051.7 29.2L1053.3 35.1L1055.0 41.7L1056.7 47.2L1058.3 49.9L1060.0 49.3L1061.7 46.0L1063.3 41.3L1065.0 37.2L1066.7 35.6L1068.3 37.5L1070.0 42.5L1071.7 49.5L1073.3 56.3L1075.0 60.9L1076.7 61.5L1078.3 58.1L1080.0 51.3L1081.7 43.3L1083.3 36.4L1085.0 32.5L1086.7 32.9L1088.3 37.3L1090.0 44.4L1091.7 52.1L1093.3 58.5L1095.0 62.0L1096.7 62.0L1098.3 59.0L1100.0 54.3L1101.7 49.2L1103.3 45.2L1105.0 42.7L1106.7 41.7L1108.3 41.7L1110.0 42.0L1111.7 42.1L1113.3 42.2L1115.0 42.5L1116.7 43.7L1118.3 46.3L1120.0 50.3L1121.7 55.3L1123.3 60.2L1125.0 63.8L1126.7 65.2L1128.3 63.8L1130.0 60.3L1131.7 55.6L1133.3 51.3L1135.0 48.7L1136.7 48.9L1138.3 51.7L1140.0 56.4L1141.7 61.5L1143.3 65.4L1145.0 67.0L1146.7 65.6L1148.3 61.5L1150.0 55.8L1151.7 49.8L1153.3 44.9L1155.0 42.1L1156.7 41.6L1158.3 43.1L1160.0 45.7L1161.7 48.6L1163.3 50.8L1165.0 51.9L1166.7 51.7L1168.3 50.6L1170.0 49.0L1171.7 47.4L1173.3 46.3L1175.0 45.9L1176.7 46.2L1178.3 47.1L1180.0 48.3L1181.7 49.8L1183.3 51.3L1185.0 52.6L1186.7 53.6L1188.3 54.1L1190.0 54.1L1191.7 53.5L1193.3 52.4L1195.0 51.3L1196.7 50.3L1198.3 49.7L1200.0 50.0" pathlength="1"></path><path class="trace-line" d="M0.0 50.0L1.7 49.8L3.3 50.9L5.0 52.4L6.7 53.7L8.3 54.4L10.0 54.3L11.7 53.4L13.3 52.2L15.0 51.0L16.7 50.1L18.3 49.4L20.0 49.1L21.7 48.7L23.3 48.2L25.0 47.4L26.7 46.5L28.3 45.7L30.0 45.4L31.7 45.6L33.3 46.4L35.0 47.7L36.7 49.2L38.3 50.4L40.0 51.4L41.7 51.9L43.3 52.1L45.0 52.3L46.7 52.7L48.3 53.4L50.0 54.4L51.7 55.4L53.3 56.2L55.0 56.5L56.7 56.4L58.3 56.1L60.0 55.8L61.7 55.8L63.3 56.2L65.0 57.0L66.7 57.8L68.3 58.2L70.0 58.0L71.7 57.0L73.3 55.5L75.0 54.0L76.7 53.1L78.3 53.1L80.0 53.9L81.7 55.2L83.3 56.1L85.0 55.8L86.7 53.6L88.3 49.5L90.0 44.1L91.7 38.5L93.3 34.0L95.0 31.8L96.7 32.6L98.3 36.2L100.0 41.5L101.7 47.2L103.3 52.0L105.0 54.9L106.7 55.6L108.3 54.7L110.0 53.2L111.7 52.2L113.3 52.2L115.0 53.2L116.7 54.5L118.3 55.0L120.0 53.6L121.7 49.9L123.3 44.3L125.0 38.1L126.7 32.8L128.3 30.2L130.0 31.3L131.7 36.0L133.3 42.9L135.0 50.2L136.7 55.6L138.3 57.5L140.0 55.4L141.7 50.3L143.3 43.9L145.0 38.5L146.7 36.0L148.3 37.3L150.0 42.0L151.7 48.4L153.3 54.3L155.0 57.8L156.7 57.6L158.3 54.0L160.0 48.4L161.7 42.8L163.3 39.6L165.0 40.1L166.7 44.4L168.3 51.3L170.0 58.7L171.7 64.0L173.3 65.3L175.0 62.1L176.7 54.8L178.3 45.5L180.0 36.6L181.7 30.5L183.3 28.7L185.0 31.7L186.7 38.5L188.3 47.4L190.0 56.4L191.7 63.6L193.3 67.7L195.0 68.4L196.7 66.1L198.3 61.4L200.0 55.4L201.7 48.9L203.3 42.7L205.0 37.4L206.7 33.6L208.3 31.8L210.0 32.3L211.7 35.3L213.3 40.3L215.0 46.5L216.7 52.6L218.3 57.2L220.0 59.4L221.7 58.8L223.3 55.8L225.0 52.0L226.7 49.2L228.3 49.0L230.0 52.6L231.7 59.8L233.3 69.4L235.0 79.2L236.7 86.9L238.3 90.5L240.0 88.9L241.7 82.5L243.3 72.7L245.0 61.7L246.7 51.7L248.3 44.3L250.0 40.2L251.7 39.2L253.3 40.6L255.0 43.1L256.7 46.1L258.3 49.3L260.0 52.6L261.7 56.2L263.3 59.9L265.0 63.1L266.7 64.6L268.3 63.3L270.0 58.2L271.7 49.5L273.3 38.4L275.0 27.4L276.7 19.4L278.3 16.9L280.0 21.1L281.7 31.7L283.3 46.2L285.0 61.0L286.7 72.2L288.3 76.9L290.0 74.0L291.7 64.8L293.3 52.3L295.0 40.7L296.7 33.6L298.3 33.0L300.0 38.8L301.7 48.5L303.3 58.4L305.0 64.4L306.7 63.6L308.3 55.6L310.0 42.0L311.7 26.5L313.3 13.4L315.0 6.5L316.7 7.6L318.3 16.4L320.0 30.2L321.7 45.3L323.3 57.7L325.0 64.5L326.7 64.6L328.3 59.1L330.0 50.4L331.7 41.5L333.3 35.4L335.0 33.5L336.7 36.0L338.3 42.1L340.0 49.9L341.7 57.7L343.3 64.3L345.0 68.9L346.7 71.6L348.3 72.7L350.0 72.1L351.7 69.9L353.3 65.7L355.0 59.2L356.7 50.4L358.3 40.2L360.0 29.9L361.7 21.4L363.3 16.2L365.0 15.6L366.7 19.4L368.3 26.5L370.0 34.9L371.7 42.4L373.3 47.3L375.0 48.8L376.7 47.3L378.3 44.4L380.0 41.7L381.7 41.0L383.3 43.3L385.0 48.4L386.7 55.3L388.3 62.5L390.0 68.5L391.7 72.1L393.3 73.0L395.0 71.5L396.7 68.3L398.3 64.1L400.0 59.5L401.7 54.7L403.3 49.9L405.0 45.2L406.7 41.5L408.3 39.7L410.0 41.0L411.7 46.5L413.3 56.0L415.0 68.5L416.7 81.7L418.3 92.5L420.0 98.1L421.7 96.4L423.3 87.4L425.0 72.8L426.7 56.0L428.3 40.9L430.0 31.1L431.7 28.6L433.3 33.0L435.0 42.3L436.7 52.7L438.3 60.7L440.0 63.9L441.7 61.7L443.3 55.5L445.0 48.3L446.7 43.4L448.3 43.1L450.0 48.0L451.7 56.3L453.3 65.1L455.0 70.8L456.7 70.5L458.3 63.6L460.0 51.4L461.7 37.4L463.3 25.7L465.0 20.1L466.7 22.3L468.3 31.7L470.0 45.4L471.7 59.3L473.3 69.0L475.0 71.7L476.7 66.8L478.3 55.9L480.0 42.4L481.7 30.2L483.3 22.5L485.0 20.8L486.7 24.5L488.3 31.5L490.0 38.8L491.7 43.7L493.3 44.9L495.0 42.7L496.7 38.6L498.3 34.9L500.0 33.8L501.7 36.2L503.3 41.8L505.0 49.1L506.7 56.0L508.3 60.6L510.0 61.9L511.7 59.9L513.3 55.9L515.0 51.4L516.7 48.0L518.3 46.7L520.0 47.5L521.7 49.6L523.3 51.7L525.0 52.9L526.7 52.9L528.3 51.7L530.0 50.1L531.7 49.1L533.3 49.1L535.0 49.9L536.7 50.8L538.3 50.7L540.0 48.5L541.7 44.0L543.3 37.5L545.0 30.3L546.7 24.0L548.3 20.0L550.0 19.1L551.7 21.1L553.3 25.1L555.0 29.6L556.7 33.5L558.3 36.0L560.0 37.6L561.7 39.3L563.3 42.3L565.0 47.7L566.7 55.7L568.3 65.5L570.0 75.5L571.7 83.9L573.3 89.0L575.0 90.4L576.7 88.2L578.3 83.9L580.0 78.7L581.7 73.7L583.3 69.3L585.0 64.8L586.7 59.2L588.3 51.4L590.0 41.6L591.7 30.8L593.3 21.7L595.0 17.2L596.7 19.8L598.3 30.6L600.0 48.3L601.7 69.4L603.3 88.8L605.0 101.6L606.7 104.1L608.3 95.1L610.0 76.9L611.7 54.3L613.3 33.5L615.0 20.3L616.7 18.3L618.3 28.1L620.0 46.6L621.7 68.6L623.3 87.9L625.0 99.3L626.7 100.1L628.3 90.6L630.0 74.1L631.7 55.2L633.3 38.9L635.0 28.7L636.7 25.8L638.3 29.1L640.0 35.8L641.7 42.6L643.3 46.8L645.0 47.2L646.7 44.1L648.3 39.3L650.0 34.8L651.7 32.3L653.3 32.5L655.0 34.9L656.7 38.2L658.3 40.9L660.0 42.2L661.7 42.0L663.3 41.1L665.0 40.8L666.7 42.2L668.3 45.7L670.0 50.5L671.7 55.2L673.3 58.1L675.0 57.7L676.7 53.9L678.3 47.5L680.0 40.6L681.7 35.6L683.3 34.6L685.0 38.5L686.7 46.7L688.3 57.1L690.0 67.0L691.7 73.5L693.3 74.8L695.0 70.5L696.7 61.6L698.3 50.3L700.0 39.2L701.7 30.3L703.3 25.1L705.0 23.8L706.7 25.6L708.3 29.2L710.0 33.4L711.7 37.1L713.3 39.8L715.0 41.5L716.7 42.3L718.3 42.3L720.0 41.6L721.7 40.3L723.3 38.6L725.0 37.2L726.7 36.9L728.3 38.6L730.0 42.9L731.7 49.5L733.3 57.3L735.0 64.2L736.7 67.8L738.3 66.0L740.0 58.2L741.7 45.3L743.3 30.2L745.0 17.0L746.7 9.9L748.3 12.1L750.0 24.4L751.7 45.1L753.3 69.7L755.0 92.7L756.7 108.8L758.3 114.1L760.0 107.7L761.7 91.7L763.3 70.5L765.0 49.6L766.7 33.9L768.3 26.3L770.0 27.3L771.7 34.9L773.3 45.4L775.0 54.9L776.7 60.7L778.3 61.8L780.0 59.1L781.7 55.0L783.3 52.1L785.0 52.1L786.7 55.5L788.3 61.2L790.0 66.9L791.7 70.6L793.3 70.7L795.0 67.2L796.7 61.7L798.3 56.4L800.0 53.7L801.7 55.1L803.3 60.3L805.0 67.8L806.7 74.8L808.3 78.4L810.0 76.9L811.7 69.7L813.3 58.5L815.0 45.9L816.7 34.9L818.3 28.0L820.0 26.1L821.7 28.6L823.3 33.6L825.0 38.3L826.7 40.6L828.3 39.4L830.0 35.1L831.7 29.3L833.3 24.5L835.0 22.8L836.7 25.4L838.3 32.2L840.0 41.8L841.7 52.1L843.3 60.9L845.0 66.8L846.7 69.0L848.3 68.3L850.0 65.7L851.7 62.7L853.3 60.2L855.0 58.8L856.7 58.0L858.3 57.2L860.0 55.8L861.7 53.3L863.3 49.9L865.0 46.1L866.7 42.6L868.3 40.0L870.0 38.6L871.7 38.2L873.3 38.4L875.0 38.6L876.7 38.8L878.3 39.1L880.0 39.8L881.7 41.3L883.3 43.7L885.0 46.5L886.7 48.6L888.3 48.9L890.0 46.5L891.7 41.2L893.3 33.9L895.0 26.2L896.7 20.5L898.3 18.8L900.0 22.4L901.7 30.9L903.3 42.9L905.0 55.5L906.7 65.9L908.3 71.6L910.0 71.9L911.7 67.5L913.3 60.3L915.0 53.1L916.7 48.2L918.3 46.8L920.0 48.6L921.7 51.9L923.3 54.2L925.0 53.5L926.7 48.8L928.3 40.8L930.0 31.6L931.7 24.4L933.3 21.9L935.0 26.0L936.7 36.3L938.3 50.7L940.0 65.8L941.7 77.8L943.3 83.8L945.0 82.8L946.7 75.5L948.3 64.6L950.0 53.6L951.7 45.8L953.3 43.1L955.0 45.9L956.7 52.8L958.3 61.3L960.0 68.7L961.7 73.1L963.3 73.7L965.0 70.9L966.7 66.4L968.3 61.7L970.0 58.2L971.7 56.3L973.3 55.6L975.0 55.2L976.7 53.9L978.3 51.4L980.0 47.9L981.7 44.4L983.3 42.3L985.0 42.7L986.7 45.8L988.3 51.2L990.0 57.2L991.7 61.8L993.3 63.4L995.0 61.1L996.7 55.3L998.3 47.3L1000.0 39.4L1001.7 33.7L1003.3 31.7L1005.0 33.9L1006.7 39.5L1008.3 46.6L1010.0 53.1L1011.7 57.2L1013.3 57.8L1015.0 54.9L1016.7 49.7L1018.3 43.5L1020.0 38.2L1021.7 35.2L1023.3 35.1L1025.0 38.2L1026.7 43.7L1028.3 50.8L1030.0 58.4L1031.7 65.4L1033.3 70.9L1035.0 74.1L1036.7 74.4L1038.3 71.5L1040.0 65.6L1041.7 57.3L1043.3 47.7L1045.0 38.2L1046.7 30.7L1048.3 26.3L1050.0 25.9L1051.7 29.2L1053.3 35.1L1055.0 41.7L1056.7 47.2L1058.3 49.9L1060.0 49.3L1061.7 46.0L1063.3 41.3L1065.0 37.2L1066.7 35.6L1068.3 37.5L1070.0 42.5L1071.7 49.5L1073.3 56.3L1075.0 60.9L1076.7 61.5L1078.3 58.1L1080.0 51.3L1081.7 43.3L1083.3 36.4L1085.0 32.5L1086.7 32.9L1088.3 37.3L1090.0 44.4L1091.7 52.1L1093.3 58.5L1095.0 62.0L1096.7 62.0L1098.3 59.0L1100.0 54.3L1101.7 49.2L1103.3 45.2L1105.0 42.7L1106.7 41.7L1108.3 41.7L1110.0 42.0L1111.7 42.1L1113.3 42.2L1115.0 42.5L1116.7 43.7L1118.3 46.3L1120.0 50.3L1121.7 55.3L1123.3 60.2L1125.0 63.8L1126.7 65.2L1128.3 63.8L1130.0 60.3L1131.7 55.6L1133.3 51.3L1135.0 48.7L1136.7 48.9L1138.3 51.7L1140.0 56.4L1141.7 61.5L1143.3 65.4L1145.0 67.0L1146.7 65.6L1148.3 61.5L1150.0 55.8L1151.7 49.8L1153.3 44.9L1155.0 42.1L1156.7 41.6L1158.3 43.1L1160.0 45.7L1161.7 48.6L1163.3 50.8L1165.0 51.9L1166.7 51.7L1168.3 50.6L1170.0 49.0L1171.7 47.4L1173.3 46.3L1175.0 45.9L1176.7 46.2L1178.3 47.1L1180.0 48.3L1181.7 49.8L1183.3 51.3L1185.0 52.6L1186.7 53.6L1188.3 54.1L1190.0 54.1L1191.7 53.5L1193.3 52.4L1195.0 51.3L1196.7 50.3L1198.3 49.7L1200.0 50.0" pathlength="1"></path></svg><div class="wrap"><div class="footer-grid"><div class="footer-about"><span class="wordmark"><span class="w-hertz">HERTZ</span><span class="w-forge">FORGE</span></span><p>Open-source structural dynamics testing and analysis. Free under the MIT license, developed in the open.</p></div><nav aria-label="Software"><h2>Software</h2><ul><li><a href="/download/">Download</a></li><li><a href="/documentation/">Documentation</a></li><li><a href="/learn/workflows/">Workflows</a></li><li><a href="/learn/tutorials/">Tutorials</a></li><li><a href="/reference/known-limits/">Known Limits</a></li></ul></nav><nav aria-label="Research"><h2>Research</h2><ul><li><a href="/journal/">Hertzforge Journal</a></li><li><a href="/benchmarks/">Open Benchmark Set</a></li><li><a href="/reference/laws/">Control Laws</a></li><li><a href="/reference/glossary/">Glossary</a></li><li><a href="/reference/standards/">Standards</a></li></ul></nav><nav aria-label="Community"><h2>Community</h2><ul><li><a href="/community/contribute/">Contribute</a></li><li><a href="/community/requests/">Requests</a></li><li><a href="/community/sponsors/">Sponsors</a></li><li><a href="/community/acknowledgments/">Acknowledgments</a></li><li><a href="https://github.com/Hertzforge/Hertzforge">GitHub</a></li></ul></nav><nav aria-label="About"><h2>About</h2><ul><li><a href="/about/">Why Hertzforge Exists</a></li><li><a href="/about/how-it-was-built/">How It Was Built</a></li><li><a href="/about/how-it-works/">How It Works</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="mailto:contact@hertzforge.com">Contact</a></li></ul></nav></div><div class="footer-legal"><span>Copyright 2026 Brandon Zwink and Kevin Cross. Software under the MIT license.</span><span>Hertzforge drives shakers. You are responsible for how you use it and for protecting your equipment.</span></div></div></footer>
+
+<script src="assets/article.js"></script>
+
+
+</body></html>

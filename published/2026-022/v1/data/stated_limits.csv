@@ -1,0 +1,6 @@
+law,limit
+matrix,"it inverts the model taken at the identification level, so on a structure that changes with level it corrects toward that level's structure."
+gradient,it is slow in the model's weak directions and may need many plays to reach a reference whose content lies there.
+paired,on a structure whose drives couple strongly into each other's controls the pairs work against each other and it does not converge.
+followed,"it learns only on lines the plays excite, it needs the measurement noise stated (it is a parameter), and a model moved by noise or distortion corrects toward the wrong structure."
+tempered,"it guards against the error growing on a structure unlike its identification; it does not correct toward that structure, and where every line's error falls it is matrix."

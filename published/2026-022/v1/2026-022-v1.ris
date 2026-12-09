@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Five Control Laws for Multi-Shaker Time Waveform Replication: What Each Does and How It Is Built
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-022
+PY  - 2026
+DA  - 2026/12/09
+ET  - Version 1
+DO  - 10.5281/zenodo.25003920
+UR  - https://hertzforge.com/journal/2026-022/v1/
+AB  - A multi-shaker time waveform replication test plays a recorded or synthesized time history on several shakers at once so that several accelerometers on one structure reproduce it. Between plays a control law corrects every drive from the error of the play before. Hertzforge, an open-source structural dynamics suite, ships five such laws: matrix, the default, which corrects through a regularized inverse of the identified response; gradient, which steps along the model's adjoint and forms no inverse; paired, which corrects each drive from one control alone; followed, which is matrix with a model that moves toward what the plays measure; and tempered, which is matrix with a gain set line by line and a step back to the best drive of a band. gradient and paired ship as baselines. For each law this article states its update and the source it comes from, what is published and what is this effort's own, its parameters with the defaults it ships with beside the law mathematics' own, the crate, file and commit on main that build it, and its stated limit. It describes what the laws share: the walk between plays and where it settles, the inverse and its regularization, the convergence condition and the 90-degree limit on the model's phase, the model and its update, the reachable reference computed before a run, and the guards. Each statement is labelled as cited; derived and checked; derived, not redone; checked algebraically only; measured on one line; or read from the code. The article reports no score and no ranking; a companion article reports how each law scores on the MIMO TWR suite of the Open Benchmark Set.
+ER  - 

@@ -1,0 +1,55 @@
+structure,ref_kind,play,predicted_band_transition,predicted_matrix
+frame-12x6_s00,own,1,14.6134,9.9356
+frame-12x6_s00,own,2,13.4585,8.8043
+frame-12x6_s00,own,3,12.4918,7.8637
+frame-12x6_s00,own,4,11.6745,7.0750
+frame-12x6_s00,own,5,10.9765,6.4079
+frame-12x6_s00,own,6,10.3744,5.8386
+frame-12x6_s00,own,7,9.8499,5.3488
+frame-12x6_s00,own,8,9.3890,4.9239
+frame-12x6_s00,field,1,51.6652,30.8841
+frame-12x6_s00,field,2,54.7965,27.7804
+frame-12x6_s00,field,3,58.0994,25.1006
+frame-12x6_s00,field,4,61.4247,22.7743
+frame-12x6_s00,field,5,64.6881,20.7443
+frame-12x6_s00,field,6,67.8447,18.9638
+frame-12x6_s00,field,7,70.8729,17.3947
+frame-12x6_s00,field,8,73.7651,16.0054
+frame-12x6_s01,own,1,21.4425,7.5773
+frame-12x6_s01,own,2,19.7256,6.5121
+frame-12x6_s01,own,3,18.2459,5.6232
+frame-12x6_s01,own,4,16.9592,4.8775
+frame-12x6_s01,own,5,15.8312,4.2486
+frame-12x6_s01,own,6,14.8351,3.7156
+frame-12x6_s01,own,7,13.9501,3.2618
+frame-12x6_s01,own,8,13.1594,2.8736
+frame-12x6_s01,field,1,79.6607,18.8694
+frame-12x6_s01,field,2,87.8548,16.5019
+frame-12x6_s01,field,3,95.5214,14.5034
+frame-12x6_s01,field,4,102.6333,12.8109
+frame-12x6_s01,field,5,109.2043,11.3728
+frame-12x6_s01,field,6,115.2655,10.1470
+frame-12x6_s01,field,7,120.8548,9.0989
+frame-12x6_s01,field,8,126.0109,8.2000
+frame-12x6_s02,own,1,17.2223,7.7709
+frame-12x6_s02,own,2,16.1209,6.8580
+frame-12x6_s02,own,3,15.2826,6.1272
+frame-12x6_s02,own,4,14.7028,5.5396
+frame-12x6_s02,own,5,14.1926,5.0644
+frame-12x6_s02,own,6,13.7383,4.6771
+frame-12x6_s02,own,7,13.3295,4.3587
+frame-12x6_s02,own,8,12.9580,4.0942
+frame-12x6_s02,field,1,57.8944,23.0039
+frame-12x6_s02,field,2,60.2731,21.6280
+frame-12x6_s02,field,3,62.4892,20.5351
+frame-12x6_s02,field,4,64.5352,19.6590
+frame-12x6_s02,field,5,66.4177,18.9485
+frame-12x6_s02,field,6,68.1500,18.3642
+frame-12x6_s02,field,7,69.7478,17.8760
+frame-12x6_s02,field,8,71.2269,17.4612
+frame-12x6_s00,field recorded,1,53.7098,
+frame-12x6_s00,field recorded,2,57.4734,
+frame-12x6_s00,field recorded,3,61.3710,
+frame-12x6_s01,field recorded,1,76.0196,
+frame-12x6_s01,field recorded,2,83.9250,
+frame-12x6_s01,field recorded,3,91.3613,
