@@ -299,8 +299,8 @@ From every run the scorer reads:
 
 The Hertzforge version runs each case through the shipped Hertzforge MIMO TWR engine, its five
 built-in laws, its identification, its guards and its simulated station, by a runner that reads the
-case file and writes the run file. The laws are described, with their build, in the companion
-article [@twrlaws2026]. The engine identifies its own model of the structure with random noise, and gives each call to a law a budget of wall-clock time: 16 s for the call
+case file and writes the run file. The laws are described, with their build, in the primer on
+the laws [@twrprimer2026]. The engine identifies its own model of the structure with random noise, and gives each call to a law a budget of wall-clock time: 16 s for the call
 that makes the first drive and 4 s for each one after it. A call that misses its budget is dropped
 and the last drive is played again; after 3 missed calls in a row the engine ends the run as a law
 fault. Before the first play the engine predicts from its model the response the first drive will
@@ -382,7 +382,7 @@ reaches are different questions.
 ### 6.1 The Screen and the Study
 
 The laws were tuned on the tuning structures and screened on a few study problems before the study,
-as the companion article describes [@twrlaws2026]. The study runs the five built-in laws on every
+as the laws' results article describes [@twrlaws2026]. The study runs the five built-in laws on every
 problem: 380 structures, three record kinds, two reference kinds and five laws, 30 runs a
 structure, 11,400 runs of record, all at the widened guards.
 
@@ -414,15 +414,15 @@ record kind and reference kind. There are three kinds:
   made where the median difference is beyond the reading's threshold (0.2 dB of error or exposure,
   5 percentage points of the share ending inside, 2 plays) and at least 12 of 20 structures differ
   beyond it on the median's side and at most 4 on the other (6 and 2 of 10 on the single-effect
-  variants). These belong to the companion article.
+  variants). These belong to the laws' results article.
 - **Levels:** each law against each line, inside or outside on the median. Every level is a claim.
-  These also belong to the companion article.
+  These also belong to the laws' results article.
 - **Effects of the structure:** realistic against linear, strong against realistic and strong
   against linear, on the same system, record kind and reference kind, pooled over the five laws.
   The units are the 100 (law, structure) pairs, and the test is that of the law differences.
 
 The rule made 5,155 claims: 2,312 law differences, 2,760 levels and 83 effects. The 5,072 law
-differences and levels belong to the companion article; the 83 effects are this article's. The
+differences and levels belong to the laws' results article; the 83 effects are this article's. The
 claims file is fixed by its SHA-256 hash (Data Availability). The rule compares the named kinds
 only. Read variant against variant, it would give 13 more effect claims; they were not made, since
 adding claims after the study and the audit were read would change the rule after the fact.
@@ -820,8 +820,8 @@ The computations use NumPy [@harris2020] and the figures Matplotlib [@hunter2007
 ## Implemented In
 
 The suite's code is in the Hertzforge Open Benchmark Set's repository, https://github.com/Hertzforge/benchmarks,
-folder `twr/`, merged to its main branch at `a0d2f80` and not yet released [RELEASE: the release tag;
-none exists, and the claims rule's commits `700312e` and `97d7a4b` are not yet on main]. The study's
+folder `twr/`, merged to its main branch at `a0d2f80`, with the claims rule's commits `700312e` and `97d7a4b`
+merged at `b4f7914`, and released as the tag `twr-v0.1-draft` at commit `b4f7914`. The study's
 jointed-tier runs ran from that repository's commit `72b887a3cc19a79a61aed3e5340b29f13641fe17`, whose
 batch code SHA-256, recorded in every run's batch file, is
 `73465c0926117b7cca8e3c41178971cdd32601bcd1ffd0723bdcf720df304278`; Amendment 1 ran from
@@ -840,4 +840,4 @@ to the gain floor in place of a regularized one) and commit `8e94196f` changed t
 gain by the H1 estimate), and the sine and shock crates. Whether those changes reach a MIMO TWR run
 was not traced. To reproduce the runs, build the runner from `6eea7186`. The structures, the reference model and the level rule are those of the MIMO
 Random suite, version 0.2 [@obsdata2026]. The control laws are described, with their implementation in
-Hertzforge, in the companion article [@twrlaws2026].
+Hertzforge, in the primer on the laws [@twrprimer2026].

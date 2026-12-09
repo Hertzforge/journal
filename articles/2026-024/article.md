@@ -45,7 +45,7 @@ accelerometers on a test article reproduce it. With several shakers on one artic
 every accelerometer, so a control law corrects every drive at once, play after play, until the
 response matches. The published method and its limits are mapped in the Survey of this series
 [@twrsurvey2026]; the benchmark problems are proposed in its suite article [@twrsuite2026]; the laws
-that ship in Hertzforge are described in a companion article [@twrlaws2026].
+that ship in Hertzforge are described in the primer on the laws [@twrprimer2026].
 
 Before the module was built, the candidate laws were screened against `matrix`, the default law,
 under a rule set in the screening plan. This article reports, in the pattern of the MIMO Sine Negative
@@ -69,8 +69,8 @@ Result [@sinednw2026], what failed that rule, what was diagnosed and what was no
   in the closed form, it is speed; on references they cannot fully reach, the kept controls lose too,
   its fixed point is wrong and each play moves the drive toward it.
 - **Two built-in laws run as baselines, `gradient` and `paired`** (Section 6). Both failed tests 1
-  and 4: `gradient` ended no run in tolerance, `paired` diverged on all 108. They are the companion
-  article's baselines and stay in the product; this is a result in the research testbed, which by
+  and 4: `gradient` ended no run in tolerance, `paired` diverged on all 108. They are baselines in the
+  laws' results article and stay in the product; this is a result in the research testbed, which by
   the series' agreement rule does not stand for the shipped laws.
 - **The fixed-gain iteration in its published form** (Section 7), at a gain and truncation this
   effort chose, since its sources print neither. The best arm on the linear tier, ending all 36
@@ -105,7 +105,7 @@ measured response is badly conditioned, the inverse amplifies noise in weak dire
 The candidates were chosen to address those limits: a law that keeps the drive small where the
 shakers would work against each other (`least_effort`), a law that drops controls at high frequency
 where the tall setup is worst conditioned (the band transition), and others that passed and are
-described in the companion article [@twrlaws2026]. Three baselines ran beside them: `gradient` and
+described in the primer on the laws [@twrprimer2026]. Three baselines ran beside them: `gradient` and
 `paired`, built into the module's first version as a safe fallback and the contributor's template,
 and the fixed-gain iteration in its published form, at settings this effort chose (Section 7).
 
@@ -396,7 +396,7 @@ the reachable part removed before the square solve, would do better is open.
 ## 6. Two Built-In Baselines That Failed the Rule: `gradient` and `paired`
 
 `gradient` and `paired` are built into Hertzforge's MIMO TWR module and are described there as
-baselines [@twrlaws2026]: `gradient` the safe choice on a badly conditioned setup, `paired` the
+baselines [@twrprimer2026]: `gradient` the safe choice on a badly conditioned setup, `paired` the
 template a contributor starts from. They were run in the screen as baselines and judged by the same
 rule, and the record holds no decision that withdraws either from the product. Two cautions bound
 everything in this section. The screen ran the testbed's restatement of each law at its defaults of
@@ -593,7 +593,7 @@ run in tolerance within them and ended most strong runs as diverged.
 **What would change these conclusions.** For `least_effort`, a run at a smaller drive penalty and a
 step near `matrix`’s with more plays at the first rung. For the band transition, a kept set chosen for
 conditioning and a reachable reference removed before the square solve. For the baselines, the
-engine's own versions on the benchmark's study, which the companion article reports [@twrlaws2026].
+engine's own versions on the benchmark's study, which the laws' results article reports [@twrlaws2026].
 For all, more noise sequences and held-back structures.
 
 ## Data Availability
@@ -650,4 +650,4 @@ None of the failed candidates was built in Hertzforge. `least_effort` and the ba
 only in the research testbed, in the frozen copy the screen ran; so do the testbed's
 restatements of `gradient`, `paired` and the fixed-gain iteration. The shipped `gradient` and `paired`
 are in Hertzforge, https://github.com/Hertzforge/Hertzforge, and are described with their
-implementation in the companion article [@twrlaws2026].
+implementation in the primer on the laws [@twrprimer2026].

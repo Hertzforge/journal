@@ -650,5 +650,5 @@ The five laws are in Hertzforge, https://github.com/Hertzforge/Hertzforge, main 
 `6eea718640db86ab35b098a33c97518d41a16cf8`, whose program SHA-256 is recorded in every run file; to
 reproduce them, build from that commit. The suite, the claims rule (`twr/make_claims.py` at commit
 `700312e`) and the scorer are in the Hertzforge Open Benchmark Set's repository,
-https://github.com/Hertzforge/benchmarks, folder `twr/` [RELEASE: the release tag; none exists yet].
+https://github.com/Hertzforge/benchmarks, folder `twr/`, tag `twr-v0.1-draft` at commit `b4f7914`.
 This article's code is in its `code/`.
