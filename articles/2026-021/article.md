@@ -756,9 +756,13 @@ those of Amendment 1, from a later suite commit (Implemented In).
 
 ## Data Availability
 
-The suite, draft 0.1, is published as a data set with the problem maker, the case writer, the
-scorer, the claims rule, the Python version and the format document, DOI 10.5281/zenodo.25003868. The study's, Amendment 1's and the audit's run records and
-scorecards with each batch's log, the readings file, the claims file, the auditor's verdicts and its
+The suite, draft 0.1, is published as a data set, DOI 10.5281/zenodo.25003868, with the problem
+maker, the case writer, the scorer, the claims rule, the Python version and the format document. The
+data set holds each problem's small files, a SHA-256 list of every problem file and the steps to
+remake the problems' bulk files, which a full remake of all 610 structures matched; the bulk files
+themselves, about 213 GB, are not in it, since a Zenodo record holds at most 50 GB. The study's,
+Amendment 1's and the audit's run records and scorecards with each batch's log (the study's with the
+3,000 first linear runs that Amendment 1 superseded), the readings file, the claims file, the auditor's verdicts and its
 readings of the audit runs, the second agreement's proof runs, and the run records, scorecards and
 audit tables of the default-guard and repeat sets are published as a separate results record, DOI 10.5281/zenodo.25003872. The claims file's SHA-256 is
 `b5281990dfd74c620dcf89ddfaf000ff7bae3be2609bdb7bf4153abbf4209909`, the readings file's

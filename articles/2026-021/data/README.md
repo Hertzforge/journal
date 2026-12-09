@@ -4,7 +4,7 @@ Written by `../code/suite_results.py` unless said otherwise. No column names a l
 
 | File | Rows | What |
 |---|---|---|
-| `facts.csv` | 88 | What the text states that no deposit holds as data: key, value as the project's records print it, and a plain label; not written by `suite_results.py`, which reads it |
+| `facts.csv` | 90 | What the text states that no deposit holds as data: key, value as the project's records print it, and a plain label; not written by `suite_results.py`, which reads it |
 | `numbers.csv` | 1,417 | Every number the text states: key, value, the text as written, and its source |
 | `verdict_counts.csv` | 6 | The auditor's verdicts by kind of claim and by paper |
 | `effects.csv` | 83 | Each effect claim: cell, reading, side, the study's and the audit's medians and quartiles, verdict |
@@ -39,7 +39,8 @@ of Section 7.4 is computed from `sets_pairs.csv` and `sets_repeats.csv`. The cla
 verdicts, run folders and the sets' run folders and audit tables are released in the results
 record (DOI 10.5281/zenodo.25003872). `facts.csv` holds the values no deposit holds as data (the machine, the frozen copies' commits
 and hashes, the batches' sizes, Amendment 1's response differences, the agreements' first readings,
-the follow-up split analysis's counts, the audit's count of effect claims not made), each with a plain
+the follow-up split analysis's counts, the audit's count of effect claims not made, the suite record's
+remade structures and the size of the bulk it leaves out), each with a plain
 label; it was written once from the project's records, which are not released.
 
 The `source` column of `numbers.csv` names each number's source by a plain label: a file of this

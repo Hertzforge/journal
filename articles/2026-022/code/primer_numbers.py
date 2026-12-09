@@ -154,9 +154,11 @@ def builtin(repo):
                     f'{BUILTIN} at main, {law} declaration, {key} knob ({part})')
     add('shipped.condition_limit_default', consts['DEFAULT_CONDITION_LIMIT'],
         fmt(consts['DEFAULT_CONDITION_LIMIT']), f'{BUILTIN} at main, DEFAULT_CONDITION_LIMIT')
+    # The header at 5f78e193 says every default is the law math's own; Hertzforge pull request #624,
+    # merged on 2026-12-06 as 96e34ff9, corrected it, so this reading holds at the pinned commit only.
     if 'Every default here is the law math' not in src:
-        sys.exit('the stale header of builtin.rs was not found at main (the comment that says '
-                 'every default is the law math)')
+        sys.exit('the stale header of builtin.rs was not found at origin/main (the comment that says '
+                 'every default is the law math, corrected later in Hertzforge #624)')
     return laws
 
 

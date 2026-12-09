@@ -87,3 +87,5 @@ rs_nine_T00140_study_of,20,claim T00140: study structures
 rs_nine_T00140_audit_full,4,claim T00140: held-back structures whose run reached 0 dB
 rs_nine_T00140_audit_of,10,claim T00140: held-back structures
 audit_variant_effects_not_made,13,effect claims the rule would give if read variant against variant (not made)
+suite_remade_structures,610,the structures whose problems the suite record's remake made and matched against the SHA-256 of record
+suite_bulk_gb,213,"the problems' bulk files left out of the suite record, GB on disk, about"

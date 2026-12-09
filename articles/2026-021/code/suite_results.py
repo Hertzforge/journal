@@ -314,10 +314,10 @@ def study_readings(path):
     seeds = sorted({int(r['seed']) for r in rows})
     put('seeds_n', len(seeds), comma(len(seeds)), src)
     by_frame = collections.Counter(kind_of(s)[0] for s in structures)
-    for fr, n in by_frame.items():
+    for fr, n in sorted(by_frame.items()):
         put(f'structures_{fr}', n, comma(n), src)
     by_kind = collections.Counter(kind_of(s)[1] for s in structures)
-    for k, n in by_kind.items():
+    for k, n in sorted(by_kind.items()):
         put(f'structures_{k}', n, comma(n), src)
     blocka = sum(n for k, n in by_kind.items() if k in ('linear', 'realistic', 'strong'))
     put('structures_block_a', blocka, comma(blocka), src)
@@ -705,6 +705,9 @@ def batches(args):
     put_fact('memory_gib', int)
     put('half_cores', int(fact('cores')) // 2, str(int(fact('cores')) // 2), 'data/facts.csv')
     for key in ('seed_dropped', 'seed_replacement', 'audit_structures', 'audit_runs', 'jobs', 'a1_runs'):
+        put_fact(key, int)
+    # The suite record: the structures its remake matched, and the size of the bulk it leaves out.
+    for key in ('suite_remade_structures', 'suite_bulk_gb'):
         put_fact(key, int)
     for key in ('a1_median_lo_a', 'a1_median_lo_b', 'a1_max_a', 'a1_max_b'):
         put_fact(key, float)

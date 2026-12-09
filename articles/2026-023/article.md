@@ -153,7 +153,7 @@ empty), so each law ran at the defaults it ships with, as the primer reads them 
 - `paired` ships a gain of 0.5, a floor of 0.05 and a step limit of 6 dB a play.
 
 The defaults of the three `matrix`-family laws are not those of the law mathematics they are built
-on; the primer gives both, and a draft pull request on the code's comments, Hertzforge PR #624, says which is which. This
+on; the primer gives both, and Hertzforge PR #624, merged on main, corrected the code's comments to say which is which. This
 article reports the laws as they ship.
 
 **`followed`’s noise test.** Before `followed` updates its model on a frequency line, it checks that
@@ -578,8 +578,9 @@ linear structures `matrix` holds the lower error against it in 10 claims.
 
 ## Data Availability
 
-The suite, draft 0.1, is published as a data set, DOI 10.5281/zenodo.25003868, and the study's and the audit's
-run records and scorecards, the readings file, the claims file and the auditor's verdicts as a
+The suite, draft 0.1, is published as a data set, DOI 10.5281/zenodo.25003868, and the run records
+and scorecards of the study, of the linear tier's rerun (whose runs replace the study's first linear
+runs, which are released too) and of the audit, the readings file, the claims file and the auditor's verdicts as a
 separate results record, DOI 10.5281/zenodo.25003872. The claims file's SHA-256 is
 `b5281990dfd74c620dcf89ddfaf000ff7bae3be2609bdb7bf4153abbf4209909`, the readings file's
 `f759a6a2a7ed491356ad5241de10c5d1bc2f874f753f5b8ebdfdb9be4a996e80` and the verdicts file's

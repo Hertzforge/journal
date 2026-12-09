@@ -608,17 +608,17 @@ runs_of_record,11400,"11,400",the study's readings file
 structures,380,380,the study's readings file
 seeds_n,20,20,the study's readings file
 structures_12x12,60,60,the study's readings file
+structures_12x3,60,60,the study's readings file
 structures_12x6,100,100,the study's readings file
 structures_24x12,60,60,the study's readings file
-structures_12x3,60,60,the study's readings file
 structures_6x6,100,100,the study's readings file
-structures_realistic,100,100,the study's readings file
-structures_realistic_soft,20,20,the study's readings file
 structures_linear,100,100,the study's readings file
-structures_strong_hard,20,20,the study's readings file
+structures_realistic,100,100,the study's readings file
 structures_realistic_hard,20,20,the study's readings file
-structures_strong_soft,20,20,the study's readings file
+structures_realistic_soft,20,20,the study's readings file
 structures_strong,100,100,the study's readings file
+structures_strong_hard,20,20,the study's readings file
+structures_strong_soft,20,20,the study's readings file
 structures_block_a,300,300,the study's readings file
 structures_block_d,80,80,the study's readings file
 laws_n,5,5,the study's readings file
@@ -1111,6 +1111,8 @@ audit_structures,230,230,data/facts.csv
 audit_runs,6900,"6,900",data/facts.csv
 jobs,11400,"11,400",data/facts.csv
 a1_runs,3000,"3,000",data/facts.csv
+suite_remade_structures,610,610,data/facts.csv
+suite_bulk_gb,213,213,data/facts.csv
 a1_median_lo_a,4.2,4.2,data/facts.csv
 a1_median_lo_b,5.0,5.0,data/facts.csv
 a1_max_a,16.0,16,data/facts.csv

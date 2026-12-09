@@ -872,10 +872,11 @@ control paper credited for the idea of moving the model were not checked for the
 noise and refer the noise through the largest singular value (Section 3.4); the noise level is a
 parameter the law is told. How these choices matter on a real test is not known.
 
-**Comments at main that say otherwise.** At main the header of `builtin.rs` says every default there
+**Comments that said otherwise.** At `5f78e193` the header of `builtin.rs` says every default there
 is the law mathematics' own, and comments in `clamp.rs` and `limits.rs` give 120 dB as `matrix`’s
 default growth limit without saying it is the declaration's, not the law mathematics'. The
-declarations are what ships, and this article follows them.
+declarations are what ships, and this article follows them. Hertzforge pull request #624, merged
+on 2026-12-06 (`96e34ff9`), corrected those comments and changed no code.
 
 **Issue #610.** A control judged against the reachable reference is judged on the trusted lines,
 against the low-level model's projection of its reference (Section 2.5). The issue is open at main.

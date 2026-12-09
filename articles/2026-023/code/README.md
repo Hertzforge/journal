@@ -17,7 +17,7 @@ NumPy and Matplotlib only. Run from this folder; each script writes into `../dat
 | `--verdicts` | The auditor's verdicts, `verdicts.csv` | the results record (DOI 10.5281/zenodo.25003872) |
 | `--readings` | The study's readings file, `readings.csv` | the results record (DOI 10.5281/zenodo.25003872) |
 | `--audit-readings` | The auditor's readings of the held-back runs, `audit_readings.csv` | the results record (DOI 10.5281/zenodo.25003872) |
-| `--study-runs` | The study's run folders (`card.json`, `run.json`) | the results record (DOI 10.5281/zenodo.25003872) |
+| `--study-runs` | The study's run folders (`card.json`, `run.json`), the first linear runs that the linear tier's rerun replaces among them | the results record (DOI 10.5281/zenodo.25003872) |
 | `--linear-rerun-runs` | The linear tier's rerun's run folders | the results record (DOI 10.5281/zenodo.25003872) |
 | `--audit-runs` | The held-back runs' folders | the results record (DOI 10.5281/zenodo.25003872) |
 | `--screen-verdicts` | The screen's `verdict.json` | the results record (DOI 10.5281/zenodo.25003872) |

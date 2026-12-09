@@ -25,7 +25,7 @@ record is DOI 10.5281/zenodo.25003872.
 | `VERDICTS_CSV` | The independent auditor's verdicts, `verdicts.csv` | The results record (DOI 10.5281/zenodo.25003872) |
 | `AUDIT_READINGS_CSV` | The auditor's readings of the audit runs, `audit_readings.csv` | The results record (DOI 10.5281/zenodo.25003872) |
 | `STUDY_READINGS_CSV` | The study's readings file, `readings.csv` | The results record (DOI 10.5281/zenodo.25003872) |
-| `STUDY_RUNS` | The study's run folders, one per structure, with the batch's `batch.log` | The results record (DOI 10.5281/zenodo.25003872) |
+| `STUDY_RUNS` | The study's run folders, one per structure, with the batch's `batch.log`; the 3,000 first linear runs that Amendment 1 superseded are among them, read for their timing only | The results record (DOI 10.5281/zenodo.25003872) |
 | `A1_RUNS` | Amendment 1's run folders (the linear tier), with its `batch.log`; each replaces the study's run of the same folder name | The results record (DOI 10.5281/zenodo.25003872) |
 | `AUDIT_RUNS` | The audit's run folders (the held-back structures), with its `batch.log` | The results record (DOI 10.5281/zenodo.25003872) |
 | `AGREE2_PROOF_RUNS` | The second agreement's proof runs, one folder per arm (`hf_own`, `hf_ideal`, `hf_ideal_alone`, `py_mguard`) | The results record (DOI 10.5281/zenodo.25003872) |
@@ -52,7 +52,8 @@ the commits and SHA-256 hashes of the frozen copies, the runner and the job list
 and the dropped held-back seed; Amendment 1's response differences; the first readings of the two
 agreements and the two loop fixes; the follow-up split analysis's counts of the claims that do not
 hold, with the nine 12 x 12 linear Field exposure levels it names; and the audit's count of the
-variant-against-variant effect claims not made. It is written once from those records and is not
+variant-against-variant effect claims not made; and the suite record's remade structures and the
+size of the problems' bulk files it leaves out. It is written once from those records and is not
 rebuilt from a deposit; `suite_results.py` copies its values into `numbers.csv` with the source
 `data/facts.csv`.
 
