@@ -1,0 +1,28 @@
+{
+  "id": "2026-027",
+  "title": "Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study",
+  "type": "Research Article",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "first_published": "2026-12-24",
+  "latest": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First published.",
+      "doi": "10.5281/zenodo.25618634"
+    }
+  ],
+  "doi_latest": "10.5281/zenodo.25618633",
+  "status": "Review open",
+  "retraction": "",
+  "thread": "",
+  "reviews": [],
+  "sample": false
+}

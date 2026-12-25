@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Sine Specifications for Several Shakers: What an Amplitude at Each Control Leaves Open, Studied in Simulation
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-031
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618644
+UR  - https://hertzforge.com/journal/2026-031/v1/
+AB  - A sine test with several shakers needs a level at each control point and some statement of how the controls move relative to each other. The usual level is an amplitude, and no published way to choose the phases from field data was found in the searches recorded. The gap was studied in simulation, open loop, on linear finite element models of two families, one box-and-component model and two frames, with twelve control channels each; nothing here was measured on hardware. Measured phases lowered over-test at equal coverage by 7.9 and 3.9 dB against "all in phase" when the simulated test kept the field's mounting and drove at the field's own source points, an exploratory result. Where the mounting differed, the two families disagreed: the gain was 0.1 and 0.3 dB on the box model and 0.9 to 3.8 dB on two frames. The pattern between controls was less steady near a resonance, the reverse of the hypothesis.
+ER  - 

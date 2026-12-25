@@ -1,0 +1,85 @@
+structure,prior,places,flight_bands,level_p50,level_p90,share_level_3db,stress_p50,stress_p90,share_stress_3db
+barc,loads where they act,3,360,2.68,4.793,0.5889,1.599,4.097,0.8194
+barc,loads where they act,4,360,1.8,3.317,0.8556,1.406,3.013,0.8972
+barc,loads where they act,6,360,1.349,2.44,0.9722,1.328,2.239,0.9694
+barc,loads where they act,8,360,1.109,2.101,0.9833,1.308,2.103,0.9778
+barc,loads where they act,12,360,0.8145,1.597,0.9944,1.287,1.883,0.9833
+barc,loads where they act,16,360,0.7191,1.352,1,1.28,1.877,0.9861
+barc,loads where they act,24,360,0.5698,1.072,1,1.302,1.867,0.9861
+barc,loads all over the article,3,360,2.853,6.076,0.525,1.674,4.739,0.75
+barc,loads all over the article,4,360,2.07,3.999,0.7861,1.404,3.516,0.8778
+barc,loads all over the article,6,360,1.549,2.966,0.9028,1.297,2.5,0.95
+barc,loads all over the article,8,360,1.304,2.674,0.9528,1.274,2.393,0.9583
+barc,loads all over the article,12,360,0.9356,1.864,0.9917,1.25,1.847,0.9861
+barc,loads all over the article,16,360,0.7911,1.629,1,1.242,1.83,0.9861
+barc,loads all over the article,24,360,0.603,1.219,1,1.25,1.847,0.9889
+barc,equal independent modal forces,3,360,2.858,5.965,0.5361,1.638,4.79,0.7306
+barc,equal independent modal forces,4,360,2.015,3.768,0.8056,1.397,3.407,0.875
+barc,equal independent modal forces,6,360,1.462,2.821,0.9444,1.297,2.425,0.9556
+barc,equal independent modal forces,8,360,1.223,2.529,0.9694,1.271,2.324,0.9667
+barc,equal independent modal forces,12,360,0.8647,1.761,0.9917,1.242,1.859,0.9861
+barc,equal independent modal forces,16,360,0.7267,1.552,1,1.241,1.847,0.9861
+barc,equal independent modal forces,24,360,0.5506,1.137,1,1.242,1.84,0.9861
+frame0,loads where they act,3,360,4.694,7.763,0.1611,3.449,6.585,0.425
+frame0,loads where they act,4,360,3.954,6.955,0.2944,2.997,6.129,0.5
+frame0,loads where they act,6,360,2.089,3.993,0.725,1.473,3.872,0.8222
+frame0,loads where they act,8,360,1.896,3.948,0.8028,1.24,3.078,0.8889
+frame0,loads where they act,12,360,1.366,2.602,0.9389,0.8188,2.215,0.9694
+frame0,loads where they act,16,360,1.17,2.246,0.9667,0.7234,1.256,0.9944
+frame0,loads where they act,24,360,0.8626,1.787,0.9861,0.6643,1.119,0.9972
+frame0,loads all over the article,3,360,7.999,10.67,0.002778,3.652,5.794,0.3139
+frame0,loads all over the article,4,360,7.054,9.715,0.06111,3.112,4.794,0.4722
+frame0,loads all over the article,6,360,5.861,8.605,0.07778,2.278,3.476,0.7917
+frame0,loads all over the article,8,360,5.372,8.461,0.1222,1.762,3.139,0.8667
+frame0,loads all over the article,12,360,4.191,7.705,0.1778,1.188,2.299,0.9722
+frame0,loads all over the article,16,360,5.224,7.857,0.2139,1.228,2.134,0.975
+frame0,loads all over the article,24,360,3.92,7.032,0.3611,1.001,1.628,0.9972
+frame0,equal independent modal forces,3,360,6.465,9.975,0.05,4.368,7.085,0.3139
+frame0,equal independent modal forces,4,360,5.622,8.563,0.09722,3.271,6.056,0.4528
+frame0,equal independent modal forces,6,360,3.34,6.146,0.425,2.049,3.727,0.75
+frame0,equal independent modal forces,8,360,3.254,5.533,0.4306,1.813,3.502,0.8028
+frame0,equal independent modal forces,12,360,2.225,3.807,0.7278,0.9258,2.215,0.9611
+frame0,equal independent modal forces,16,360,2.44,4.643,0.6056,0.906,1.571,1
+frame0,equal independent modal forces,24,360,1.432,2.534,0.9417,0.8208,1.364,1
+frame1,loads where they act,3,360,3.618,7.808,0.4083,2.738,6.99,0.5306
+frame1,loads where they act,4,360,2.735,6.109,0.5417,2.465,5.466,0.5972
+frame1,loads where they act,6,360,1.919,3.387,0.8444,1.14,2.746,0.9417
+frame1,loads where they act,8,360,1.408,2.568,0.9556,1.017,2.161,0.9833
+frame1,loads where they act,12,360,1.056,1.894,0.9806,0.6922,1.196,1
+frame1,loads where they act,16,360,0.831,1.458,0.9833,0.6586,1.129,1
+frame1,loads where they act,24,360,0.7016,1.341,0.9861,0.6314,1.027,1
+frame1,loads all over the article,3,360,4.347,8.038,0.1861,3.016,4.975,0.4889
+frame1,loads all over the article,4,360,3.795,6.827,0.3583,2.567,4.298,0.6528
+frame1,loads all over the article,6,360,3.375,6.971,0.4083,1.564,3.058,0.8861
+frame1,loads all over the article,8,360,3.069,6.426,0.4917,1.266,2.842,0.9167
+frame1,loads all over the article,12,360,2.835,6.985,0.5194,1.039,1.938,0.975
+frame1,loads all over the article,16,360,2.604,5.486,0.5444,0.9769,1.915,0.9861
+frame1,loads all over the article,24,360,2.457,4.937,0.6278,0.9075,1.539,0.9917
+frame1,equal independent modal forces,3,360,3.89,7.726,0.3056,3.208,7.339,0.45
+frame1,equal independent modal forces,4,360,2.609,4.588,0.5778,2.43,5.039,0.6361
+frame1,equal independent modal forces,6,360,2.433,4.108,0.6333,1.411,3.432,0.825
+frame1,equal independent modal forces,8,360,1.719,3.123,0.8778,1.138,2.608,0.9417
+frame1,equal independent modal forces,12,360,1.701,3.935,0.7167,0.8609,1.623,0.9861
+frame1,equal independent modal forces,16,360,1.109,1.904,0.9972,0.8328,1.457,0.9972
+frame1,equal independent modal forces,24,360,0.8351,1.546,0.9972,0.7977,1.371,0.9972
+frame2,loads where they act,3,360,4.404,6.089,0.2667,2.442,4.936,0.6389
+frame2,loads where they act,4,360,3,5.72,0.5,2.177,4.557,0.6556
+frame2,loads where they act,6,360,2.419,4.214,0.6167,1.717,3.526,0.8083
+frame2,loads where they act,8,360,1.695,3.126,0.8778,1.087,2.209,0.9611
+frame2,loads where they act,12,360,1.283,2.245,0.9583,0.9232,1.903,0.9778
+frame2,loads where they act,16,360,1.189,2.104,0.9611,0.8106,1.592,0.9806
+frame2,loads where they act,24,360,1.006,1.933,0.9833,0.7107,1.322,0.9889
+frame2,loads all over the article,3,360,9.318,11.7,0.05278,3.842,6.635,0.2917
+frame2,loads all over the article,4,360,8.146,11.86,0.05556,4.522,6.803,0.25
+frame2,loads all over the article,6,360,6.823,9.806,0.06389,2.728,4.41,0.575
+frame2,loads all over the article,8,360,5.936,8.838,0.1111,1.701,3.739,0.8306
+frame2,loads all over the article,12,360,3.104,6.011,0.4778,1.302,2.262,0.975
+frame2,loads all over the article,16,360,3.057,6.136,0.4833,1.178,2,0.9778
+frame2,loads all over the article,24,360,2.492,5.186,0.5806,1.003,1.6,0.9917
+frame2,equal independent modal forces,3,360,8.487,11.37,0.08333,3.929,7.512,0.3389
+frame2,equal independent modal forces,4,360,5.834,10.2,0.2028,4.604,6.927,0.2556
+frame2,equal independent modal forces,6,360,3.965,7.426,0.2972,2.66,4.349,0.5917
+frame2,equal independent modal forces,8,360,2.642,6.529,0.5528,1.367,3.289,0.8528
+frame2,equal independent modal forces,12,360,1.737,2.862,0.9278,1.114,2.079,0.9917
+frame2,equal independent modal forces,16,360,1.629,3.129,0.8889,1,1.633,0.9889
+frame2,equal independent modal forces,24,360,1.492,2.536,0.975,0.8852,1.307,1

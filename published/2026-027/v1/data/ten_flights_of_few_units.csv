@@ -1,0 +1,25 @@
+structure,units,flights,averages,quantity,content,content_p10,content_p90
+box,1,10,75,coherence,0.478424,0.377365,0.56998
+box,1,10,75,phase,0.525628,0.44086,0.600468
+box,2,10,75,coherence,0.695257,0.631909,0.761786
+box,2,10,75,phase,0.709702,0.648672,0.759829
+box,5,10,75,coherence,0.816513,0.778921,0.853266
+box,5,10,75,phase,0.791487,0.754918,0.82637
+box,10,10,75,coherence,0.851876,0.82451,0.877976
+box,10,10,75,phase,0.81709,0.78486,0.848204
+"frame, 6 controls",1,10,75,coherence,0.609891,0.521098,0.705755
+"frame, 6 controls",1,10,75,phase,0.381284,0.330672,0.431107
+"frame, 6 controls",2,10,75,coherence,0.753645,0.685057,0.82017
+"frame, 6 controls",2,10,75,phase,0.639317,0.602329,0.672647
+"frame, 6 controls",5,10,75,coherence,0.848767,0.809401,0.893244
+"frame, 6 controls",5,10,75,phase,0.788078,0.772931,0.804628
+"frame, 6 controls",10,10,75,coherence,0.869713,0.836304,0.900022
+"frame, 6 controls",10,10,75,phase,0.833499,0.820972,0.845729
+"frame, 12 controls",1,10,75,coherence,0.522842,0.43919,0.599625
+"frame, 12 controls",1,10,75,phase,0.333474,0.295475,0.370384
+"frame, 12 controls",2,10,75,coherence,0.718531,0.667228,0.773603
+"frame, 12 controls",2,10,75,phase,0.635976,0.604803,0.665727
+"frame, 12 controls",5,10,75,coherence,0.848241,0.819732,0.881145
+"frame, 12 controls",5,10,75,phase,0.794291,0.782069,0.807664
+"frame, 12 controls",10,10,75,coherence,0.879953,0.864815,0.896478
+"frame, 12 controls",10,10,75,phase,0.841469,0.833743,0.849762

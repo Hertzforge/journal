@@ -1,0 +1,9 @@
+model,trial,drive_estimate,stress_change_less_factor_2_db,control_level_change_least_db,control_level_change_most_db
+box,0,plain_inverse,5.7e-10,3.16,12.93
+box,0,regularized,1.8e-14,3.16,12.93
+box,3,plain_inverse,5.4e-10,3.15,9.29
+box,3,regularized,8.9e-15,3.15,9.29
+frames,1,plain_inverse,2.0e-14,3.34,15.57
+frames,1,regularized,2.2e-15,3.34,15.57
+frames,5,plain_inverse,4.9e-14,3.18,15.85
+frames,5,regularized,8.9e-15,3.18,15.85

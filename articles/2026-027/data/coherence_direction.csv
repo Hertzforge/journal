@@ -1,0 +1,4 @@
+structure,gauges,one_pair_share_rising,share_of_lines_and_pairs_going_both_ways,all_halved_p5_db,all_halved_p50_db,all_halved_p95_db,all_halved_share_rising,condition_number_p5,condition_number_p50,condition_number_p95
+box,60,0.416378,0.977164,0.31918,5.06765,12.3926,0.973297,342.799,1784.84,111481
+"frame, 6 controls",24,0.503591,0.99779,-0.435533,0.132335,1.64474,0.640424,8.60875,17.0484,61.1986
+"frame, 12 controls",24,0.424095,0.914549,-0.123642,1.14743,5.60273,0.913674,28.8362,115.526,656.425

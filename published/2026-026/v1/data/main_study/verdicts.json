@@ -1,0 +1,332 @@
+{
+ "H1": {
+  "third octaves": {
+   "verdict": "holds",
+   "cells": {
+    "box cut_100": [
+     5.873,
+     5.503,
+     6.252
+    ],
+    "box cut_1000": [
+     9.703,
+     9.331,
+     10.088
+    ],
+    "box tik_0.001": [
+     3.882,
+     3.517,
+     4.241
+    ],
+    "box tik_0.01": [
+     0.91,
+     0.68,
+     1.119
+    ],
+    "frame cut_100": [
+     2.522,
+     2.303,
+     2.763
+    ],
+    "frame cut_1000": [
+     3.693,
+     3.368,
+     4.023
+    ],
+    "frame tik_0.001": [
+     1.614,
+     1.466,
+     1.775
+    ],
+    "frame tik_0.01": [
+     0.709,
+     0.621,
+     0.802
+    ]
+   }
+  },
+  "whole band": {
+   "verdict": "refuted",
+   "cells": {
+    "box cut_100": [
+     2.936,
+     2.664,
+     3.228
+    ],
+    "box cut_1000": [
+     8.74,
+     8.185,
+     9.327
+    ],
+    "box tik_0.001": [
+     1.084,
+     0.972,
+     1.202
+    ],
+    "box tik_0.01": [
+     0.292,
+     0.241,
+     0.343
+    ],
+    "frame cut_100": [
+     3.384,
+     3.037,
+     3.731
+    ],
+    "frame cut_1000": [
+     4.866,
+     4.317,
+     5.4
+    ],
+    "frame tik_0.001": [
+     2.143,
+     1.91,
+     2.372
+    ],
+    "frame tik_0.01": [
+     0.793,
+     0.67,
+     0.918
+    ]
+   }
+  }
+ },
+ "H2": {
+  "third octaves": {
+   "crossing": {
+    "box": {
+     "tik_0.001": Infinity,
+     "tik_0.01": 16.016061146978696,
+     "cut_100": Infinity,
+     "cut_1000": Infinity
+    },
+    "frame": {
+     "tik_0.001": Infinity,
+     "tik_0.01": Infinity,
+     "cut_100": Infinity,
+     "cut_1000": Infinity
+    }
+   },
+   "families": {
+    "box": {
+     "least": 16.016061146978696,
+     "most": Infinity,
+     "ratio_at_least": 1.248746481201643
+    },
+    "frame": "no crossing to 20 percent"
+   },
+   "verdict": "not supported"
+  },
+  "whole band": {
+   "crossing": {
+    "box": {
+     "tik_0.001": Infinity,
+     "tik_0.01": 13.907807963982115,
+     "cut_100": Infinity,
+     "cut_1000": Infinity
+    },
+    "frame": {
+     "tik_0.001": Infinity,
+     "tik_0.01": Infinity,
+     "cut_100": Infinity,
+     "cut_1000": Infinity
+    }
+   },
+   "families": {
+    "box": {
+     "least": 13.907807963982115,
+     "most": Infinity,
+     "ratio_at_least": 1.4380411386032363
+    },
+    "frame": "no crossing to 20 percent"
+   },
+   "verdict": "not supported"
+  }
+ },
+ "H3": {
+  "third octaves": {
+   "ratios": {},
+   "verdict": "not supported"
+  },
+  "whole band": {
+   "ratios": {},
+   "verdict": "not supported"
+  }
+ },
+ "H4": {
+  "third octaves": {
+   "least_median_by_level": {
+    "box": {
+     "L0": 2.649,
+     "L1": 2.665,
+     "L2": 2.725,
+     "L5": 2.906,
+     "L10": 3.229,
+     "L20": 3.559
+    },
+    "frame": {
+     "L0": 4.916,
+     "L1": 5.32,
+     "L2": 5.903,
+     "L5": 7.042,
+     "L10": 7.923,
+     "L20": 8.933
+    }
+   },
+   "field_at_L20": {
+    "box": {
+     "min": 3.559,
+     "max": 4.217
+    },
+    "frame": {
+     "min": 9.713,
+     "max": 17.187
+    }
+   },
+   "smallest_level": "L10",
+   "verdict": "holds"
+  },
+  "whole band": {
+   "least_median_by_level": {
+    "box": {
+     "L0": 0.245,
+     "L1": 0.251,
+     "L2": 0.299,
+     "L5": 0.51,
+     "L10": 0.807,
+     "L20": 1.084
+    },
+    "frame": {
+     "L0": 3.137,
+     "L1": 3.388,
+     "L2": 3.708,
+     "L5": 4.87,
+     "L10": 7.247,
+     "L20": 9.167
+    }
+   },
+   "field_at_L20": {
+    "box": {
+     "min": 1.084,
+     "max": 1.923
+    },
+    "frame": {
+     "min": 10.227,
+     "max": 20.88
+    }
+   },
+   "smallest_level": null,
+   "verdict": "not supported"
+  }
+ },
+ "H5": {
+  "third octaves": {
+   "verdict": "refuted",
+   "least_share": {
+    "1 gauges": [
+     0.684,
+     "box L20"
+    ],
+    "1 random gauges": [
+     0.648,
+     "box L20"
+    ],
+    "2 gauges": [
+     0.698,
+     "box L20"
+    ],
+    "2 random gauges": [
+     0.655,
+     "box L20"
+    ],
+    "4 gauges": [
+     0.742,
+     "box L5"
+    ],
+    "4 random gauges": [
+     0.684,
+     "box L20"
+    ],
+    "always buzz": [
+     0.548,
+     "box L20"
+    ],
+    "always indep": [
+     0.473,
+     "box L5"
+    ],
+    "always min_drive": [
+     0.625,
+     "box L20"
+    ],
+    "always zero": [
+     0.047,
+     "frame L0"
+    ]
+   }
+  },
+  "whole band": {
+   "verdict": "refuted",
+   "least_share": {
+    "1 gauges": [
+     0.581,
+     "frame L5"
+    ],
+    "1 random gauges": [
+     0.615,
+     "frame L10"
+    ],
+    "2 gauges": [
+     0.594,
+     "frame L10"
+    ],
+    "2 random gauges": [
+     0.695,
+     "frame L10"
+    ],
+    "4 gauges": [
+     0.664,
+     "frame L20"
+    ],
+    "4 random gauges": [
+     0.74,
+     "frame L10"
+    ],
+    "always buzz": [
+     0.556,
+     "box L20"
+    ],
+    "always indep": [
+     0.453,
+     "frame L20"
+    ],
+    "always min_drive": [
+     0.622,
+     "frame L10"
+    ],
+    "always zero": [
+     0.026,
+     "frame L10"
+    ]
+   }
+  }
+ },
+ "H6": {
+  "third octaves": {
+   "least_share_buzz_less": 0.9921875,
+   "rho": {
+    "box": 0.807,
+    "frame": 0.85
+   },
+   "verdict": "holds"
+  },
+  "whole band": {
+   "least_share_buzz_less": 0.9921875,
+   "rho": {
+    "box": 0.867,
+    "frame": 0.887
+   },
+   "verdict": "holds"
+  }
+ }
+}

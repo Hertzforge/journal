@@ -1,0 +1,37 @@
+structure,fleet,variation,controls,one_held_out_response,every_control_at_once,all_held_out_responses_at_once,every_linear_response_at_once
+box,1,base,2,0.95,0.924,0.9,0.889
+box,1,base,3,0.95,0.905,0.867,0.812
+box,1,base,4,0.952,0.886,0.846,0.738
+box,1,base,6,0.952,0.868,0.833,0.567
+box,1,base,8,0.952,0.856,0.825,0.412
+box,1,base,12,0.951,0.846,0.82,0.186
+frame,1,base,2,0.951,0.92,0.902,0.883
+frame,1,base,3,0.951,0.906,0.884,0.81
+frame,1,base,4,0.951,0.892,0.869,0.734
+frame,1,base,6,0.951,0.875,0.861,0.548
+frame,1,base,8,0.951,0.863,0.849,0.349
+frame,1,base,12,0.951,0.847,0.845,0.114
+box,1,no overall level,2,0.95,0.916,0.882,0.869
+box,1,no overall level,3,0.948,0.892,0.836,0.766
+box,1,no overall level,4,0.951,0.866,0.804,0.659
+box,1,no overall level,6,0.953,0.84,0.789,0.437
+box,1,no overall level,8,0.953,0.824,0.779,0.279
+box,1,no overall level,12,0.952,0.81,0.771,0.11
+frame,1,no overall level,2,0.953,0.912,0.895,0.873
+frame,1,no overall level,3,0.953,0.893,0.871,0.775
+frame,1,no overall level,4,0.953,0.873,0.849,0.67
+frame,1,no overall level,6,0.952,0.855,0.842,0.446
+frame,1,no overall level,8,0.952,0.841,0.829,0.244
+frame,1,no overall level,12,0.952,0.818,0.825,0.053
+box,2,base,2,0.95,0.923,0.9,0.888
+box,2,base,3,0.951,0.904,0.868,0.814
+box,2,base,4,0.952,0.886,0.848,0.741
+box,2,base,6,0.953,0.868,0.835,0.57
+box,2,base,8,0.953,0.856,0.827,0.414
+box,2,base,12,0.952,0.846,0.823,0.189
+frame,2,base,2,0.951,0.92,0.903,0.883
+frame,2,base,3,0.951,0.905,0.882,0.804
+frame,2,base,4,0.951,0.891,0.865,0.719
+frame,2,base,6,0.951,0.874,0.857,0.52
+frame,2,base,8,0.951,0.86,0.843,0.317
+frame,2,base,12,0.951,0.843,0.839,0.096

@@ -1,0 +1,17 @@
+structure,channels,uniaxial_places,x_channels,y_channels,z_channels,triaxial_places
+barc,12,12,5,2,5,4
+barc,24,21,9,8,7,8
+barc,48,38,16,19,13,16
+barc,72,54,27,27,18,24
+frame0,12,9,3,5,4,4
+frame0,24,16,7,7,10,8
+frame0,48,27,12,15,21,16
+frame0,72,34,21,24,27,24
+frame1,12,10,4,4,4,4
+frame1,24,17,6,7,11,8
+frame1,48,26,14,13,21,16
+frame1,72,37,20,21,31,24
+frame2,12,10,3,4,5,4
+frame2,24,17,6,8,10,8
+frame2,48,26,14,13,21,16
+frame2,72,35,22,22,28,24

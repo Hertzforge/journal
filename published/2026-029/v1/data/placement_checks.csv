@@ -1,0 +1,31 @@
+structure,places_offered,triaxial_points,result,modes_planned,modes_total,condition
+frame0,article,3,accepted,9,101,inf
+frame0,article,6,accepted,18,101,inf
+frame0,article,9,accepted,27,101,inf
+frame0,article,12,accepted,36,101,inf
+frame0,article,14,accepted,42,101,inf
+frame0,article,16,refused,,101,
+frame0,article,44,refused,,101,
+frame0,article and host,16,refused,,101,
+frame0,article and host,30,refused,,101,
+frame0,article and host,60,accepted,101,101,408
+frame1,article,3,accepted,9,84,inf
+frame1,article,6,accepted,18,84,inf
+frame1,article,9,refused,,84,
+frame1,article,12,refused,,84,
+frame1,article,14,refused,,84,
+frame1,article,16,refused,,84,
+frame1,article,44,refused,,84,
+frame1,article and host,16,refused,,84,
+frame1,article and host,30,accepted,84,84,3.16e+05
+frame1,article and host,60,accepted,84,84,152
+frame2,article,3,accepted,9,105,inf
+frame2,article,6,accepted,18,105,inf
+frame2,article,9,accepted,27,105,inf
+frame2,article,12,accepted,36,105,inf
+frame2,article,14,refused,,105,
+frame2,article,16,refused,,105,
+frame2,article,44,refused,,105,
+frame2,article and host,16,accepted,48,105,inf
+frame2,article and host,30,refused,,105,
+frame2,article and host,60,accepted,105,105,151

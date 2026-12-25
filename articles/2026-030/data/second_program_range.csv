@@ -1,0 +1,8 @@
+change,largest_delay_ms,events,versions_per_event,range_5_95_median_output_db,lowest_event,highest_event,range_5_95_p95_output_db
+delay and sign,2,8,60,4.14,3.03,5.58,6.83
+delay only,2,8,60,3.83,2.43,5.16,6.52
+sign only,0,8,60,4.06,2.58,5.38,8.33
+delay and sign,0.5,8,60,4.37,3.06,6.59,7.86
+delay only,0.5,8,60,2.45,1.12,3.05,5.09
+delay only,0.1,8,60,1.35,0.29,2.02,2.89
+delay only,5,8,60,3.93,2.67,5.56,6.11

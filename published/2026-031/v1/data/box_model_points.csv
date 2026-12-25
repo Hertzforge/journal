@@ -1,0 +1,9 @@
+point,x_in,y_in,z_in
+field force,-3.0,-3.0,0.0
+field force,3.0,-3.0,0.0
+field force,-3.0,-3.0,3.0
+field force,3.0,-3.0,3.0
+control point,-2.5,3.0,1.0
+control point,-1.5,3.0,2.0
+control point,1.5,3.0,1.0
+control point,2.4375,3.0,2.0

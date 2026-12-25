@@ -1,0 +1,14 @@
+quantity,model,value,lo,hi,unit,trials,script
+gain of measured phases over in phase with the shift set for each trial,box,4.6,,,dB,900,review_saved.py
+gain of measured phases over in phase with the shift set for each trial,frame0,3.8,,,dB,900,review_saved.py
+gain of measured phases over random phases,box,4.9,4.5,5.4,dB,360,review_variants.py
+gain of measured phases over random phases,frame0,2.9,2.4,3.4,dB,360,review_variants.py
+loss of measured signs only against measured phases,box,1.0,0.6,1.4,dB,360,review_variants.py
+loss of measured signs only against measured phases,frame0,2.0,1.4,2.7,dB,360,review_variants.py
+loss of measured signs only against measured phases,frame3,1.9,1.5,2.3,dB,360,review_variants.py
+fixed sign patterns worse than all in phase,box,10,,,percent,180,review_variants.py
+fixed sign patterns worse than all in phase,frame0,83,,,percent,180,review_variants.py
+fixed sign patterns worse than all in phase,frame3,57,,,percent,180,review_variants.py
+own levels with measured phases less one measured pattern with twelve forces,box,10.7,9.7,11.7,dB,400,review_own_box.py
+median share of the interface motion that is rigid,box,61,,,percent,,review_rigid_share.py
+median share of the interface motion that is rigid,frame0,75,,,percent,,review_rigid_share.py

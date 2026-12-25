@@ -1,0 +1,13 @@
+family,level,est,fill,least_median_dB
+box,L0,cut_100,field,0.88991
+box,L1,cut_100,field,0.90687
+box,L2,cut_100,field,0.97365
+box,L5,cut_100,field,1.231
+box,L10,cut_100,field,1.5768
+box,L20,cut_100,field,2.0267
+frame,L0,tik_0.01,indep,4.403
+frame,L1,tik_0.01,indep,4.4808
+frame,L2,tik_0.01,indep,4.7867
+frame,L5,tik_0.01,indep,5.1828
+frame,L10,tik_0.01,buzz,5.663
+frame,L20,tik_0.01,indep,6.1273

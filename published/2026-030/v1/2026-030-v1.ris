@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Shock Specifications for Several Shakers: What a Shock Response Spectrum at Each Control Leaves Open, Studied in Simulation
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-030
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618640
+UR  - https://hertzforge.com/journal/2026-030/v1/
+AB  - A shock test with several shakers needs a level at each control point and some statement of how the controls move relative to each other. The usual level is a shock response spectrum (SRS), which carries no timing. The gap was studied in simulation, open loop, on linear finite element models of two families, one box-and-component model and two frames, with six control channels each; nothing here was measured on hardware. With every control SRS exact, random delays of up to 2 ms either way and random signs spread the median stress output over 4.6 and 4.8 dB on two model families, short of the 6 dB written beforehand. One delay and one sign per control did not repair it, and SRS limits on sums and differences of control pairs did not do so on both families. The rule used to synthesize the pulses changed the stress error by 1.0 to 1.7 dB rms, the same order as the additions to the specification. It raised the error on one family and lowered it on the other, and no direction is supported.
+ER  - 

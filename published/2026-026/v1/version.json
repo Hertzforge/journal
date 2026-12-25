@@ -1,0 +1,41 @@
+{
+  "id": "2026-026",
+  "version": 1,
+  "date": "2026-12-24",
+  "first_published": "2026-12-24",
+  "note": "First published.",
+  "title": "Cross Terms for a Multi-Shaker Random Test When the Specification Gives Levels Only: Zero, the Laboratory's Own, and Minimum Drive Compared by Stress. A Simulation Study",
+  "type": "Research Article",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "doi": "10.5281/zenodo.25618632",
+  "doi_latest": "10.5281/zenodo.25618631",
+  "issn": "",
+  "volume": 1,
+  "address": "https://hertzforge.com/journal/2026-026/v1/",
+  "sample": false,
+  "outputs": {
+    "page": "index.html",
+    "single_file": "2026-026-v1.html",
+    "pdf": "2026-026-v1.pdf",
+    "bundle": "2026-026-v1-bundle.zip"
+  },
+  "built": "2026-12-25T02:33:39Z",
+  "built_with": {
+    "quarto": "1.11.9",
+    "pandoc": "pandoc 3.10",
+    "typst": "",
+    "python": "3.14.11",
+    "plotly": "7.1.0",
+    "plotly.js": "4.1.1",
+    "kaleido": "1.5.1",
+    "numpy": "2.5.4",
+    "theme": "70db5f680c78",
+    "build": "ce245f13cfbc"
+  }
+}

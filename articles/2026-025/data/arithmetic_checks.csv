@@ -1,0 +1,29 @@
+section,quantity,calculation,value,printed,unit
+3.2,share of Gaussian values beyond four standard deviations,100 erfc(4/sqrt(2)),0.00633425,0.00633,percent
+3.2,"values beyond four standard deviations in 1,000,000","1,000,000 erfc(4/sqrt(2))",63.3425,63,values
+3.4,"random error, 32 separate blocks",100/sqrt(32),17.6777,18,percent
+3.4,"random error, 32 blocks at 50 percent overlap counted as 16",100/sqrt(16),25,25,percent
+3.4,"complete blocks of 1,024 samples, 0.1 percent lost",100 x 0.999^1024,35.8971,36,percent
+3.4,"complete blocks of 4,096 samples, 0.1 percent lost",100 x 0.999^4096,1.6605,1.7,percent
+3.7,"phase error at 2,000 Hz from one sample at 10,000 samples/s","360 x 2,000 x 0.0001",72,72,degrees
+4.4,"P95/50 above the mean, 3 samples, standard deviation 3 dB",1.94 x 3,5.82,5.8,dB
+4.4,"P99/90 above the mean, 3 samples, standard deviation 3 dB",7.34 x 3,22.02,22.0,dB
+4.4,"P95/50 above the mean, 10 samples, standard deviation 3 dB",1.7 x 3,5.1,5.1,dB
+4.4,"P99/90 above the mean, 10 samples, standard deviation 3 dB",3.53 x 3,10.59,10.6,dB
+4.6,confidence that the largest of 14 samples covers 95 percent,100 (1 - 0.95^14),51.2325,51,percent
+4.6,confidence that the largest of 230 samples covers 99 percent,100 (1 - 0.99^230),90.0895,90,percent
+4.6,fewest samples for an envelope to be a P95/50 limit,least n with 1 - 0.95^n >= 0.50,14,14,samples
+4.6,fewest samples for an envelope to be a P99/90 limit,least n with 1 - 0.99^n >= 0.90,230,230,samples
+6.5,"bottom of a qualification band, 3 dB margin and 3 dB tolerance",3 - 3,0,0,dB
+6.5,bottom of the tighter qualification band,3 - 1.5,1.5,1.5,dB
+7.4,"time factor for a doubled density, m = 7.5",2^(7.5/2),13.4543,13,times
+7.4,"time factor for a doubled density, m = 5",2^(5/2),5.65685,5.7,times
+7.6,"rise in rms from a factor of 2 on damage, b = 8",100 (2^(1/8) - 1),9.05077,9,percent
+9.3,"peak over rms of a sine, the constant of the propeller formula",sqrt(2),1.41421,1.414,ratio
+11.2,coherence left when both autospectra rise 3 dB and the cross term does not,1/(10^(3/10))^2,0.251189,0.25,of the original
+11.2,"rms of the averaged power, quiet condition = 1",sqrt(0.9 + 0.1 x 2^2),1.14018,1.14,times
+11.2,equivalent rms with the seventh power applied first,(0.9 + 0.1 x 2^7)^(1/7),1.45341,1.45,times
+11.2,the second over the first,20 log10(1.453/1.140),2.10834,2.1,dB
+11.2,"test time at the louder level, from the average",100 (1.140/2)^7,1.957,2,percent
+11.2,"test time at the louder level, conditions summed first",100 (0.9 + 0.1 x 2^7)/2^7,10.7031,11,percent
+11.2,random cases in which the averaged level is the lower of the two,"10000 draws of 2 to 6 conditions, exponent 2.1 to 12",10000,whenever,cases

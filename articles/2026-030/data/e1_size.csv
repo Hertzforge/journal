@@ -1,0 +1,37 @@
+model,pulses,change,output,events,range_5_95_median_output_db,lowest_event,highest_event,range_5_95_p95_output_db,largest_full_range_db
+A,field waveforms,delay and sign,acc,4,2.957,2.36,3.395,5.544,11.936
+A,field waveforms,delay and sign,stress,4,4.569,4.479,4.73,6.803,12.66
+A,field waveforms,delay only,acc,4,2.826,2.384,3.493,5.444,11.698
+A,field waveforms,delay only,stress,4,3.888,3.45,4.584,5.601,11.291
+A,field waveforms,sign only,acc,4,2.469,1.98,2.798,6.104,10.473
+A,field waveforms,sign only,stress,4,4.721,4.168,5.716,8.28,12.81
+A,"package, compact",delay and sign,acc,4,2.543,1.56,3.111,6.594,11.875
+A,"package, compact",delay and sign,stress,4,4.893,3.96,5.533,6.66,15.045
+A,"package, compact",delay only,acc,4,2.53,1.69,3.204,6.122,11.047
+A,"package, compact",delay only,stress,4,4.823,3.347,5.851,7.081,13.926
+A,"package, compact",sign only,acc,4,2.829,2.006,4.612,10.481,17.503
+A,"package, compact",sign only,stress,4,6.501,4.054,8.331,10.295,16.339
+A,"package, duration held",delay and sign,acc,4,2.823,2.29,3.626,6.247,12.152
+A,"package, duration held",delay and sign,stress,4,3.836,3.131,4.501,5.882,12.227
+A,"package, duration held",delay only,acc,4,2.856,2.206,3.86,6.239,12.546
+A,"package, duration held",delay only,stress,4,3.784,2.784,4.994,5.706,10.96
+A,"package, duration held",sign only,acc,4,2.59,1.506,4.256,6.939,14.02
+A,"package, duration held",sign only,stress,4,3.958,3.123,5.421,7.633,12.328
+B0,field waveforms,delay and sign,acc,4,4.743,4.142,5.131,7.223,12.916
+B0,field waveforms,delay and sign,stress,4,4.766,4.416,5.28,7.201,14.853
+B0,field waveforms,delay only,acc,4,4.617,4.116,5.316,6.92,12.262
+B0,field waveforms,delay only,stress,4,4.483,4.168,4.922,6.923,10.215
+B0,field waveforms,sign only,acc,4,5.128,4.642,5.606,7.758,10.089
+B0,field waveforms,sign only,stress,4,5.055,4.802,5.547,7.561,10.706
+B0,"package, compact",delay and sign,acc,4,4.115,3.436,5.163,6.842,10.707
+B0,"package, compact",delay and sign,stress,4,4.121,3.668,4.962,5.946,11.091
+B0,"package, compact",delay only,acc,4,3.863,3.201,5.038,6.377,11.154
+B0,"package, compact",delay only,stress,4,3.781,3.211,4.974,5.23,10.111
+B0,"package, compact",sign only,acc,4,3.597,2.951,4.668,7.942,13.375
+B0,"package, compact",sign only,stress,4,4.057,3.656,5.052,6.276,11.167
+B0,"package, duration held",delay and sign,acc,4,4.02,3.588,4.575,6.449,12.51
+B0,"package, duration held",delay and sign,stress,4,3.974,3.419,4.19,5.605,12.141
+B0,"package, duration held",delay only,acc,4,3.862,3.463,4.322,6.352,11.084
+B0,"package, duration held",delay only,stress,4,3.93,3.353,4.327,5.611,12.529
+B0,"package, duration held",sign only,acc,4,3.805,3.234,4.37,5.978,8.748
+B0,"package, duration held",sign only,stress,4,3.662,3.159,4.036,5.477,8.356

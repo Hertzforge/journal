@@ -1,0 +1,9 @@
+model,source scatter,"distance, half-power bandwidths",lines,dispersion median,dispersion p90,ratio sd dB,relative phase sd deg,phase to tach sd deg
+barc,0,within 0.5,300,0.0897,0.226,1.83,11,48.7
+barc,0,0.5 to 2,828,0.0683,0.161,1.49,10.1,26.9
+barc,0,beyond 2,2112,0.00644,0.0322,0.32,1.85,1.26
+barc,0,rank correlation with distance,3240,-0.897,,-0.739,-0.737,-0.937
+barc,0.15,within 0.5,300,0.114,0.245,1.96,11.9,49.7
+barc,0.15,0.5 to 2,828,0.0886,0.18,1.93,12.7,27.8
+barc,0.15,beyond 2,2112,0.0222,0.0508,1.06,6.78,5.54
+barc,0.15,rank correlation with distance,3240,-0.73,,-0.39,-0.407,-0.886

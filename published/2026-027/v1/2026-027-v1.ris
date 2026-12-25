@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-027
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618634
+UR  - https://hertzforge.com/journal/2026-027/v1/
+AB  - The reference for a multi-shaker random vibration test is a matrix at every frequency: a level for each control channel, and a coherence and a phase for each pair. When it is built from several flights or several units, a statistical limit is well defined for a level but not for a coherence or a phase, and "95/50" on the matrix can mean several things. This article tests, in open-loop simulation on two families of linear models with assumed fleets and no hardware, what a limit on coherence and phase can mean and what several ways of building the matrix cover. A one-sided limit on one coherence has no safe side. A two-sided interval on the log-odds of coherence reached its nominal mean coverage from 2 to 30 flights, pair by pair and line by line, but intervals on the pairs do not make a valid matrix. For the matrix, coverage of each channel, of each linear response and of whole flights are different claims. The records' average plus 3 dB was not a 95/50 limit. A limit rebuild, which puts each channel at its own limit and keeps the averaged coherence and phase, held close to 95/50 line by line at responses it was not given, in fleets that varied mostly in overall level. Over the whole band it stood 0.2 to 4.2 dB high at the median (exploratory). In an exploratory check with 12 controls and the fleet known exactly, it covered every linear response at once, at a given frequency line, in only 10 to 19 percent of flights. A matrix sized to dominate a flight's matrix line by line was built at a price that grew with the number of controls, to 10.4 to 11.3 dB at 12 controls from ten records.
+ER  - 

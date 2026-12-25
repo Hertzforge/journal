@@ -1,0 +1,16 @@
+quantity,value,unit,section,source
+"uniform margin, largest error in rms stress",8.98478e-06,dB,3.4,margin_study/hypotheses.py
+"uniform margin, largest departure at one line",0.0285,dB,4.1,checks/rounding.py
+condition number at that line,3.85e+09,,4.1,checks/rounding.py
+"levels-only drive method, unequal raises: lowest response change",-7.71355,dB,4.3,checks/derivation_checks.py
+"levels-only drive method, unequal raises: cases with a fall",200,of 200,4.3,checks/derivation_checks.py
+"damping change imposed, smaller",13.7513,percent,4.7,make_tables.py
+"frequency change imposed, smaller",-0.416705,percent,4.7,make_tables.py
+"drives raised 3 dB, one lightly damped mode, smaller change",2.49484,dB,4.7,make_tables.py
+"damping change imposed, larger",27.5025,percent,4.7,make_tables.py
+"frequency change imposed, larger",-1.27589,percent,4.7,make_tables.py
+"drives raised 3 dB, one lightly damped mode, larger change",2.11212,dB,4.7,make_tables.py
+"one event compressed 100 to 1, largest error",2.72069e-13,dB,6.1,damage_study/check_forms.py
+"annex method, cap waived, against the average by time, largest relative difference",1.11093e-13,,6.3,checks/annex_identity.py
+"two events 20 and 2,000 Hz, largest excess of the damage-weighted sum in narrowband damage",4.87,dB,6.4,checks/events_apart.py
+"two events, limit on the excess in mean square",2.21,dB,6.4,checks/events_apart.py

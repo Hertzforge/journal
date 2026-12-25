@@ -1,0 +1,19 @@
+{
+ "matrix_route_equals_vector_route": 4.052327213860156e-17,
+ "eigenvector_read_as_is_phase_error_deg": 111.35080378038965,
+ "eigenvector_conjugated_phase_error_deg": 2.702901394260485e-12,
+ "point_change_error": 1.8970516928799317e-16,
+ "product_writes": {
+  "amplitudes_differ_between_channels": false,
+  "any_phase": false,
+  "amplitude": 1.0
+ },
+ "barc_rank_correlation_share_with_overtest": [
+  0.017673109216627198,
+  0.8686834035457144
+ ],
+ "frame_rank_correlation_share_with_overtest": [
+  -0.4742744959273652,
+  2.3333450227193607e-06
+ ]
+}

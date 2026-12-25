@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - What a 3 dB Margin Does to Stress, and How Several Events Combine by Damage, in a Multi-Shaker Random Specification: A Simulation Study
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-028
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618636
+UR  - https://hertzforge.com/journal/2026-028/v1/
+AB  - A random vibration specification for several shakers is a matrix: a level at each control, and a coherence and phase between each pair. Two operations on that matrix are examined here by derivation and by simulation on linear models, open loop, with no hardware: adding a margin, and combining the events of a service life into one shorter test. Multiplying the whole matrix by one factor changes every mean-square stress by that factor, whatever the mismatch between field and laboratory. Raising the levels by 3 dB and leaving the cross terms as numbers, which is the literal wording of the time-compression step of MIL-STD-810H Method 527.2 Annex E, raised the median stress point by 1.46 dB on one model and 2.76 dB on the other, with a regularized drive estimate and more controls than drives. An exact 3 dB in the change is not 3 dB over the field: with that margin and more controls than drives, the level that 95 percent of stress points reached was, in the mean over trials, between 10.5 dB below the field and 3.8 dB above it. For events that differ in level, averaging the matrices by time and then compressing, as the annex does, gave less damage than the events run one after another in the same setup: a median of 2.2 to 2.9 dB low in equivalent level over 40 simulated missions. A damage-weighted sum of the event matrices is never low for narrowband damage in a linear structure, compared with running each event's own matrix in the same setup. It is high instead, by an amount that grows with the number of like events: 2.2 dB for two and 7.3 dB for ten at a fatigue exponent of 7.5. Several expectations failed: one factor on the whole matrix was not the only change that gives the stated margin, damage taken over all directions was no better than damage taken axis by axis, and a margin stated on predicted stress did not spread less. As expected, a cap on each axis did not limit stress.
+ER  - 

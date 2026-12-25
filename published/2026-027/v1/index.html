@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en" data-register="reading"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study | Hertzforge Journal</title>
+<meta name="description" content="The reference for a multi-shaker random vibration test is a matrix at every frequency: a level for each control channel, and a coherence and a phase for each pair. When it is built from several flights or several units, a statistical limit is well defined for a level but not for a coherence or a...">
+<link rel="canonical" href="https://hertzforge.com/journal/2026-027/v1/">
+<meta name="citation_title" content="Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study">
+<meta name="citation_author" content="Kevin Cross">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_journal_title" content="Hertzforge Journal">
+<meta name="citation_volume" content="1">
+<meta name="citation_firstpage" content="2026-027">
+<meta name="citation_doi" content="10.5281/zenodo.25618634">
+<meta name="citation_pdf_url" content="https://hertzforge.com/journal/2026-027/v1/2026-027-v1.pdf">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hertzforge Journal">
+<meta property="og:url" content="https://hertzforge.com/journal/2026-027/v1/">
+<meta property="og:title" content="Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study">
+<meta property="og:description" content="The reference for a multi-shaker random vibration test is a matrix at every frequency: a level for each control channel, and a coherence and a phase for each pair. When it is built from several flights or several units, a statistical limit is well defined for a level but not for a coherence or a...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/article.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var s=localStorage.getItem('hf-theme');if(s==='light'||s==='dark')r.dataset.theme=s;}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="bar"><a class="brand" href="/" aria-label="Hertzforge, home"><svg class="brand-mark" viewbox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="6"></rect><path d="M4 16h4l3-8 4 16 4-12 3 6 2-2h4"></path></svg><span class="wordmark"><span class="w-hertz">HERTZ</span><span class="w-forge">FORGE</span></span></a><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button><nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/documentation/">Documentation</a></li><li><a href="/learn/">Learn</a></li><li><a href="/reference/">Reference</a></li><li><a href="/benchmarks/">Benchmarks</a></li><li><a href="/journal/" aria-current="page">Journal</a></li><li><a href="/community/">Community</a></li><li><a href="/about/">About</a></li></ul><div class="nav-actions"><a class="icon-btn" href="/search/" aria-label="Search the site"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13Zm5 11.500L20 20"></path></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark reading"><svg class="i-moon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500Z"></path></svg><svg class="i-sun" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2M3 12h2m14 0h2M5.600 5.600 7 7m10 10 1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"></path></svg></button><a class="icon-btn" href="https://github.com/Hertzforge/Hertzforge" aria-label="Hertzforge on GitHub"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 7 4 12l5 5m6-10 5 5-5 5"></path></svg></a><a class="btn btn-primary btn-sm" href="/download/"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"></path></svg>Download</a></div></nav></div></header>
+
+<main id="main" data-pagefind-body="">
+<article class="hf-article" data-id="2026-027" data-version="1" data-record="../record.json">
+<div class="hf-status dark" id="hf-status" data-status="review-open"><div class="wrap"><span class="hf-status-mark" aria-hidden="true"><svg data-for="review-open" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"></circle></svg><svg data-for="reviewed" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M8 12.4l2.7 2.7L16 9.6"></path></svg><svg data-for="retracted" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M6 18L18 6"></path></svg></span><strong class="hf-status-name">Review open</strong><span class="hf-status-text">Published; reviews and comments are welcome.</span> <span class="hf-status-asof">As of 2026-12-24, when this version was published; the status now is at <a href="https://hertzforge.com/journal/2026-027/">hertzforge.com/journal/2026-027/</a>.</span><a class="hf-status-link" href="#hf-reviews">Reviews</a></div></div>
+<div class="page-head dark"><div class="wrap"><p class="eyebrow">Hertzforge Journal</p><h1 class="steel">Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study</h1><p class="hf-kind" id="hf-type"><span class="tag tag-strong">Research Article</span></p><ul class="hf-authors" id="hf-authors"><li><span class="hf-author-name">Kevin Cross</span> <a class="hf-orcid" href="https://orcid.org/0009-0002-6608-9426" rel="noopener">ORCID 0009-0002-6608-9426</a></li></ul><p class="hf-evidence" id="hf-evidence"><span class="tag">Evidence</span><strong>Simulator.</strong> Everything reported is simulated. Open-loop simulation on linear models: a box-and-component model and a benchmark frame, with fleets whose spread was assumed. No control loop was closed and no hardware test was made.</p></div><svg class="trace" viewbox="0 0 1200 100" preserveaspectratio="none" aria-hidden="true" focusable="false"><path class="trace-glow" d="M0 50.0L3 49.1L6 48.3L9 47.7L12 47.4L15 47.6L18 48.2L21 49.3L24 50.6L27 52.0L30 53.3L33 54.0L36 54.1L39 53.5L42 52.1L45 50.2L48 48.0L51 45.9L54 44.3L57 43.6L60 44.0L63 45.5L66 48.1L69 51.2L72 54.5L75 57.3L78 59.1L81 59.3L84 57.9L87 54.9L90 50.7L93 46.0L96 41.6L99 38.3L102 36.8L105 37.6L108 40.7L111 45.7L114 51.9L117 58.3L120 63.7L123 67.0L126 67.6L129 65.0L132 59.5L135 52.0L138 43.6L141 35.7L144 29.9L147 27.3L150 28.6L153 33.8L156 42.1L159 52.3L162 62.7L165 71.4L168 76.7L171 77.6L174 73.7L177 65.4L180 54.0L183 41.4L186 29.8L189 21.3L192 17.5L195 19.2L198 26.4L201 38.0L204 52.1L207 66.2L210 77.9L213 85.0L216 86.3L219 81.2L222 70.6L225 56.3L228 40.5L231 26.2L234 15.7L237 11.0L240 13.0L243 21.5L246 34.9L249 51.0L252 67.1L255 80.3L258 88.3L261 89.7L264 84.3L267 73.1L270 57.9L273 41.4L276 26.6L279 15.8L282 11.1L285 13.0L288 21.2L291 34.2L294 49.7L297 65.0L300 77.4L303 84.9L306 86.3L309 81.5L312 71.4L315 58.1L318 43.7L321 30.8L324 21.6L327 17.5L330 19.1L333 25.8L336 36.3L339 48.8L342 60.9L345 70.7L348 76.5L351 77.6L354 74.1L357 66.6L360 56.7L363 46.2L366 36.9L369 30.3L372 27.4L375 28.5L378 33.0L381 40.2L384 48.5L387 56.6L390 63.0L393 66.8L396 67.6L399 65.3L402 60.7L405 54.6L408 48.2L411 42.6L414 38.6L417 36.9L420 37.5L423 40.1L426 44.1L429 48.8L432 53.3L435 56.8L438 58.9L441 59.3L444 58.2L447 55.8L450 52.6L453 49.4L456 46.5L459 44.5L462 43.6L465 43.9L468 45.2L471 47.1L474 49.3L477 51.4L480 53.0L483 54.0L486 54.2L489 53.7L492 52.6L495 51.2L498 49.8L501 48.6L504 47.8L507 47.4L510 47.5L513 48.0L516 48.7L519 49.6L522 50.5L525 51.2L528 51.6L531 51.7L534 51.5L537 51.1L540 50.6L543 50.0L546 49.4L549 49.0L552 48.8L555 48.7L558 48.9L561 49.3L564 49.7L567 50.3L570 50.7L573 51.1L576 51.3L579 51.3L582 51.1L585 50.6L588 50.0L591 49.4L594 48.7L597 48.3L600 48.1L603 48.2L606 48.7L609 49.5L612 50.4L615 51.5L618 52.4L621 52.9L624 53.0L627 52.6L630 51.6L633 50.2L636 48.6L639 47.0L642 45.8L645 45.3L648 45.5L651 46.6L654 48.5L657 50.8L660 53.3L663 55.4L666 56.7L669 56.9L672 55.9L675 53.7L678 50.7L681 47.2L684 44.1L687 41.7L690 40.7L693 41.2L696 43.4L699 46.9L702 51.2L705 55.5L708 59.1L711 61.2L714 61.5L717 59.8L720 56.2L723 51.4L726 46.2L729 41.5L732 38.1L735 36.7L738 37.6L741 40.7L744 45.4L747 51.1L750 56.6L753 61.0L756 63.6L759 63.8L762 61.6L765 57.5L768 52.0L771 46.3L774 41.3L777 37.8L780 36.5L783 37.5L786 40.6L789 45.2L792 50.6L795 55.6L798 59.6L801 61.7L804 61.8L807 59.9L810 56.4L813 52.0L816 47.5L819 43.6L822 41.1L825 40.2L828 41.0L831 43.2L834 46.5L837 50.1L840 53.4L843 55.9L846 57.2L849 57.2L852 56.0L855 53.9L858 51.3L861 48.8L864 46.7L867 45.3L870 44.9L873 45.3L876 46.5L879 48.2L882 49.9L885 51.5L888 52.6L891 53.2L894 53.2L897 52.6L900 51.7L903 50.6L906 49.6L909 48.8L912 48.3L915 48.1L918 48.3L921 48.7L924 49.3L927 49.9L930 50.5L933 50.8L936 51.0L939 51.0L942 50.8L945 50.5L948 50.2L951 49.9L954 49.7L957 49.5L960 49.5L963 49.5L966 49.7L969 49.8L972 50.0L975 50.1L978 50.2L981 50.2L984 50.2L987 50.2L990 50.1L993 50.0L996 50.0L999 49.9L1002 49.9L1005 49.9L1008 49.9L1011 49.9L1014 50.0L1017 50.0L1020 50.0L1023 50.0L1026 50.0L1029 50.0L1032 50.0L1035 50.0L1038 50.0L1041 50.0L1044 50.0L1047 50.0L1050 50.0L1053 50.0L1056 50.0L1059 50.0L1062 50.0L1065 50.0L1068 50.0L1071 50.0L1074 50.0L1077 50.0L1080 50.0L1083 50.0L1086 50.0L1089 50.0L1092 50.0L1095 50.0L1098 50.0L1101 50.0L1104 50.0L1107 50.0L1110 50.0L1113 50.0L1116 50.0L1119 50.0L1122 50.0L1125 50.0L1128 50.0L1131 50.0L1134 50.0L1137 50.0L1140 50.0L1143 50.0L1146 50.0L1149 50.0L1152 50.0L1155 50.0L1158 50.0L1161 50.0L1164 50.0L1167 50.0L1170 50.0L1173 50.0L1176 50.0L1179 50.0L1182 50.0L1185 50.0L1188 50.0L1191 50.0L1194 50.0L1197 50.0L1200 50.0"></path><path class="trace-line" d="M0 50.0L3 49.1L6 48.3L9 47.7L12 47.4L15 47.6L18 48.2L21 49.3L24 50.6L27 52.0L30 53.3L33 54.0L36 54.1L39 53.5L42 52.1L45 50.2L48 48.0L51 45.9L54 44.3L57 43.6L60 44.0L63 45.5L66 48.1L69 51.2L72 54.5L75 57.3L78 59.1L81 59.3L84 57.9L87 54.9L90 50.7L93 46.0L96 41.6L99 38.3L102 36.8L105 37.6L108 40.7L111 45.7L114 51.9L117 58.3L120 63.7L123 67.0L126 67.6L129 65.0L132 59.5L135 52.0L138 43.6L141 35.7L144 29.9L147 27.3L150 28.6L153 33.8L156 42.1L159 52.3L162 62.7L165 71.4L168 76.7L171 77.6L174 73.7L177 65.4L180 54.0L183 41.4L186 29.8L189 21.3L192 17.5L195 19.2L198 26.4L201 38.0L204 52.1L207 66.2L210 77.9L213 85.0L216 86.3L219 81.2L222 70.6L225 56.3L228 40.5L231 26.2L234 15.7L237 11.0L240 13.0L243 21.5L246 34.9L249 51.0L252 67.1L255 80.3L258 88.3L261 89.7L264 84.3L267 73.1L270 57.9L273 41.4L276 26.6L279 15.8L282 11.1L285 13.0L288 21.2L291 34.2L294 49.7L297 65.0L300 77.4L303 84.9L306 86.3L309 81.5L312 71.4L315 58.1L318 43.7L321 30.8L324 21.6L327 17.5L330 19.1L333 25.8L336 36.3L339 48.8L342 60.9L345 70.7L348 76.5L351 77.6L354 74.1L357 66.6L360 56.7L363 46.2L366 36.9L369 30.3L372 27.4L375 28.5L378 33.0L381 40.2L384 48.5L387 56.6L390 63.0L393 66.8L396 67.6L399 65.3L402 60.7L405 54.6L408 48.2L411 42.6L414 38.6L417 36.9L420 37.5L423 40.1L426 44.1L429 48.8L432 53.3L435 56.8L438 58.9L441 59.3L444 58.2L447 55.8L450 52.6L453 49.4L456 46.5L459 44.5L462 43.6L465 43.9L468 45.2L471 47.1L474 49.3L477 51.4L480 53.0L483 54.0L486 54.2L489 53.7L492 52.6L495 51.2L498 49.8L501 48.6L504 47.8L507 47.4L510 47.5L513 48.0L516 48.7L519 49.6L522 50.5L525 51.2L528 51.6L531 51.7L534 51.5L537 51.1L540 50.6L543 50.0L546 49.4L549 49.0L552 48.8L555 48.7L558 48.9L561 49.3L564 49.7L567 50.3L570 50.7L573 51.1L576 51.3L579 51.3L582 51.1L585 50.6L588 50.0L591 49.4L594 48.7L597 48.3L600 48.1L603 48.2L606 48.7L609 49.5L612 50.4L615 51.5L618 52.4L621 52.9L624 53.0L627 52.6L630 51.6L633 50.2L636 48.6L639 47.0L642 45.8L645 45.3L648 45.5L651 46.6L654 48.5L657 50.8L660 53.3L663 55.4L666 56.7L669 56.9L672 55.9L675 53.7L678 50.7L681 47.2L684 44.1L687 41.7L690 40.7L693 41.2L696 43.4L699 46.9L702 51.2L705 55.5L708 59.1L711 61.2L714 61.5L717 59.8L720 56.2L723 51.4L726 46.2L729 41.5L732 38.1L735 36.7L738 37.6L741 40.7L744 45.4L747 51.1L750 56.6L753 61.0L756 63.6L759 63.8L762 61.6L765 57.5L768 52.0L771 46.3L774 41.3L777 37.8L780 36.5L783 37.5L786 40.6L789 45.2L792 50.6L795 55.6L798 59.6L801 61.7L804 61.8L807 59.9L810 56.4L813 52.0L816 47.5L819 43.6L822 41.1L825 40.2L828 41.0L831 43.2L834 46.5L837 50.1L840 53.4L843 55.9L846 57.2L849 57.2L852 56.0L855 53.9L858 51.3L861 48.8L864 46.7L867 45.3L870 44.9L873 45.3L876 46.5L879 48.2L882 49.9L885 51.5L888 52.6L891 53.2L894 53.2L897 52.6L900 51.7L903 50.6L906 49.6L909 48.8L912 48.3L915 48.1L918 48.3L921 48.7L924 49.3L927 49.9L930 50.5L933 50.8L936 51.0L939 51.0L942 50.8L945 50.5L948 50.2L951 49.9L954 49.7L957 49.5L960 49.5L963 49.5L966 49.7L969 49.8L972 50.0L975 50.1L978 50.2L981 50.2L984 50.2L987 50.2L990 50.1L993 50.0L996 50.0L999 49.9L1002 49.9L1005 49.9L1008 49.9L1011 49.9L1014 50.0L1017 50.0L1020 50.0L1023 50.0L1026 50.0L1029 50.0L1032 50.0L1035 50.0L1038 50.0L1041 50.0L1044 50.0L1047 50.0L1050 50.0L1053 50.0L1056 50.0L1059 50.0L1062 50.0L1065 50.0L1068 50.0L1071 50.0L1074 50.0L1077 50.0L1080 50.0L1083 50.0L1086 50.0L1089 50.0L1092 50.0L1095 50.0L1098 50.0L1101 50.0L1104 50.0L1107 50.0L1110 50.0L1113 50.0L1116 50.0L1119 50.0L1122 50.0L1125 50.0L1128 50.0L1131 50.0L1134 50.0L1137 50.0L1140 50.0L1143 50.0L1146 50.0L1149 50.0L1152 50.0L1155 50.0L1158 50.0L1161 50.0L1164 50.0L1167 50.0L1170 50.0L1173 50.0L1176 50.0L1179 50.0L1182 50.0L1185 50.0L1188 50.0L1191 50.0L1194 50.0L1197 50.0L1200 50.0"></path></svg></div>
+<div class="page-body"><div class="wrap"><div class="prose hf-prose">
+<section class="hf-meta" aria-label="About this version">
+<div class="hf-panel hf-version" id="hf-version"><h2 class="hf-label">Version</h2><p class="hf-version-line"><span><strong>Version 1</strong>, published 2026-12-24. First published 2026-12-24.</span><label class="hf-select-label" for="hf-version-select" id="hf-version-select-slot" hidden=""></label></p><p class="hf-note">Change note: First published. <a href="#version-history">Version history</a></p><p class="hf-versions">Versions: <strong>1 (this version)</strong>. Any later version is listed at <a href="../">the article's address</a>.</p><div class="note hf-notlatest" hidden=""></div></div>
+<div class="hf-panel" id="hf-doi"><h2 class="hf-label">Identifiers</h2><dl class="hf-ids"><dt>DOI of this version</dt><dd><a href="https://doi.org/10.5281/zenodo.25618634" rel="noopener">10.5281/zenodo.25618634</a></dd><dt>DOI that always gives the latest version</dt><dd><a href="https://doi.org/10.5281/zenodo.25618633" rel="noopener">10.5281/zenodo.25618633</a></dd></dl></div>
+<div class="hf-panel hf-cite" id="hf-cite"><h2 class="hf-label">Cite This Version</h2><p class="hf-citation">Cross, K. (2026). Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study. <em>Hertzforge Journal</em> 1, <span class="hf-nowrap">2026-027</span>, version 1. <a href="https://doi.org/10.5281/zenodo.25618634" rel="noopener">https://doi.org/10.5281/zenodo.25618634</a></p><p class="hf-cite-files"><a class="btn btn-ghost btn-sm" href="2026-027-v1.bib" download="2026-027-v1.bib">BibTeX</a><a class="btn btn-ghost btn-sm" href="2026-027-v1.ris" download="2026-027-v1.ris">RIS</a></p><details><summary>Show the BibTeX entry</summary><pre><code>@article{cross2026hf2026027v1,
+  author = {Cross, Kevin},
+  title = {{Limits and Envelopes on a Multi-Shaker Reference Matrix: What Averaging, Rebuilding and Dominating Each Cover. A Simulation Study}},
+  journal = {Hertzforge Journal},
+  year = {2026},
+  volume = {1},
+  number = {2026-027},
+  note = {Version 1},
+  doi = {10.5281/zenodo.25618634},
+  url = {https://hertzforge.com/journal/2026-027/v1/}
+}
+</code></pre></details></div>
+<div class="hf-downloads" id="hf-downloads"><h2 class="hf-label">Downloads</h2><ul class="dl"><li><a href="2026-027-v1.html" download="2026-027-v1.html">The Article in One File</a><span class="size">5.8 MB</span><span class="d">Opens without a network connection. It asks nothing of any server, so it can be carried onto a closed network.</span></li><li><a href="2026-027-v1.pdf" download="2026-027-v1.pdf">PDF Print Copy</a><span class="size">1.5 MB</span><span class="d">Static figures, from the same source as this page.</span></li><li><a href="2026-027-v1-bundle.zip" download="2026-027-v1-bundle.zip">Data and Code Bundle</a><span class="size">330 kB</span><span class="d">The data behind every figure and the code that draws it, with what is needed to run it again.</span></li></ul></div>
+</section>
+<nav class="hf-contents" id="hf-contents" aria-label="Contents">
+<details>
+<summary>Contents</summary>
+<ul>
+<li><a href="#summary" id="toc-summary">Summary</a></li>
+<li><a href="#the-question" id="toc-the-question">1. The Question</a>
+<ul>
+<li><a href="#what-a-reference-matrix-holds" id="toc-what-a-reference-matrix-holds">1.1 What a Reference Matrix Holds</a></li>
+<li><a href="#the-standards-procedure" id="toc-the-standards-procedure">1.2 The Standard’s Procedure</a></li>
+<li><a href="#the-practice-adopted" id="toc-the-practice-adopted">1.3 The Practice Adopted</a></li>
+<li><a href="#what-is-published" id="toc-what-is-published">1.4 What Is Published</a></li>
+</ul></li>
+<li><a href="#models-fleets-and-scores" id="toc-models-fleets-and-scores">2. Models, Fleets and Scores</a>
+<ul>
+<li><a href="#two-model-families" id="toc-two-model-families">2.1 Two Model Families</a></li>
+<li><a href="#assumed-fleets" id="toc-assumed-fleets">2.2 Assumed Fleets</a></li>
+<li><a href="#what-was-scored" id="toc-what-was-scored">2.3 What Was Scored</a></li>
+</ul></li>
+<li><a href="#a-limit-on-coherence-or-phase" id="toc-a-limit-on-coherence-or-phase">3. A Limit on Coherence or Phase</a>
+<ul>
+<li><a href="#four-hypotheses" id="toc-four-hypotheses">3.1 Four Hypotheses</a></li>
+<li><a href="#a-coherence-limit-has-no-safe-side" id="toc-a-coherence-limit-has-no-safe-side">3.2 A Coherence Limit Has No Safe Side</a></li>
+<li><a href="#the-scale-on-which-flights-scatter" id="toc-the-scale-on-which-flights-scatter">3.3 The Scale on Which Flights Scatter</a></li>
+<li><a href="#intervals-from-a-few-flights" id="toc-intervals-from-a-few-flights">3.4 Intervals From a Few Flights</a></li>
+<li><a href="#the-averaged-matrix-is-not-a-typical-flight" id="toc-the-averaged-matrix-is-not-a-typical-flight">3.5 The Averaged Matrix Is Not a Typical Flight</a></li>
+<li><a href="#phase" id="toc-phase">3.6 Phase</a></li>
+<li><a href="#intervals-on-pairs-do-not-make-a-matrix" id="toc-intervals-on-pairs-do-not-make-a-matrix">3.7 Intervals on Pairs Do Not Make a Matrix</a></li>
+<li><a href="#ten-flights-of-one-unit" id="toc-ten-flights-of-one-unit">3.8 Ten Flights of One Unit</a></li>
+</ul></li>
+<li><a href="#an-envelope-of-the-whole-matrix" id="toc-an-envelope-of-the-whole-matrix">4. An Envelope of the Whole Matrix</a>
+<ul>
+<li><a href="#three-claims-under-one-name" id="toc-three-claims-under-one-name">4.1 Three Claims Under One Name</a></li>
+<li><a href="#what-can-be-shown-on-paper" id="toc-what-can-be-shown-on-paper">4.2 What Can Be Shown on Paper</a></li>
+<li><a href="#six-candidates" id="toc-six-candidates">4.3 Six Candidates</a></li>
+<li><a href="#single-responses-the-methods-were-not-given" id="toc-single-responses-the-methods-were-not-given">4.4 Single Responses the Methods Were Not Given</a></li>
+<li><a href="#whole-flights-one-line-at-a-time" id="toc-whole-flights-one-line-at-a-time">4.5 Whole Flights, One Line at a Time</a></li>
+<li><a href="#the-price-of-covering-whole-flights-one-line-at-a-time" id="toc-the-price-of-covering-whole-flights-one-line-at-a-time">4.6 The Price of Covering Whole Flights, One Line at a Time</a></li>
+<li><a href="#records-are-not-units" id="toc-records-are-not-units">4.7 Records Are Not Units</a></li>
+<li><a href="#the-envelope-does-not-replace-the-boundary" id="toc-the-envelope-does-not-replace-the-boundary">4.8 The Envelope Does Not Replace the Boundary</a></li>
+</ul></li>
+<li><a href="#what-a-specification-can-state" id="toc-what-a-specification-can-state">5. What a Specification Can State</a></li>
+<li><a href="#open-questions" id="toc-open-questions">6. Open Questions</a></li>
+<li><a href="#limits" id="toc-limits">7. Limits</a></li>
+<li><a href="#data-and-code" id="toc-data-and-code">Data and Code</a></li>
+<li><a href="#how-this-was-made" id="toc-how-this-was-made">How This Was Made</a></li>
+<li><a href="#acknowledgments" id="toc-acknowledgments">Acknowledgments</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#implemented-in" id="toc-implemented-in">Implemented In</a></li>
+<li><a href="#version-history" id="toc-version-history">Version History</a></li>
+</ul>
+</details>
+</nav>
+<section id="abstract" class="unnumbered unlisted hf-abstract">
+<h2 class="unnumbered unlisted">Abstract</h2>
+<p>The reference for a multi-shaker random vibration test is a matrix at every frequency: a level for each control channel, and a coherence and a phase for each pair. When it is built from several flights or several units, a statistical limit is well defined for a level but not for a coherence or a phase, and “95/50” on the matrix can mean several things. This article tests, in open-loop simulation on two families of linear models with assumed fleets and no hardware, what a limit on coherence and phase can mean and what several ways of building the matrix cover. A one-sided limit on one coherence has no safe side. A two-sided interval on the log-odds of coherence reached its nominal mean coverage from 2 to 30 flights, pair by pair and line by line, but intervals on the pairs do not make a valid matrix. For the matrix, coverage of each channel, of each linear response and of whole flights are different claims. The records’ average plus 3 dB was not a 95/50 limit. A limit rebuild, which puts each channel at its own limit and keeps the averaged coherence and phase, held close to 95/50 line by line at responses it was not given, in fleets that varied mostly in overall level. Over the whole band it stood 0.2 to 4.2 dB high at the median (exploratory). In an exploratory check with 12 controls and the fleet known exactly, it covered every linear response at once, at a given frequency line, in only 10 to 19 percent of flights. A matrix sized to dominate a flight’s matrix line by line was built at a price that grew with the number of controls, to 10.4 to 11.3 dB at 12 controls from ten records.</p>
+</section>
+<h2 id="summary">Summary</h2>
+<p>A random vibration test with several shakers is controlled to a <strong>reference matrix</strong>. At every frequency line it holds the level at each control channel and, for each pair of channels, how strongly the two motions are related (coherence) and how far one lags the other (phase). This article asks what may be claimed for such a matrix when it is built from several flights, or from several units of a fleet. Everything reported is simulated, open loop, on models. Nothing was tested on hardware, and the spread between units and flights was assumed.</p>
+<p>What held in simulation:</p>
+<ul>
+<li><strong>A coherence can be given a two-sided interval.</strong> Computed on the log-odds of coherence from each pair’s own flights, a 90/50 interval reached its nominal mean coverage from 2 to 30 flights on two model families. It applies to one pair at one frequency line.</li>
+<li><strong>The limit rebuild held close to its claim at single responses.</strong> It puts each channel at its 95/50 limit and keeps the averaged coherence and phase. At 50 responses it was not given, the 95th percentile was reached with a mean confidence of 47 to 58 percent line by line, against a claim of 50 percent. Over the whole band the figure was 57 to 99 percent (exploratory), because the rebuild stood 0.2 to 4.2 dB high there at the median. These fleets varied mostly in overall level, the case the rebuild handles exactly.</li>
+<li><strong>A matrix can be sized to cover whole flights, one frequency line at a time.</strong> With each record from a different unit, it covered 95 percent of flights at a line in 44 to 88 percent of cases (one trial at one line), against a claim of 50; it was below 50 in 7 of 96 combinations, all with 30 records. At six controls and ten records it stood 3.7 to 6.3 dB high at a typical single response. The price grows with the number of controls. With eight records from two units the claim failed.</li>
+</ul>
+<p>What did not hold:</p>
+<ul>
+<li><strong>A one-sided limit on coherence.</strong> Raising one pair’s coherence raises the response at some places and lowers it at others.</li>
+<li><strong>The inverse hyperbolic tangent scale.</strong> The usual transform for the error of one coherence estimate does not make the scatter between flights normal.</li>
+<li><strong>Removing estimation error first.</strong> It did not improve the intervals at 20 to 300 averages.</li>
+<li><strong>The average plus 3 dB as a 95/50 limit.</strong> Its confidence was 8 to 36 percent line by line and 5 to 47 percent over the whole band (exploratory; 3 to 43 percent on the stresses alone). The standard’s procedure, which also raises the levels before it adds 3 dB, was not scored and states no coverage.</li>
+<li><strong>The rebuild as a cover for whole flights.</strong> With the fleet known exactly and 12 controls, it covered every linear response at once in 10 to 19 percent of flights, counted one frequency line at a time (exploratory). Covering a flight at every line at once was not scored.</li>
+<li><strong>A response-set envelope as a better buy.</strong> The rebuild raised to the same price did better in all 28 comparisons.</li>
+<li><strong>Few units standing in for many, and an envelope standing in for the right boundary.</strong> Neither was supported.</li>
+</ul>
+<h2 id="the-question">1. The Question</h2>
+<h3 id="what-a-reference-matrix-holds">1.1 What a Reference Matrix Holds</h3>
+<p>The reference for a random test on several shakers is the <strong>spectral density matrix</strong>. Its diagonal entries are the <strong>autospectra</strong>, the acceleration spectral density at each control channel. Each entry off the diagonal, a <strong>cross term</strong>, is a complex number belonging to one pair of channels. Two quantities describe it. <strong>Coherence</strong>, here always the squared or ordinary coherence, is the squared magnitude of the cross term divided by the product of the two autospectra. It runs from 0, no linear relation, to 1. <strong>Phase</strong> is the angle of the cross term.</p>
+<p>A set of levels, coherences and phases is possible only if the matrix is <strong>positive semi-definite</strong>: no combination of the control channels may have negative power. A matrix that meets the condition is called valid below.</p>
+<p>Cross terms matter because the motion away from the controls depends on them. If two mounts of a test article move together, the article translates. If they move against each other at the same levels, it rocks. The levels are identical in the two cases and the stresses inside the article are not.</p>
+<p>A single-axis specification is often a <strong>tolerance limit</strong>. A P95/50 limit is a level that stands above 95 percent of the population with 50 percent confidence, computed as the mean of the levels in decibels plus a factor times their standard deviation. The factor is 1.94 for three records, 1.70 for ten and 1.64 for an unlimited number [NASA7005, Table 6.1]. Such a limit does not promise that few flights will exceed it when the records are few: a P95/50 limit from three samples is exceeded by 11.8 percent of single future flights [Edwards2014]. The words <strong>coverage</strong> (the 95 percent) and <strong>confidence</strong> (the 50 percent) are used in this sense throughout. When the same words are applied to a matrix, it is not obvious what they refer to.</p>
+<h3 id="the-standards-procedure">1.2 The Standard’s Procedure</h3>
+<p>Method 527.2 of MIL-STD-810H gives a worked route from field records to a multi-shaker specification in its Annex E [MIL810H, Method 527.2]. The companion survey describes its steps [Cross-Survey, Section 11]. The annex prints two methods. Method II averages the Cholesky factors of the matrices, triangular matrices that act as their square roots, and is not studied here. In outline, Method I averages the matrices of the runs, complex cross terms included, and shrinks the cross terms where the average is not valid (Step 7); the levels are raised to the largest root-mean-square level any run showed, with the test time shortened to match (Step 8); the channels are brought to one common test time (Step 9); and 3 dB is added by default for what the records do not cover (Step 10). The annex warns that taking the envelope of matrices “is highly likely to yield a non-positive definite result” (Step 6) [MIL810H, Method 527.2]. The survey found no other worked procedure of this kind in a standard, and this article takes it as its starting point.</p>
+<p>It is thin in places, and the annex itself calls its versions “candidate” methodologies. Three of the gaps bear on this article. First, it states no statistical coverage: the example is one vehicle with eight runs and the reference is a mean. Second, it gives no limit on coherence or phase from one record to the next. Third, Steps 8 and 10 say different things about cross terms. Step 8 raises the autospectra “while not modifying the cross-spectral density terms”. Step 10 raises them “while keeping the phase and ordinary coherence the same” [MIL810H, Method 527.2]. Raising two autospectra by 3 dB with the cross term untouched cuts their coherence to a quarter, by this article’s arithmetic.</p>
+<p>The standard also offers tolerances, as “a reasonable starting point”: plus or minus 0.1 on coherence where the reference is at least 0.5, and, over the same range of coherence, plus or minus 10 degrees on phase, widened to 40 degrees where the reference phase changes quickly with frequency [MIL810H, Method 527.2]. Below a reference coherence of 0.5 any phase is accepted. The tolerances say how closely a test should follow its reference. They are not statements about how much flights differ.</p>
+<h3 id="the-practice-adopted">1.3 The Practice Adopted</h3>
+<p>Two choices are fixed in what follows.</p>
+<p><strong>When a level is raised, the whole matrix is scaled.</strong> If S is the matrix and D is a diagonal matrix of amplitude factors, one per channel, the new matrix is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mtext mathvariant="normal">new</mtext></msub><mo>=</mo><mi>D</mi><mspace width="0.167em"></mspace><mi>S</mi><mspace width="0.167em"></mspace><mi>D</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">S_{\text{new}} = D\,S\,D.</annotation></semantics></math></p>
+<p>Each autospectrum is multiplied by the square of its factor, and each cross term by the product of the two factors of its pair. Coherence and phase do not change, and a valid matrix stays valid. This is the operation of Step 10, applied here to every change of level, Step 8 included.</p>
+<p><strong>Annex E is the starting point.</strong> It is followed where it is clear and filled in where it is not, and what is added is labeled as an addition. In the pre-release working state of the package that the studies used, the annex procedure was the default way of deriving a reference matrix from records, and every change of level was made with the scaling above.</p>
+<p>The addition examined here is the <strong>limit rebuild</strong>. Let C be the averaged matrix divided through by its own levels, so that it holds only the averaged coherence and phase, and let D hold the square root of each channel’s tolerance limit. The rebuilt matrix is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mi>D</mi><mspace width="0.167em"></mspace><mi>C</mi><mspace width="0.167em"></mspace><mi>D</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">G = D\,C\,D.</annotation></semantics></math></p>
+<p>It has the diagonal of a set of ordinary tolerance limits and the cross terms of the average. It is valid whenever C is. The pre-release working state of the package offered it as the project’s own proposal and not as standard practice, and stated that it said nothing about the spread of coherence and phase between records. Its defaults were a normal tolerance limit on the levels in decibels, at 95 percent coverage and 50 percent confidence, and the handling of low coherence described in Section 6.</p>
+<h3 id="what-is-published">1.4 What Is Published</h3>
+<p>No tolerance limit on coherence or phase across flights or units, and no envelope of a spectral density matrix with a stated coverage in vibration practice, was found in the searches recorded. The nearest work found is this.</p>
+<ul>
+<li>Krafty and co-authors model how spectral matrices vary among the members of a group, on medical records [Krafty2017].</li>
+<li>Watts, Thompson and Harvey put confidence intervals on limits for the levels of several axes and do not treat coherence or phase [Watts2024]. Hargreaves and Underwood give confidence limits for a measured coherence in acoustic testing [Hargreaves2024].</li>
+<li>The error of a single coherence estimate has been worked out for decades [EnochsonGoodman1965, Nuttall1980].</li>
+<li>Smallwood found the phases that need the least or the most drive for given levels [Smallwood2007], later noted that the result “was not always positive definite”, and asked “How do you envelope phase?” [Smallwood2013]. Schultz and Nelson studied how to set the cross terms again after only the levels of a specification were changed [SchultzNelson2022].</li>
+<li>Cap, Tipton and Smallwood enveloped a six-axis matrix by judgment and gave the scaling that keeps coherence and phase [Cap2010]. Behling and co-authors scale a laboratory matrix to be conservative over an ensemble of flights, with no coverage stated [Behling2027].</li>
+<li>In mathematics, a general inequality says what multiple of a mean matrix dominates a new random matrix with a stated probability [AhlswedeWinter2002, as given in Malekian2024]. An algorithm exists for minimal upper bounds of a set of matrices [Humeniuk2026]. Campi and Garatti give the number of random samples that is enough for a convex problem to hold, at a stated confidence, for a stated share of new samples [CampiGaratti2008].</li>
+</ul>
+<h2 id="models-fleets-and-scores">2. Models, Fleets and Scores</h2>
+<p>Two studies are reported. The first concerns the coherence and phase of one pair (Section 3), the second the whole matrix (Section 4). Hypotheses and the conditions that would refute them were written before the scored runs. Parts of both studies were afterwards checked with separately written code: the coverage of the log-odds interval, the derivations, and the shares of whole flights covered by the rebuild. The second study’s scored runs at six controls were repeated with the original code. All models are linear and all flights are stationary and Gaussian.</p>
+<h3 id="two-model-families">2.1 Two Model Families</h3>
+<p><strong>The box.</strong> A plate model of the Box and Removable Component (BARC), a published test structure for studies of boundary conditions [BARC, Rohe2019]. In the first study it has 29 modes to 4,000 Hz, 1 percent damping, twelve corner forces and six response channels. In the second, the field structure is the component bolted to its box with twelve forces at the box’s corners, and the laboratory structure is the component alone, free, on up to six shakers.</p>
+<p><strong>The frame.</strong> Two structures from the frame family of the Open Benchmark Set [obs2026, obsdata2026], with 125 modes and six drives. The first study uses one structure with six controls and one with twelve, of which six channels were used. They are labeled 6 controls and 12 controls below. The second study uses the twelve-control structure: the field is the article on its host with eight sources, the laboratory the article alone, suspended, on up to six shakers.</p>
+<p>The two frame structures belong to one family, so results are described as holding on two model families and not on three models.</p>
+<h3 id="assumed-fleets">2.2 Assumed Fleets</h3>
+<p>A <strong>unit</strong> is one built article. A <strong>flight</strong> is one exposure of one unit. <a href="#tbl-fleets" class="quarto-xref">Table&nbsp;1</a> gives what was varied. All of it was assumed. No public set of repeated multi-channel records was used to set these numbers. In the author’s experience, how far coherence and phase move depends on the flight. Flying every profile in testing is prohibitively expensive, so a subset is usually chosen to span the possible flight profiles in terms of how much the structural excitation varies, and the remaining profiles are simulated. Two flights of the same profile are mostly the same, with slight differences from the conditions of the day, such as air density, temperature and humidity, and from unit-to-unit variability. Flights of the same profile usually agree within a few dB. For a whole system each profile is usually treated on its own; for components, the profiles are often combined, enveloped, and a margin added.</p>
+<div id="tbl-fleets" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fleets-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: What was varied in the simulated fleets. The box was also run at half and at double these spreads in the first study.
+</figcaption>
+<div aria-describedby="tbl-fleets-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 35%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">First study</th>
+<th style="text-align: left;">Second study</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Unit to unit</td>
+<td style="text-align: left;">natural frequency 2 %, damping 25 %</td>
+<td style="text-align: left;">box: frequency 2 %, damping 0.3 on the natural log, mode shapes mixed by 0.03; frame: the benchmark’s own spread</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Flight to flight</td>
+<td style="text-align: left;">overall level 2 dB, each force 1.5 dB, share of force from a common source, its arrival times</td>
+<td style="text-align: left;">overall level 2 dB, each source 2 dB, coherence and timing between sources</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Averages per record</td>
+<td style="text-align: left;">20, 75 and 300</td>
+<td style="text-align: left;">100</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Flights or records used</td>
+<td style="text-align: left;">2 to 30</td>
+<td style="text-align: left;">3, 5, 10 and 30, each from a different unit</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Judged on</td>
+<td style="text-align: left;">4,000 other flights</td>
+<td style="text-align: left;">2,400 (box) and 1,600 (frame) other flights</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Frequency lines</td>
+<td style="text-align: left;">181, from 100 to 1,900 Hz</td>
+<td style="text-align: left;">80, from 100 to 1,900 Hz</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<p>The first study drew 200 sets of flights for each count. The second made 200 trials for each combination of controls and records, on two separately drawn fleets for each structure. One of its candidates, the least-trace matrix, had 100 trials on 20 lines. In the trials, the share of flights that a matrix dominates was counted for every candidate on 10 lines, 200 later flights and 100 trials. The shares with the whole fleet known (Section 4.5) use all 80 lines and all the later flights. In the second study the trials were cut to 100 after a short check run and restored to 200 after the 100-trial answers had been read; the hypotheses and their limits did not change.</p>
+<h3 id="what-was-scored">2.3 What Was Scored</h3>
+<p>The project ruled on 23 December 2026 that studies of this kind are judged by a whole-band stress score, with third octaves beside it. Both studies ran before that ruling, and neither recorded third-octave results.</p>
+<ul>
+<li>The first study scores an interval, pair by pair and line by line. Its <strong>content</strong> is the share of later flights that fall inside. Its <strong>interval score</strong> adds the interval’s width to a penalty for each miss, 20 times the distance missed; lower is better. Neither a whole-band nor a third-octave score applies to it. Neighboring lines and pairs move together, so a percentage of entries rests on far fewer independent entries than were counted.</li>
+<li>The second study scores the response at 50 places the methods were not given, 20 accelerations and 30 stresses. They are called <strong>held-out responses</strong>. <strong>Confidence</strong> is the share of trials in which the test’s response reached the fleet’s own 95th percentile, averaged over responses. The claim under test is 50 percent. It was recorded <strong>line by line</strong> and <strong>over the whole band</strong>, where the mean square summed over the lines is compared with its own 95th percentile. The hypotheses were written on, and are judged on, the line-by-line score.</li>
+</ul>
+<p>Every figure and number for the second study says which of the two it uses. The whole-band confidences are exploratory: the study recorded them and judged no hypothesis on them. They pool accelerations and stresses, while the ruling names stress, so Section 4.4 also gives the stresses alone. They are to be read with the margin in decibels given there.</p>
+<h2 id="a-limit-on-coherence-or-phase">3. A Limit on Coherence or Phase</h2>
+<h3 id="four-hypotheses">3.1 Four Hypotheses</h3>
+<div id="tbl-one" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-one-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Hypotheses of the first study with their verdicts as designed, simulated.
+</figcaption>
+<div aria-describedby="tbl-one-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 56%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">No.</th>
+<th style="text-align: left;">Hypothesis</th>
+<th style="text-align: left;">Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">H1</td>
+<td style="text-align: left;">The inverse hyperbolic tangent of the square root of coherence makes the scatter between flights near normal</td>
+<td style="text-align: left;">Refuted</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H2</td>
+<td style="text-align: left;">An interval that ignores estimation error holds too many flights, and removing that error brings mean content within 2 points of 90 percent from ten flights</td>
+<td style="text-align: left;">Not supported</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H3</td>
+<td style="text-align: left;">A phase interval of 40 degrees or less each way exists only where coherence is high</td>
+<td style="text-align: left;">Not refuted; on the line at half the assumed spread</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H4</td>
+<td style="text-align: left;">With five flights or fewer, borrowing spread from other pairs and lines scores better, and intervals from a pair’s own flights are no better than the average with fixed tolerances</td>
+<td style="text-align: left;">First half held at two and three flights; second half refuted</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<p>The limit in H2 was badly set. An exact 90/50 interval from ten flights has a mean content of 87.7 percent and not 90, because half of such intervals fall short of 90. Judged against the correct figure, removing the error passes at 75 averages on the three base cases and fails at 20 averages on two of them and at half spread.</p>
+<h3 id="a-coherence-limit-has-no-safe-side">3.2 A Coherence Limit Has No Safe Side</h3>
+<p>For a level, more is more severe, so an upper limit is the safe one. For a coherence the direction is missing. A response at some place is a weighted sum of the control motions. Its power is the sum of one contribution from each level and one from each pair, and the pair’s contribution is positive at some places and negative at others. Raising that pair’s coherence, with levels and phase held, therefore raises the response at the first set of places and lowers it at the second.</p>
+<p>The simulation shows how evenly this divides. With six drives on six controls, raising one pair’s coherence raised the response in 42 percent of cases on the box and in 50 and 42 percent on the two frames. A case is one gauge, one line and one pair. (This test replaced a first version, whose altered matrices were valid at too few lines.) In 98, 100 and 91 percent of line-and-pair cases some gauges rose while others fell.</p>
+<p>An upper tolerance limit on a single coherence is thus not a conservative choice. The question that can be answered is two-sided: between which values do most flights lie? The interval used here is the counterpart of P95/50, meant to hold 90 percent of flights with 50 percent confidence, and is written 90/50.</p>
+<p>One could still ask whether moving all pairs together leans one way. Halving every coherence with the levels held changed the unmeasured responses by a median of +5.1 dB on the box and +0.1 and +1.1 dB on the frames. This is not a general direction of risk. It appeared for an exact inverse of a square control set, with as many drives as controls, and the box’s set was poorly conditioned. With better conditioned controls the +5.1 dB became +0.14 dB, and with 18 controls, met by least squares, it became -0.44 dB.</p>
+<h3 id="the-scale-on-which-flights-scatter">3.3 The Scale on Which Flights Scatter</h3>
+<div id="fig-scale" class="quarto-float quarto-figure quarto-figure-center" alt="Six simulated cases along the horizontal axis with four markers each. The log-odds marker is lowest in every case, between 0 and 15 percent. The inverse hyperbolic tangent is above the 25 percent refutation line in five of the six." data="data/scale_for_coherence.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-scale-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="scale_for_coherence">
+<img class="hf-static" src="figures/scale_for_coherence.png" alt="Six simulated cases along the horizontal axis with four markers each. The log-odds marker is lowest in every case, between 0 and 15 percent. The inverse hyperbolic tangent is above the 25 percent refutation line in five of the six.">
+<p class="hf-figure-links">This figure: <a href="data/scale_for_coherence.csv" download="scale_for_coherence.csv">Data (CSV)</a> <a href="figures/scale_for_coherence.png" download="scale_for_coherence.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-scale-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Simulated, with no estimation error: the share of pair-and-line entries where a normal 90 percent interval, built from the fleet’s own mean and deviation on each scale, holds less than 88 or more than 92 percent of flights. Lower is better. Open loop, assumed fleets, 8,000 flights per case; scored line by line.
+</figcaption>
+</figure>
+</div>
+<p>A coherence lies between 0 and 1, so its scatter is lopsided near either end, and a normal interval needs a change of scale. The published choice for the error of one estimate is the inverse hyperbolic tangent of the square root of coherence. On that scale the error of an estimate has nearly the same variance at any coherence, about 1/(2N) for N averages. This is a published first-order result, with N - 1 in place of N in the printed form, and it fails at a true coherence of zero [Nuttall1980]. The study confirmed it by simulation at 20 to 300 averages for coherence of 0.3 and up.</p>
+<p>That scale is right for the error of one record and wrong for the difference between flights. <a href="#fig-scale" class="quarto-xref">Figure&nbsp;1</a> shows it missing at 43 to 86 percent of entries in five of six cases, against a refutation line of 25 percent set beforehand. The <strong>log-odds</strong> of coherence, the natural logarithm of g/(1 - g) where g is the coherence, missed at 0 to 15 percent. It was added to the study after the first result was seen, and its coverage was then tested on separately drawn flights.</p>
+<p>The log-odds was nearer normal than the inverse hyperbolic tangent in two further kinds of fleet built for that check. “Near normal” is not general, however. With a source that is on in some flights and off in others, 46 percent of entries missed on one frame, although the interval’s coverage still held.</p>
+<h3 id="intervals-from-a-few-flights">3.4 Intervals From a Few Flights</h3>
+<div id="fig-intervals" class="quarto-float quarto-figure quarto-figure-center" alt="Three panels, box and two frames. The log-odds interval rises from about 74 percent at two flights to about 90 at thirty. The pooled interval stays between 85 and 91. The least-and-largest interval rises from about 33 to 93. The averaged matrix with a band of 0.1 each way stays between 27 and 41." data="data/interval_trials.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-intervals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="coherence_intervals">
+<img class="hf-static" src="figures/coherence_intervals.png" alt="Three panels, box and two frames. The log-odds interval rises from about 74 percent at two flights to about 90 at thirty. The pooled interval stays between 85 and 91. The least-and-largest interval rises from about 33 to 93. The averaged matrix with a band of 0.1 each way stays between 27 and 41.">
+<p class="hf-figure-links">This figure: <a href="data/interval_trials.csv" download="interval_trials.csv">Data (CSV)</a> <a href="figures/coherence_intervals.png" download="coherence_intervals.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-intervals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Simulated: mean share of later flights inside a coherence interval built from the flights measured, at 75 averages a flight. Bars run from the 10th to the 90th percentile of 200 repeated sets of flights. The grey line marks 90 percent; an exact 90/50 interval has a mean content below it, 74 percent at two flights and 88 percent at ten. Open loop, assumed fleets, scored pair by pair and line by line.
+</figcaption>
+</figure>
+</div>
+<p>The interval is an ordinary normal tolerance interval on the log-odds: the mean of the measured flights, plus or minus a factor times their standard deviation, turned back into coherence. The averages in each record need not be known. Its mean content on the box was 73.9, 80.1, 84.6, 87.5, 89.0 and 89.5 percent at 2, 3, 5, 10, 20 and 30 flights. Normal theory gives 74.3, 80.7, 84.9, 87.7, 88.9 and 89.3 (<a href="#fig-intervals" class="quarto-xref">Figure&nbsp;2</a>). The frames agree to within a point. Separately written code gave 74.1 percent at two flights and 87.8 at ten, against 74.3 and 87.7 by theory.</p>
+<p>Three cautions belong to that result.</p>
+<ul>
+<li>It is a statement about the mean content. The promise “90 percent of flights with 50 percent confidence” is a different one, and was checked separately: at the base spread 48 to 54 percent of entries reached 90 percent on the box and 47 to 52 percent on the frames. At half the spread on the box it was 51 to 70 percent.</li>
+<li>It is not exact everywhere. At half the assumed spread it held 91.8 percent at 30 flights against 89.3 by theory. Where the median coherence was below 0.1 and the records had only 20 averages, it held 82 percent at ten flights on the box.</li>
+<li>It holds for one pair at one frequency line.</li>
+</ul>
+<p><strong>Borrowed spread.</strong> At two or three flights a standard deviation is poorly known. Using one spread pooled over all pairs and lines scored better there in every case. On both frames, and on the box at double spread, it also scored better at five. The pooled interval used the inverse hyperbolic tangent scale, so the comparison changes scale and spread together. Its coverage is uneven: at three flights and 75 averages on the box it held 99 percent of flights where the median coherence was below 0.1 and 71 percent where it was above 0.8. On the frames the figures were 96 and 62 percent with 6 controls and 98 and 70 with 12.</p>
+<p><strong>Removing the estimation error.</strong> Part of the scatter between measured coherences is the error of each estimate, and subtracting it should leave the true scatter. In these fleets that did not pay. At two flights and 75 averages it lowered the content of the interval on the inverse hyperbolic tangent scale from 74.0 to 64.5 percent. The scatter between flights was far larger than the estimation error at 20 to 300 averages, so there was little to remove.</p>
+<p><strong>The largest and smallest seen.</strong> Taking the range of the measured flights held 33 percent of later flights from two flights, 82 percent from ten and 90 percent from twenty on the box.</p>
+<h3 id="the-averaged-matrix-is-not-a-typical-flight">3.5 The Averaged Matrix Is Not a Typical Flight</h3>
+<div id="fig-pair" class="quarto-float quarto-figure quarto-figure-center" alt="Top panel: coherence against frequency with a wide grey band and a dashed line for the averaged matrix that runs mostly below the solid median. Bottom panel: the phase half arc is above 40 degrees over more than half of the lines and below 10 at about one line in six." data="data/one_pair_of_channels.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-pair-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="one_pair_of_channels">
+<img class="hf-static" src="figures/one_pair_of_channels.png" alt="Top panel: coherence against frequency with a wide grey band and a dashed line for the averaged matrix that runs mostly below the solid median. Bottom panel: the phase half arc is above 40 degrees over more than half of the lines and below 10 at about one line in six.">
+<p class="hf-figure-links">This figure: <a href="data/one_pair_of_channels.csv" download="one_pair_of_channels.csv">Data (CSV)</a> <a href="figures/one_pair_of_channels.png" download="one_pair_of_channels.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pair-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Simulated: one pair of control channels on the box (BARC in the figure) over 2,000 flights, with no estimation error. Top: the middle 90 percent of flights, the median flight, and the coherence of the averaged matrix. Bottom: the half arc about the average’s phase that holds 90 percent of flights, with lines at 10 and 40 degrees. Open loop, assumed fleet; line by line.
+</figcaption>
+</figure>
+</div>
+<p>Method I of Annex E averages the complex cross terms, and so does the limit rebuild. Cross terms whose phases differ from flight to flight partly cancel in the sum. The averaged matrix is the correct average of power, but its coherence is below that of the median flight (<a href="#fig-pair" class="quarto-xref">Figure&nbsp;3</a>). The difference was 0.02 to 0.29 at the base and half spreads where the median coherence was 0.1 or more, by model and by coherence, and its size rests on the assumed spread.</p>
+<p>It follows that a fixed band about the average is not a statement of what the fleet does. In these fleets the average with plus or minus 0.1 on coherence held 41 percent of later flights on the box and 38 and 28 percent on the frames, from ten flights. At double and half the assumed spread the box figure was 27 and 61 percent. The interval from the flights themselves scored better than the fixed band from two flights up, which refutes the second half of H4.</p>
+<p>The comparison should not be read as a criticism of the standard’s tolerances. They apply from a reference coherence of 0.5 up and say how well a test is controlled. Over that range alone the box figures from ten flights were 33 percent for 0.1 on coherence and 60 percent for 10 degrees on phase. These are properties of the assumed fleets and not a finding about real flights.</p>
+<h3 id="phase">3.6 Phase</h3>
+<div id="fig-phase" class="quarto-float quarto-figure quarto-figure-center" alt="Four series against median coherence. At coherence below 0.5 the half arc is above 100 degrees on the frames; above 0.8 all four series are between about 7 and 24 degrees at the median." data="data/spread_by_coherence.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-phase-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="phase_spread">
+<img class="hf-static" src="figures/phase_spread.png" alt="Four series against median coherence. At coherence below 0.5 the half arc is above 100 degrees on the frames; above 0.8 all four series are between about 7 and 24 degrees at the median.">
+<p class="hf-figure-links">This figure: <a href="data/spread_by_coherence.csv" download="spread_by_coherence.csv">Data (CSV)</a> <a href="figures/phase_spread.png" download="phase_spread.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-phase-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Simulated, with no estimation error: the half arc about the average’s phase that holds 90 percent of flights, against the fleet’s median coherence. Markers are the median over pairs and lines; bars are the quartiles, not errors. Open loop, assumed fleets, scored line by line.
+</figcaption>
+</figure>
+</div>
+<p>Phase spreads widely where coherence is low (<a href="#fig-phase" class="quarto-xref">Figure&nbsp;4</a>). H3 was judged on whether pairs and lines with a median coherence under 0.3 could have an interval of 40 degrees or less. Most could not, so H3 stands at the base spread. At half the spread, 49.6 percent had one, against a refutation line of 50.</p>
+<p>The rule cannot be turned round. An interval of 40 degrees or less “in most places only above a coherence of 0.8” is not supported: on the box, 51 percent of entries between 0.5 and 0.8 already had one. What holds is that the share rises with coherence and is 85 to 91 percent above 0.8 at the base spread. Coherence is a guide and not a guarantee, because a resonance that lies on one side of a line in one unit and on the other side in the next swings the phase. The wide spread comes from the assumed difference between units: with the structure fixed and only the forces varying, every entry above a coherence of 0.5 on the box stayed within 40 degrees.</p>
+<p>A phase interval can be given the same kind of coverage as a coherence interval. From ten flights, the interval about the average’s phase held 89 percent on the box and 88 percent on the six-control frame. It is often too wide to use. On the box its half width was 62 degrees at a coherence of 0.5 to 0.8 and 28 degrees above 0.8. A joint region for coherence and phase was also tried. Its geometry was asserted and not proved, and it is not offered as a method.</p>
+<h3 id="intervals-on-pairs-do-not-make-a-matrix">3.7 Intervals on Pairs Do Not Make a Matrix</h3>
+<p>A tempting way to build an envelope is to put every pair at the upper end of its interval. With the averaged phases, that was not a valid matrix at any frequency line, on any of the three structures. Putting every pair at its median coherence was invalid at 92 percent of lines on the box and at 84 and 89 percent on the frames.</p>
+<p>The intervals also do not describe a flight. With intervals that each held exactly 90 percent, none of 4,000 flights was inside at every pair and every line. The intervals can be used to say how far a pair varied. A reference has to be built as a whole.</p>
+<h3 id="ten-flights-of-one-unit">3.8 Ten Flights of One Unit</h3>
+<p>Ten flights of one unit gave intervals that held 48 to 61 percent of the fleet’s flights, against 85 to 88 percent for ten flights of ten units. This comparison used a form of the log-odds interval with the estimation error removed and the spread shared between entries, which runs slightly low. The difference between the two cases is the result. The direction follows from the assumption that units differ, and the size follows from how much they were assumed to. In the author’s experience the number of units with instrumented records varies widely with the age of a system and with how many variants of it exist, and the general trend is toward few flights, fewer field tests, and more reliance on modeling, simulation and laboratory tests. The instrumentation for field and flight is usually set early and stays the same through a program.</p>
+<h2 id="an-envelope-of-the-whole-matrix">4. An Envelope of the Whole Matrix</h2>
+<h3 id="three-claims-under-one-name">4.1 Three Claims Under One Name</h3>
+<p>For one level, an envelope at 95/50 has one meaning. For a matrix there are at least three.</p>
+<ol type="1">
+<li><strong>Each channel.</strong> At each control, taken alone, the level reaches the fleet’s 95th percentile.</li>
+<li><strong>Each linear response.</strong> At each place whose motion is a weighted sum of the control motions, taken alone, the response reaches its own 95th percentile.</li>
+<li><strong>Whole flights.</strong> For 95 percent of flights, every such response is covered at the same time.</li>
+</ol>
+<p>The third can be tested without listing responses. A matrix E is said to <strong>dominate</strong> a flight’s matrix S when E - S is positive semi-definite, and this is the same as E giving at least as much response as S for every weighted sum of the controls. In the results below, whole flights are counted at one frequency line at a time: a flight counts as covered at a line if every linear response is covered at that line. Covering every line at once is a stronger claim still, and was not scored. For tests with several shakers, which of the three a specification means is not settled in practice. That is part of the reason for this work.</p>
+<p>The equivalence has two conditions. The controls must determine the response completely, and the test must turn control motion into response as the field did. A laboratory setup usually does not, and dominance then promises nothing. In an example with four controls, a thin margin and a laboratory transmission 10 percent off, 44 percent of responses were under, the worst by 3.3 dB.</p>
+<h3 id="what-can-be-shown-on-paper">4.2 What Can Be Shown on Paper</h3>
+<p><strong>The rebuild is exact in one case.</strong> If flights differ only by an overall level, each flight’s matrix is a number times one fixed matrix. The rebuilt matrix with the true limits is then the 95th percentile of that number times the fixed matrix, and every linear response is covered at 95 percent.</p>
+<p><strong>Outside that case its shortfall has no bound.</strong> Suppose 4 percent of flights are loud and coherent and the rest quiet and incoherent. The loud ones dominate the average, so it is coherent, while the 95th percentile is set by the quiet ones. At the difference of two controls, the rebuilt matrix is under the 95th percentile by 7.1 dB if the loud flights are 20 dB up, 26.2 dB if 40 dB up and 46.2 dB if 60 dB up. The first of these could occur in service records, when one rare loud event is in the average. A single flight can also be missed by a wide margin without any loss of the stated coverage. With two controls whose average coherence is 0.9, 0.99 or 0.999, an incoherent flight at the same levels stands 12.9, 23.0 or 33.0 dB above the rebuild at their difference; at the last two, more than 99 percent of flights are still covered.</p>
+<p><strong>Levels alone can guarantee whole flights, at a price.</strong> If nothing is known of the cross terms, a matrix with no cross terms and n times each level dominates every flight whose n levels it was built on. That is 10 log10(n) decibels: 3 dB for two controls and 10.8 dB for twelve. A fully coherent flight reaches the bound, so the mean factor cannot be less. At a stated coverage the price is higher, because all n levels must be under their limits together: 3.8 to 4.0 dB at two controls and 13.6 to 14.2 dB at twelve, in the simulated fleets.</p>
+<p><strong>One number restores an order.</strong> Given a fixed shape M, there is a least number c for which cM dominates a flight, and it is an ordinary scalar, computed as an eigenvalue. At one frequency line, a tolerance limit on that number is a tolerance limit on whole flights. A multiple of the mean that dominates a random matrix with a stated probability is published [AhlswedeWinter2002, as given in Malekian2024]. For a known mean and 95 percent, by this article’s arithmetic, that inequality asks for 16.0, 20.8 and 23.8 dB over the mean at 2, 6 and 12 controls. What is tested here is a version sized from the records.</p>
+<h3 id="six-candidates">4.3 Six Candidates</h3>
+<ul>
+<li><strong>Average plus 3 dB.</strong> The records’ average scaled up by 3 dB. This is what the package’s annex method gave when the test time was not shortened. The raise to the largest run’s level in Step 8 is then absent, so the results below are for the average plus 3 dB and not for the annex procedure with its Step 8.</li>
+<li><strong>Limit rebuild.</strong> Each channel at its 95/50 limit, the averaged coherence and phase kept (Section 1.3), with the package’s default settings.</li>
+<li><strong>Dominating matrix.</strong> The average times a number c.&nbsp;Each record is compared with the average of the others, which gives one value of c per record, and the 95/50 limit of those values in decibels is used. Leaving the record out matters, since a record cannot exceed N times an average it is part of. A second form first adds 10 percent to the average’s diagonal, called loading, which keeps c from being set by directions with almost no motion.</li>
+<li><strong>Levels-only bound.</strong> No cross terms, n times each channel’s limit, with the coverage shared out over the channels.</li>
+<li><strong>Least-trace matrix.</strong> The matrix with the smallest sum of levels that dominates every record.</li>
+<li><strong>Response set.</strong> The matrix nearest the average that meets a 95/50 limit at each control and at eight chosen points inside the article, predicted through a model.</li>
+</ul>
+<p>The last four are the study’s own scripts. The pre-release working state of the package did not contain them: its two ways of deriving a matrix from records were the annex method and the limit rebuild.</p>
+<div id="tbl-two" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-two-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Hypotheses of the second study with their verdicts, simulated and judged line by line at six controls and ten records; H3 with the fleet known, from 2 to 12 controls.
+</figcaption>
+<div aria-describedby="tbl-two-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 56%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">No.</th>
+<th style="text-align: left;">Hypothesis</th>
+<th style="text-align: left;">Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">H1</td>
+<td style="text-align: left;">The limit rebuild meets 95/50 at its controls and fails at held-out responses</td>
+<td style="text-align: left;">Refuted, for these fleets</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H2</td>
+<td style="text-align: left;">A dominating matrix sized by a scalar limit meets the claim at every held-out response</td>
+<td style="text-align: left;">Not refuted</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H3</td>
+<td style="text-align: left;">The price of dominance grows with the number of controls</td>
+<td style="text-align: left;">Not refuted</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H4</td>
+<td style="text-align: left;">A response set covers held-out responses more often than the rebuild and costs less than dominance</td>
+<td style="text-align: left;">Not refuted as worded; not supported as a benefit</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<h3 id="single-responses-the-methods-were-not-given">4.4 Single Responses the Methods Were Not Given</h3>
+<div id="fig-cost" class="quarto-float quarto-figure quarto-figure-center" alt="Six panels, box at left and frame at right, against 2 to 12 control channels. The average plus 3 dB is below the 50 percent line in all four confidence panels. The limit rebuild is near 50 percent line by line and between 62 and 95 over the whole band. The dominating matrices and the levels-only bound approach 100 percent and rise in cost with the number of controls." data="data/matrix_trials.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-cost-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="coverage_and_cost">
+<img class="hf-static" src="figures/coverage_and_cost.png" alt="Six panels, box at left and frame at right, against 2 to 12 control channels. The average plus 3 dB is below the 50 percent line in all four confidence panels. The limit rebuild is near 50 percent line by line and between 62 and 95 over the whole band. The dominating matrices and the levels-only bound approach 100 percent and rise in cost with the number of controls.">
+<p class="hf-figure-links">This figure: <a href="data/matrix_trials.csv" download="matrix_trials.csv">Data (CSV)</a> <a href="figures/coverage_and_cost.png" download="coverage_and_cost.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cost-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Simulated: six matrices built from ten records of ten units, judged at 50 held-out responses. Top, exploratory: confidence of reaching the 95th percentile of the whole-band mean square, accelerations and stresses together; the limit rebuild’s median stood 0.2 to 2.0 dB high on this score at ten records. Middle: the same line by line, the score the hypotheses were written on. The horizontal line is the 50 percent claimed. Bottom: median response over the true 95th percentile, line by line. Mean of two fleets per structure; open loop, assumed fleets.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-cost" class="quarto-xref">Figure&nbsp;5</a> shows every candidate that was scored both ways: all but the least-trace matrix, with both forms of the dominating matrix. The test response and the later flights go through the same laboratory transmission, so the figure judges the envelope and not the laboratory boundary.</p>
+<p><strong>The limit rebuild.</strong> Over the whole band, its confidence ran from 57 percent to 99 percent over every combination of controls and record count, against a claim of 50. Line by line, where it was expected to fail, it averaged 51 percent on both box fleets and 47 and 58 percent on the two frame fleets. Seven of the 96 combinations of fleet, controls and records were below 45 percent, and the worst single response was at 39 percent. H1 is refuted for these fleets. The two frame fleets lie on opposite sides of 50 because of the draw: differences below about 7 points mean nothing here.</p>
+<p>The higher figure is overtest, a response above the level claimed, and not better accuracy. Over the whole band the rebuild’s median response stood 0.2 to 4.2 dB above the true 95th percentile in every one of the 96 combinations, against -0.3 to +0.7 dB line by line. From three records to thirty this excess fell in all 24 pairs of fleet and control count, from 2.3 to 0.9 dB at the middle pair. The confidence rose in 23 of them, from 83 to 93 percent at the middle pair, because the scatter between trials shrank faster than the excess. A likely reason is that limits set at each line’s own 95th percentile add up to more than the 95th percentile of the band, because few flights are loud at every line at once. Limits estimated from few records may add to it. Neither was tested separately. These figures pool 20 accelerations and 30 stresses. On the stresses alone the whole-band confidence was 56 to 99 percent, and 3 to 43 percent for the average plus 3 dB. All the whole-band confidences are exploratory.</p>
+<p>This result has a condition attached. In these fleets 70 to 81 percent of the variance of the levels was common to all controls at a line, which is close to the case the rebuild covers exactly. An exploratory fleet with no overall flight level and larger changes of each source gave 54 percent on the box and 47 on the frame, but still had 51 and 63 percent of its level variance in common. How the rebuild behaves where the pattern changes more than the level remains untested on these structures. In practice the answer depends on which flight profiles were flown (Section 2.2).</p>
+<p><strong>The average plus 3 dB.</strong> It was not a 95/50 limit. Its confidence was 8 to 36 percent line by line over all combinations, and below 50 percent over the whole band in every one, 5 to 47 percent. With these spreads the records’ average sat 3.5 to 4.1 dB under the true 95th percentile at six controls and ten records, so 3 dB does not close the gap. The annex does not call its result a 95/50 limit.</p>
+<p><strong>The dominating matrix.</strong> It met the claim at every held-out response. The worst single response over all combinations was at 80 percent, line by line. Its own claim, 95 percent of flights covered at a line, was met in 55 to 71 percent of cases at six controls and ten records, against 50. A case is one trial at one line. Over every combination with one record per unit the range was 44 to 88 percent. It passes at single responses by overshooting: at six controls and ten records a typical response stood 3.7 to 6.3 dB above its true 95th percentile, by fleet and by loading.</p>
+<p><strong>The response set.</strong> It covered held-out responses more often than the rebuild, 73 to 81 percent against 50 to 57 line by line at six controls and ten records, and cost 1.3 to 1.6 dB at a typical response. H4 therefore stands as it was written. The comparison was unfair to the rebuild, which was cheaper. When the rebuild was raised by one number to the same typical price, it did better in all 28 combinations tried, at 79 to 89 percent against 73 to 81 at the main settings. At the main settings, a rebuild simply asked for 95/75 in place of 95/50 reached 77 to 82 percent at a cost of 1.1 to 1.4 dB.</p>
+<p>At six controls and ten records, a 3 percent error in the natural frequencies of the response set’s model moved its confidence by 0.8 points or less over five draws of the error; over all 110 settings, with one draw, the largest change was 1.7 points. That says little about models, since limits at the controls alone already gave 64 to 77 percent.</p>
+<h3 id="whole-flights-one-line-at-a-time">4.5 Whole Flights, One Line at a Time</h3>
+<div id="fig-meanings" class="quarto-float quarto-figure quarto-figure-center" alt="Two panels against 2 to 12 control channels. Coverage of one held-out response stays at 95 percent. Coverage of every control at once and of all 50 responses at once falls to between 82 and 85. Coverage of every linear response at once falls from about 89 percent at two controls to 19 on the box and 11 on the frame at twelve." data="data/rebuild_whole_flights.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-meanings-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="three_meanings">
+<img class="hf-static" src="figures/three_meanings.png" alt="Two panels against 2 to 12 control channels. Coverage of one held-out response stays at 95 percent. Coverage of every control at once and of all 50 responses at once falls to between 82 and 85. Coverage of every linear response at once falls from about 89 percent at two controls to 19 on the box and 11 on the frame at twelve.">
+<p class="hf-figure-links">This figure: <a href="data/rebuild_whole_flights.csv" download="rebuild_whole_flights.csv">Data (CSV)</a> <a href="figures/three_meanings.png" download="three_meanings.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-meanings-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Simulated, exploratory: share of flights covered by the limit rebuild when the whole fleet is known, so that no sampling error remains. Four meanings of “covered” for the same matrix. The grey line marks 95 percent. Open loop, assumed fleets, one fleet per structure, counted line by line.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-meanings" class="quarto-xref">Figure&nbsp;6</a> takes sampling error away by giving the rebuild the fleet’s true limits and true average. What is left is the difference between the claims. This part was added after a short check run had been read and is exploratory.</p>
+<p>At one held-out response the rebuilt matrix covers 95 percent of flights at any number of controls. At all 50 held-out responses at once it covers 82 to 86 percent, at six or twelve controls. At every linear response at once it covers 52 to 57 percent of flights at six controls and 10 to 19 percent at twelve. All four numbers are coverages of the same matrix at the same frequency lines.</p>
+<p>Part of the last figure comes from combinations of controls that hardly move. <a href="#tbl-loading" class="quarto-xref">Table&nbsp;4</a> adds a small amount to the diagonal, which forgives a shortfall in them. The share at twelve controls rises, and stays well short of 95 percent.</p>
+<div id="tbl-loading" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-loading-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4: Simulated, exploratory: percent of flights for which the limit rebuild covers every linear response at a line, whole fleet known; two fleets per structure, line by line.
+</figcaption>
+<div aria-describedby="tbl-loading-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="table-wrap" style="--cols: 5">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Added share</th>
+<th>Box, 6 controls</th>
+<th>Box, 12</th>
+<th>Frame, 6</th>
+<th>Frame, 12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>None</td>
+<td>57, 57</td>
+<td>19, 19</td>
+<td>55, 52</td>
+<td>11, 10</td>
+</tr>
+<tr class="even">
+<td>1 % (20 dB down)</td>
+<td>62, 62</td>
+<td>42, 43</td>
+<td>63, 61</td>
+<td>40, 37</td>
+</tr>
+<tr class="odd">
+<td>10 %</td>
+<td>75, 75</td>
+<td>63, 64</td>
+<td>77, 75</td>
+<td>64, 61</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+<h3 id="the-price-of-covering-whole-flights-one-line-at-a-time">4.6 The Price of Covering Whole Flights, One Line at a Time</h3>
+<div id="fig-price" class="quarto-float quarto-figure quarto-figure-center" alt="Two panels. In each, the curves of the box and the frame rise with the number of controls, the open markers above the filled ones of the same structure. The curves in the right panel are lower." data="data/matrix_known_fleet.csv data/matrix_trials.csv">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-price-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="hf-figure hf-figure-given" data-figure="price_of_dominance">
+<img class="hf-static" src="figures/price_of_dominance.png" alt="Two panels. In each, the curves of the box and the frame rise with the number of controls, the open markers above the filled ones of the same structure. The curves in the right panel are lower.">
+<p class="hf-figure-links">This figure: <a href="data/matrix_known_fleet.csv" download="matrix_known_fleet.csv">matrix_known_fleet.csv</a> <a href="data/matrix_trials.csv" download="matrix_trials.csv">matrix_trials.csv</a> <a href="figures/price_of_dominance.png" download="price_of_dominance.png">Picture (PNG)</a></p>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-price-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7: Simulated: the level of the dominating matrix over each channel’s true 95th percentile, averaged over the channels, in decibels, against the number of controls; the median over lines, and over trials for ten records. Left: the average times a number. Right: with 10 percent added to the average’s diagonal first. Filled markers: whole fleet known. Open markers: from ten records. The plain line is 10 log10 of the number of controls. Open loop, assumed fleets, one fleet per structure, line by line.
+</figcaption>
+</figure>
+</div>
+<p>Covering whole flights has a price, and it grows with the number of controls (<a href="#fig-price" class="quarto-xref">Figure&nbsp;7</a>). The figure shows it on the levels at the controls; the numbers below are at a typical held-out response. With the fleet known, the dominating matrix put a typical response 1.1 to 1.4 dB over its 95th percentile at two controls and 7.4 to 8.0 dB at twelve. Estimating from records costs more. From ten records at twelve controls the price was 10.4 to 11.3 dB, and from three records 20.8 to 22.0 dB.</p>
+<p>Loading the diagonal by 10 percent cut the ten-record figure to 4.8 to 6.1 dB. Much of the price is therefore paid in directions with almost no motion. The 10 percent was fixed beforehand and not varied.</p>
+<p>The least-trace matrix is the nearest thing to “the largest of the records” that is still a valid matrix. It does not cover whole flights at these record counts: at twelve controls and 30 records it dominated 62 to 66 percent of later flights at a line. For one level, 14 records are enough for the largest to be a 95/50 limit with no assumption about the distribution (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.95</mn><mn>14</mn></msup><mo>=</mo><mn>0.51</mn></mrow><annotation encoding="application/x-tex">1 - 0.95^{14} = 0.51</annotation></semantics></math>). For the least-trace matrix the count that is sure to be enough is much larger. That matrix is the solution of a convex problem with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math> real unknowns, so the bound of Campi and Garatti applies [CampiGaratti2008]. For independent records, each from a different unit, it gives 74 records at two controls, 714 at six and 2,874 at twelve, at one frequency line (this article’s arithmetic). These counts are sufficient and not shown to be necessary. They concern new records as measured, estimation error included, and do not size the average times a number.</p>
+<h3 id="records-are-not-units">4.7 Records Are Not Units</h3>
+<p>Eight records from two units, four flights each, were compared with eight records from eight units, at six controls. On the box the rebuild’s whole-band confidence fell from 88 and 89 percent to 64 and 70 on the two fleets. On the frame it fell from 61 and 74 to 59 and 68. On the stresses alone it fell from 85 and 87 to 59 and 66 percent on the box, and from 60 and 72 to 58 and 66 on the frame. These whole-band figures are exploratory, and the rebuild’s median stood 0.3 to 1.8 dB high in the pooled ones. The dominating matrix lost its own claim: with two units, it covered 95 percent of flights at a line in only 8 to 49 percent of cases, against the 50 claimed. Records from a few units cannot be counted as independent records. The effect was large on the box and small on the frame.</p>
+<h3 id="the-envelope-does-not-replace-the-boundary">4.8 The Envelope Does Not Replace the Boundary</h3>
+<p>All results so far judge a matrix by later flights passed through the laboratory’s own transmission. The study also compared the test with what the field did at the same places, at six controls and ten records. On the box, with the free component on up to six point shakers, every candidate judged fell short of the field’s 95th percentile, by 7.8 to 20 dB at the median. On the frame every one exceeded it, by 1.5 to 13 dB.</p>
+<p>An envelope at the controls did not make up for a change of boundary, in either direction. The sizes belong to these two laboratory setups and to one smoothing weight in the calculation of the drives. With that weight near zero, the rebuild’s figure moved from -18.6 to -13.1 dB on the box and from +2.4 to +12.6 dB on the frame.</p>
+<h2 id="what-a-specification-can-state">5. What a Specification Can State</h2>
+<p>The points below follow from the results, within their limits. They are this project’s proposals and are not standard practice.</p>
+<ol type="1">
+<li><strong>Keep the average as the shape and scale it whole.</strong> Raise levels with D S D, so that coherence and phase are held and the matrix stays valid.</li>
+<li><strong>Say what the number covers.</strong> If the levels are 95/50 limits, write “95/50 at each control channel”. Do not write “95/50” of the matrix. A limit rebuild may be described as having held close to 95/50 at single responses in simulated fleets that varied mostly in level.</li>
+<li><strong>Do not call the average plus 3 dB a 95/50 level.</strong> It is a mean with a margin.</li>
+<li><strong>Flag where the flights disagree on coherence, and state no range.</strong> The software and this project’s guidance mark the pairs and lines where the measured flights disagree, and offer no coherence interval. An interval such as the one on the log-odds studied here remains an analysis aid. It is not a limit, and its ends are not to be assembled into a reference.</li>
+<li><strong>Require a phase only where the flights agree on one.</strong> Judge this from the flights’ own phases and not from a coherence floor alone.</li>
+<li><strong>Count units beside records.</strong> State both when they differ.</li>
+<li><strong>Use a dominating matrix only when whole flights must be covered</strong>, state its price in decibels beside it, and say that the coverage is counted one frequency line at a time.</li>
+</ol>
+<p>How much margin to add is a separate question, as is how records of different severity and duration are combined. Both are the subject of a companion article, “What a 3 dB Margin Does to Stress, and How Several Events Combine by Damage, in a Multi-Shaker Random Specification: A Simulation Study” (Hertzforge Journal 1, 2026-028) [Cross-Margin].</p>
+<p>In the pre-release working state of the package that the studies used, the limit rebuild stated its limit for each channel, as “normal tolerance limit P95/50” with its factor and the number of records. It counted records and gave no warning when the units were fewer. On coherence and phase its documentation said only that it was silent on their spread between records. It offered no coherence interval, and it did not mark where the flights disagreed: the marking in point 4 was decided after the studies and was not part of that state.</p>
+<h2 id="open-questions">6. Open Questions</h2>
+<ul>
+<li><strong>How real fleets vary.</strong> The spread of coherence and phase between flights and units, and the share of it that is overall level, decide most of the numbers above. A public set of repeated records with four or more control channels would settle it.</li>
+<li><strong>A fleet whose pattern changes.</strong> A joint that is loose on some units, or a second operating condition, is where the rebuild may fail.</li>
+<li><strong>Loading.</strong> The 10 percent used here cut the price of dominance by several decibels. Its effect should be mapped before it is recommended.</li>
+<li><strong>Low coherence set to zero.</strong> The pre-release working state of the package set coherences that could be noise to zero by default. A pair was set to zero at a line where its averaged coherence was under the level that noise alone exceeds 5 percent of the time for the number of averages behind it. Where the matrix was then not valid, every cross term at that line was reduced by one factor until it was. The repair acted on up to 76 percent of lines. Confidence at held-out responses moved by less than one point, but the share of flights the rebuild covered at a line fell in all 16 combinations at 12 controls, in the largest case there from 14.0 to 10.0 percent and with ten records on one box fleet from 6.4 to 2.5 percent.</li>
+</ul>
+<h2 id="limits">7. Limits</h2>
+<ul>
+<li>Every result is simulated and open loop. No controller, no hardware and no measured record is involved.</li>
+<li>Two families of linear models were used, with one box, two frames in the first study and one in the second. Nonlinear structures, non-Gaussian vibration and correlated instrument noise were not tested.</li>
+<li>The spreads between units and flights were assumed. The shares in Section 3.5 and the sizes in Sections 3.8, 4.7 and 4.8 depend directly on them or on the setup.</li>
+<li>The first study speaks of one pair at one line. The second speaks of averages over responses and lines: a mean confidence of 50 percent includes lines below it. At six controls and ten records, 8 to 26 percent of single response-and-line entries were below 45 percent.</li>
+<li>The fleet’s “true” 95th percentile has a standard error of about 0.16 dB. It is the same for every method, so comparisons between methods are not affected.</li>
+<li>Response density was judged. Fatigue damage, peak response and clearance between parts were not. No third-octave score exists for either study.</li>
+<li>The whole-flight results of Section 4.5 and all whole-band confidences are exploratory. The whole-band confidences include the overtest described in Section 4.4.</li>
+</ul>
+<p>Methods are published for research and use at the reader’s own risk. Whoever applies one to a test is responsible for protecting the equipment.</p>
+<h2 id="data-and-code">Data and Code</h2>
+<p>The figures and tables rest on the result tables in this article’s <code>data/</code> folder. The scripts that draw the figures and check the numbers from those tables are in its <code>code/</code> folder, with the scripts of both studies and of the separate checks. The hypotheses and the conditions that would refute them were written before the scored runs (Section 2). The design logs and the reviews of the studies are not released.</p>
+<p>The studies used a pre-release working state of Hertzforge’s Specify package, which was in development and not yet public when this version was published. The behavior described in this article is that of the pre-release state and may differ in the release, which a later version of this article will name.</p>
+<p>The code is under the MIT license; the data under CC BY 4.0.</p>
+<h2 class="unnumbered" id="how-this-was-made">How This Was Made</h2>
+<p>The searches, the reading of the sources, the design of the two studies, the simulation code, the analysis, the figures and the text were done with Claude Code, an AI coding assistant running Anthropic’s Claude Fable and Claude Opus models, under Kevin Cross’s direction. The checks of the calculations and of this text were also made with it. The author is responsible for every word, number and line of code.</p>
+<h2 class="unnumbered" id="acknowledgments">Acknowledgments</h2>
+<p>The frame structures are those of the Hertzforge Open Benchmark Set. The box model follows the Box and Removable Component, whose designers made it public.</p>
+<h2 class="unnumbered" id="references">References</h2>
+<p>The key in brackets is the one used in the text. Each entry says how far the source was read.</p>
+<ul>
+<li>[AhlswedeWinter2002] R. Ahlswede, A. Winter, “Strong converse for identification via quantum channels,” IEEE Transactions on Information Theory 48(3), 569-579, 2002, <a href="https://doi.org/10.1109/18.985947">doi:10.1109/18.985947</a>. Not read; cited as given by Malekian and Ramdas.</li>
+<li>[BARC] Society for Experimental Mechanics, Dynamic Substructuring Focus Group, “BARC” (wiki page). <a href="https://wiki.sem.org/wiki/BARC" class="uri">https://wiki.sem.org/wiki/BARC</a>. Not read for this article; the address is the one recorded with the box model.</li>
+<li>[Behling2027] M. Behling, B. Bahr, M. S. Allen, R. Mayes, W. DeLima, “Damage Metric-Based Vibration Testing of a Rocket Component,” KCNSC-614-8417, for IMAC-XLV, February 2027. OSTI 17428868. <a href="https://www.osti.gov/servlets/purl/17428868" class="uri">https://www.osti.gov/servlets/purl/17428868</a>. Read in part.</li>
+<li>[CampiGaratti2008] M. C. Campi, S. Garatti, “The Exact Feasibility of Randomized Solutions of Uncertain Convex Programs,” SIAM Journal on Optimization 19(3), 1211-1230, 2008, <a href="https://doi.org/10.1137/07069821X">doi:10.1137/07069821X</a>. <a href="https://garatti.faculty.polimi.it/Publications/Journals/2008_campi-garatti.pdf">https://garatti.faculty.polimi.it/<wbr>Publications/<wbr>Journals/<wbr>2008_campi-garatti.pdf</a>. Read in part (Sections 1 and 2, author’s copy).</li>
+<li>[Cap2010] J. S. Cap, D. G. Tipton, D. O. Smallwood, “The Derivation of Random Vibration Specifications from Field Test Data for Use with a Six Degree-of-Freedom Shaker Test,” 80th Shock and Vibration Symposium, October 2009, SAND2010-0918C, OSTI 1121914. <a href="https://www.osti.gov/biblio/1121914" class="uri">https://www.osti.gov/biblio/1121914</a>. Read in full.</li>
+<li>[Cross-Margin] K. Cross, “What a 3 dB Margin Does to Stress, and How Several Events Combine by Damage, in a Multi-Shaker Random Specification: A Simulation Study,” Hertzforge Journal 1, 2026-028, version 1, 2026, <a href="https://doi.org/10.5281/zenodo.25618636">doi:10.5281/zenodo.25618636</a>.</li>
+<li>[Cross-Survey] K. Cross, “Deriving a Vibration or Shock Test Specification From Data: What Is Published, and Where It Stops,” Hertzforge Journal 1, 2026-025, version 1, 2026, <a href="https://doi.org/10.5281/zenodo.25618630">doi:10.5281/zenodo.25618630</a>.</li>
+<li>[Edwards2014] T. S. Edwards, “Probability of Future Observations Exceeding One-Sided, Normal, Upper Tolerance Limits,” Journal of Spacecraft and Rockets 52(2), 622-625, 2015, <a href="https://doi.org/10.2514/1.A33029">doi:10.2514/1.A33029</a>; read as the manuscript SAND2014-3537J, 2014. <a href="https://www.osti.gov/servlets/purl/1143180" class="uri">https://www.osti.gov/servlets/purl/1143180</a>. Manuscript read in full.</li>
+<li>[EnochsonGoodman1965] L. D. Enochson, N. R. Goodman, “Gaussian Approximations to the Distribution of Sample Coherence,” AFFDL-TR-65-57, June 1965, AD0620987. <a href="https://archive.org/details/DTIC_AD0620987" class="uri">https://archive.org/details/DTIC_AD0620987</a>. Read in full.</li>
+<li>[Hargreaves2024] Hargreaves, Underwood, “Confidence limits for coherence: toward a better understanding of its use as a diffuse field metric for quantifying the quality of Direct Field Acoustic Noise (DFAN) Testing systems,” 2024. <a href="https://salford-repository.worktribe.com/output/3243565">https://salford-repository.worktribe.com/<wbr>output/<wbr>3243565</a>. Abstract only; the repository’s record could not be checked.</li>
+<li>[Humeniuk2026] A. Humeniuk, G. Jarry-Bolduc, P. Pascua, N. Williams, “An algorithm to exactly compute minimal upper bounds in the Loewner order,” arXiv:2606.18173, 2026. <a href="https://arxiv.org/abs/2606.18173" class="uri">https://arxiv.org/abs/2606.18173</a>. Read in part.</li>
+<li>[Krafty2017] R. T. Krafty, O. Rosen, D. S. Stoffer, D. J. Buysse, M. H. Hall, “Conditional Spectral Analysis of Replicated Multiple Time Series With Application to Nocturnal Physiology,” Journal of the American Statistical Association 112(520), 1405-1416, 2017, <a href="https://doi.org/10.1080/01621459.2017.1281811">doi:10.1080/01621459.2017.1281811</a>. <a href="https://arxiv.org/abs/1502.03153" class="uri">https://arxiv.org/abs/1502.03153</a>. Read in part (arXiv version).</li>
+<li>[Malekian2024] R. Malekian, A. Ramdas, “Matrix Concentration: Order versus Anti-order,” arXiv:2408.05998, 2024. <a href="https://arxiv.org/abs/2408.05998" class="uri">https://arxiv.org/abs/2408.05998</a>. Read in part (Sections 1 and 2).</li>
+<li>[MIL810H] U.S. Department of Defense, MIL-STD-810H with Change 1, “Environmental Engineering Considerations and Laboratory Tests,” 18 May 2022 (base issue 31 January 2019), Method 527.2. <a href="https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=35978">https://quicksearch.dla.mil/<wbr>qsDocDetails.aspx?ident_number=35978</a>. Read in part (Method 527.2, the paragraphs cited, Change 1 text).</li>
+<li>[NASA7005] NASA, NASA-HDBK-7005, “Dynamic Environmental Criteria,” 13 March 2001. <a href="https://www.vibrationdata.com/tutorials2/NASA7005.pdf">https://www.vibrationdata.com/<wbr>tutorials2/<wbr>NASA7005.pdf</a>. Read in part.</li>
+<li>[Nuttall1980] A. H. Nuttall, “Approximations to the Cumulative Distribution Function of the Magnitude-Squared Coherence Estimate,” NUSC Technical Report 6327, 25 August 1980, ADA091539. <a href="https://archive.org/details/DTIC_ADA091539" class="uri">https://archive.org/details/DTIC_ADA091539</a>. Read in part.</li>
+<li>[obs2026] K. Cross, “The Open Benchmark Set: Public Test Problems, a Fair Run and a Scorecard for Multi-Shaker Control Laws,” Hertzforge Journal 1, 2026-008, 2026, <a href="https://doi.org/10.5281/zenodo.24311105">doi:10.5281/zenodo.24311105</a>.</li>
+<li>[obsdata2026] K. Cross, “Hertzforge Open Benchmark Set: MIMO Random Suite,” version 0.2, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.24310742">doi:10.5281/zenodo.24310742</a>.</li>
+<li>[Rohe2019] D. P. Rohe, R. A. Schultz, T. F. Schoenherr, T. J. Skousen, R. J. Jones, “Comparison of Multi-Axis Testing of the BARC Structure with Varying Boundary Conditions,” IMAC XXXVII, pp.&nbsp;179-193, 2019, <a href="https://doi.org/10.1007/978-3-030-12676-6_17">doi:10.1007/978-3-030-12676-6_17</a>, SAND2018-11867C, OSTI 1593065. <a href="https://www.osti.gov/biblio/1593065" class="uri">https://www.osti.gov/biblio/1593065</a>. Read in part.</li>
+<li>[SchultzNelson2022] R. Schultz, G. Nelson, “Techniques for Modifying MIMO Random Vibration Specifications,” IMAC XL, pp.&nbsp;71-83, 2022, <a href="https://doi.org/10.1007/978-3-031-05415-0_7">doi:10.1007/978-3-031-05415-0_7</a>, SAND2021-12857C, OSTI 1892146. <a href="https://www.osti.gov/biblio/1892146" class="uri">https://www.osti.gov/biblio/1892146</a>. Read in part.</li>
+<li>[Smallwood2007] D. O. Smallwood, “Multiple-Input Multiple-Output (MIMO) Linear Systems Extreme Inputs/Outputs,” Shock and Vibration 14(2), 107-131, 2007, <a href="https://doi.org/10.1155/2007/701837">doi:10.1155/2007/701837</a>. Read in part.</li>
+<li>[Smallwood2013] D. O. Smallwood, “The challenges of multiple input vibration testing and analysis,” slides, SAND2013-4419C, May 2013, OSTI 1095931. <a href="https://www.osti.gov/biblio/1095931" class="uri">https://www.osti.gov/biblio/1095931</a>. Read in part.</li>
+<li>[Watts2024] A. Watts, T. Thompson, D. Harvey, “Confidence Intervals on Multivariate Normal Quantiles for Environmental Specification Development in Multi-axis Shock and Vibration Testing,” arXiv:2404.06565, 2024. <a href="https://arxiv.org/abs/2404.06565" class="uri">https://arxiv.org/abs/2404.06565</a>. Read in part.</li>
+</ul>
+<h2 class="unnumbered" id="implemented-in">Implemented In</h2>
+<p>Hertzforge’s Specify package, in development and not yet public when this version was published (https://github.com/Hertzforge/Hertzforge). A later version of this article will name the release that carries it.</p>
+<h2 class="unnumbered" id="version-history">Version History</h2>
+<p><strong>Version 1, 2026-12-24.</strong> DOI <a href="https://doi.org/10.5281/zenodo.25618634">10.5281/zenodo.25618634</a>. First published.</p>
+<div id="hf-history-later"></div>
+
+<section class="hf-end" id="hf-reviews"><h2>Reviews</h2><p>Review is public and signed, and stays open after publication.</p><div id="hf-reviews-static"><p>No invited review had been posted when this version was published.</p><p>Reviews posted since are listed at <a href="https://hertzforge.com/journal/2026-027/">https://hertzforge.com/journal/2026-027/</a>.</p></div><div id="hf-reviews-live"></div></section>
+<p class="hf-license" id="hf-license">Copyright 2026 Kevin Cross. Text, figures and data <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; code <a href="https://opensource.org/license/mit" rel="license noopener">MIT</a>.<br>Methods are published for research. Anyone who applies one to a test is responsible for protecting the equipment and the article under test.</p>
+</div></div></div></article></main>
+<footer class="site-footer dark"><svg class="trace" viewbox="0 0 1200 100" preserveaspectratio="none" aria-hidden="true" focusable="false"><path class="trace-glow" d="M0.0 50.0L1.7 49.8L3.3 50.9L5.0 52.4L6.7 53.7L8.3 54.4L10.0 54.3L11.7 53.4L13.3 52.2L15.0 51.0L16.7 50.1L18.3 49.4L20.0 49.1L21.7 48.7L23.3 48.2L25.0 47.4L26.7 46.5L28.3 45.7L30.0 45.4L31.7 45.6L33.3 46.4L35.0 47.7L36.7 49.2L38.3 50.4L40.0 51.4L41.7 51.9L43.3 52.1L45.0 52.3L46.7 52.7L48.3 53.4L50.0 54.4L51.7 55.4L53.3 56.2L55.0 56.5L56.7 56.4L58.3 56.1L60.0 55.8L61.7 55.8L63.3 56.2L65.0 57.0L66.7 57.8L68.3 58.2L70.0 58.0L71.7 57.0L73.3 55.5L75.0 54.0L76.7 53.1L78.3 53.1L80.0 53.9L81.7 55.2L83.3 56.1L85.0 55.8L86.7 53.6L88.3 49.5L90.0 44.1L91.7 38.5L93.3 34.0L95.0 31.8L96.7 32.6L98.3 36.2L100.0 41.5L101.7 47.2L103.3 52.0L105.0 54.9L106.7 55.6L108.3 54.7L110.0 53.2L111.7 52.2L113.3 52.2L115.0 53.2L116.7 54.5L118.3 55.0L120.0 53.6L121.7 49.9L123.3 44.3L125.0 38.1L126.7 32.8L128.3 30.2L130.0 31.3L131.7 36.0L133.3 42.9L135.0 50.2L136.7 55.6L138.3 57.5L140.0 55.4L141.7 50.3L143.3 43.9L145.0 38.5L146.7 36.0L148.3 37.3L150.0 42.0L151.7 48.4L153.3 54.3L155.0 57.8L156.7 57.6L158.3 54.0L160.0 48.4L161.7 42.8L163.3 39.6L165.0 40.1L166.7 44.4L168.3 51.3L170.0 58.7L171.7 64.0L173.3 65.3L175.0 62.1L176.7 54.8L178.3 45.5L180.0 36.6L181.7 30.5L183.3 28.7L185.0 31.7L186.7 38.5L188.3 47.4L190.0 56.4L191.7 63.6L193.3 67.7L195.0 68.4L196.7 66.1L198.3 61.4L200.0 55.4L201.7 48.9L203.3 42.7L205.0 37.4L206.7 33.6L208.3 31.8L210.0 32.3L211.7 35.3L213.3 40.3L215.0 46.5L216.7 52.6L218.3 57.2L220.0 59.4L221.7 58.8L223.3 55.8L225.0 52.0L226.7 49.2L228.3 49.0L230.0 52.6L231.7 59.8L233.3 69.4L235.0 79.2L236.7 86.9L238.3 90.5L240.0 88.9L241.7 82.5L243.3 72.7L245.0 61.7L246.7 51.7L248.3 44.3L250.0 40.2L251.7 39.2L253.3 40.6L255.0 43.1L256.7 46.1L258.3 49.3L260.0 52.6L261.7 56.2L263.3 59.9L265.0 63.1L266.7 64.6L268.3 63.3L270.0 58.2L271.7 49.5L273.3 38.4L275.0 27.4L276.7 19.4L278.3 16.9L280.0 21.1L281.7 31.7L283.3 46.2L285.0 61.0L286.7 72.2L288.3 76.9L290.0 74.0L291.7 64.8L293.3 52.3L295.0 40.7L296.7 33.6L298.3 33.0L300.0 38.8L301.7 48.5L303.3 58.4L305.0 64.4L306.7 63.6L308.3 55.6L310.0 42.0L311.7 26.5L313.3 13.4L315.0 6.5L316.7 7.6L318.3 16.4L320.0 30.2L321.7 45.3L323.3 57.7L325.0 64.5L326.7 64.6L328.3 59.1L330.0 50.4L331.7 41.5L333.3 35.4L335.0 33.5L336.7 36.0L338.3 42.1L340.0 49.9L341.7 57.7L343.3 64.3L345.0 68.9L346.7 71.6L348.3 72.7L350.0 72.1L351.7 69.9L353.3 65.7L355.0 59.2L356.7 50.4L358.3 40.2L360.0 29.9L361.7 21.4L363.3 16.2L365.0 15.6L366.7 19.4L368.3 26.5L370.0 34.9L371.7 42.4L373.3 47.3L375.0 48.8L376.7 47.3L378.3 44.4L380.0 41.7L381.7 41.0L383.3 43.3L385.0 48.4L386.7 55.3L388.3 62.5L390.0 68.5L391.7 72.1L393.3 73.0L395.0 71.5L396.7 68.3L398.3 64.1L400.0 59.5L401.7 54.7L403.3 49.9L405.0 45.2L406.7 41.5L408.3 39.7L410.0 41.0L411.7 46.5L413.3 56.0L415.0 68.5L416.7 81.7L418.3 92.5L420.0 98.1L421.7 96.4L423.3 87.4L425.0 72.8L426.7 56.0L428.3 40.9L430.0 31.1L431.7 28.6L433.3 33.0L435.0 42.3L436.7 52.7L438.3 60.7L440.0 63.9L441.7 61.7L443.3 55.5L445.0 48.3L446.7 43.4L448.3 43.1L450.0 48.0L451.7 56.3L453.3 65.1L455.0 70.8L456.7 70.5L458.3 63.6L460.0 51.4L461.7 37.4L463.3 25.7L465.0 20.1L466.7 22.3L468.3 31.7L470.0 45.4L471.7 59.3L473.3 69.0L475.0 71.7L476.7 66.8L478.3 55.9L480.0 42.4L481.7 30.2L483.3 22.5L485.0 20.8L486.7 24.5L488.3 31.5L490.0 38.8L491.7 43.7L493.3 44.9L495.0 42.7L496.7 38.6L498.3 34.9L500.0 33.8L501.7 36.2L503.3 41.8L505.0 49.1L506.7 56.0L508.3 60.6L510.0 61.9L511.7 59.9L513.3 55.9L515.0 51.4L516.7 48.0L518.3 46.7L520.0 47.5L521.7 49.6L523.3 51.7L525.0 52.9L526.7 52.9L528.3 51.7L530.0 50.1L531.7 49.1L533.3 49.1L535.0 49.9L536.7 50.8L538.3 50.7L540.0 48.5L541.7 44.0L543.3 37.5L545.0 30.3L546.7 24.0L548.3 20.0L550.0 19.1L551.7 21.1L553.3 25.1L555.0 29.6L556.7 33.5L558.3 36.0L560.0 37.6L561.7 39.3L563.3 42.3L565.0 47.7L566.7 55.7L568.3 65.5L570.0 75.5L571.7 83.9L573.3 89.0L575.0 90.4L576.7 88.2L578.3 83.9L580.0 78.7L581.7 73.7L583.3 69.3L585.0 64.8L586.7 59.2L588.3 51.4L590.0 41.6L591.7 30.8L593.3 21.7L595.0 17.2L596.7 19.8L598.3 30.6L600.0 48.3L601.7 69.4L603.3 88.8L605.0 101.6L606.7 104.1L608.3 95.1L610.0 76.9L611.7 54.3L613.3 33.5L615.0 20.3L616.7 18.3L618.3 28.1L620.0 46.6L621.7 68.6L623.3 87.9L625.0 99.3L626.7 100.1L628.3 90.6L630.0 74.1L631.7 55.2L633.3 38.9L635.0 28.7L636.7 25.8L638.3 29.1L640.0 35.8L641.7 42.6L643.3 46.8L645.0 47.2L646.7 44.1L648.3 39.3L650.0 34.8L651.7 32.3L653.3 32.5L655.0 34.9L656.7 38.2L658.3 40.9L660.0 42.2L661.7 42.0L663.3 41.1L665.0 40.8L666.7 42.2L668.3 45.7L670.0 50.5L671.7 55.2L673.3 58.1L675.0 57.7L676.7 53.9L678.3 47.5L680.0 40.6L681.7 35.6L683.3 34.6L685.0 38.5L686.7 46.7L688.3 57.1L690.0 67.0L691.7 73.5L693.3 74.8L695.0 70.5L696.7 61.6L698.3 50.3L700.0 39.2L701.7 30.3L703.3 25.1L705.0 23.8L706.7 25.6L708.3 29.2L710.0 33.4L711.7 37.1L713.3 39.8L715.0 41.5L716.7 42.3L718.3 42.3L720.0 41.6L721.7 40.3L723.3 38.6L725.0 37.2L726.7 36.9L728.3 38.6L730.0 42.9L731.7 49.5L733.3 57.3L735.0 64.2L736.7 67.8L738.3 66.0L740.0 58.2L741.7 45.3L743.3 30.2L745.0 17.0L746.7 9.9L748.3 12.1L750.0 24.4L751.7 45.1L753.3 69.7L755.0 92.7L756.7 108.8L758.3 114.1L760.0 107.7L761.7 91.7L763.3 70.5L765.0 49.6L766.7 33.9L768.3 26.3L770.0 27.3L771.7 34.9L773.3 45.4L775.0 54.9L776.7 60.7L778.3 61.8L780.0 59.1L781.7 55.0L783.3 52.1L785.0 52.1L786.7 55.5L788.3 61.2L790.0 66.9L791.7 70.6L793.3 70.7L795.0 67.2L796.7 61.7L798.3 56.4L800.0 53.7L801.7 55.1L803.3 60.3L805.0 67.8L806.7 74.8L808.3 78.4L810.0 76.9L811.7 69.7L813.3 58.5L815.0 45.9L816.7 34.9L818.3 28.0L820.0 26.1L821.7 28.6L823.3 33.6L825.0 38.3L826.7 40.6L828.3 39.4L830.0 35.1L831.7 29.3L833.3 24.5L835.0 22.8L836.7 25.4L838.3 32.2L840.0 41.8L841.7 52.1L843.3 60.9L845.0 66.8L846.7 69.0L848.3 68.3L850.0 65.7L851.7 62.7L853.3 60.2L855.0 58.8L856.7 58.0L858.3 57.2L860.0 55.8L861.7 53.3L863.3 49.9L865.0 46.1L866.7 42.6L868.3 40.0L870.0 38.6L871.7 38.2L873.3 38.4L875.0 38.6L876.7 38.8L878.3 39.1L880.0 39.8L881.7 41.3L883.3 43.7L885.0 46.5L886.7 48.6L888.3 48.9L890.0 46.5L891.7 41.2L893.3 33.9L895.0 26.2L896.7 20.5L898.3 18.8L900.0 22.4L901.7 30.9L903.3 42.9L905.0 55.5L906.7 65.9L908.3 71.6L910.0 71.9L911.7 67.5L913.3 60.3L915.0 53.1L916.7 48.2L918.3 46.8L920.0 48.6L921.7 51.9L923.3 54.2L925.0 53.5L926.7 48.8L928.3 40.8L930.0 31.6L931.7 24.4L933.3 21.9L935.0 26.0L936.7 36.3L938.3 50.7L940.0 65.8L941.7 77.8L943.3 83.8L945.0 82.8L946.7 75.5L948.3 64.6L950.0 53.6L951.7 45.8L953.3 43.1L955.0 45.9L956.7 52.8L958.3 61.3L960.0 68.7L961.7 73.1L963.3 73.7L965.0 70.9L966.7 66.4L968.3 61.7L970.0 58.2L971.7 56.3L973.3 55.6L975.0 55.2L976.7 53.9L978.3 51.4L980.0 47.9L981.7 44.4L983.3 42.3L985.0 42.7L986.7 45.8L988.3 51.2L990.0 57.2L991.7 61.8L993.3 63.4L995.0 61.1L996.7 55.3L998.3 47.3L1000.0 39.4L1001.7 33.7L1003.3 31.7L1005.0 33.9L1006.7 39.5L1008.3 46.6L1010.0 53.1L1011.7 57.2L1013.3 57.8L1015.0 54.9L1016.7 49.7L1018.3 43.5L1020.0 38.2L1021.7 35.2L1023.3 35.1L1025.0 38.2L1026.7 43.7L1028.3 50.8L1030.0 58.4L1031.7 65.4L1033.3 70.9L1035.0 74.1L1036.7 74.4L1038.3 71.5L1040.0 65.6L1041.7 57.3L1043.3 47.7L1045.0 38.2L1046.7 30.7L1048.3 26.3L1050.0 25.9L1051.7 29.2L1053.3 35.1L1055.0 41.7L1056.7 47.2L1058.3 49.9L1060.0 49.3L1061.7 46.0L1063.3 41.3L1065.0 37.2L1066.7 35.6L1068.3 37.5L1070.0 42.5L1071.7 49.5L1073.3 56.3L1075.0 60.9L1076.7 61.5L1078.3 58.1L1080.0 51.3L1081.7 43.3L1083.3 36.4L1085.0 32.5L1086.7 32.9L1088.3 37.3L1090.0 44.4L1091.7 52.1L1093.3 58.5L1095.0 62.0L1096.7 62.0L1098.3 59.0L1100.0 54.3L1101.7 49.2L1103.3 45.2L1105.0 42.7L1106.7 41.7L1108.3 41.7L1110.0 42.0L1111.7 42.1L1113.3 42.2L1115.0 42.5L1116.7 43.7L1118.3 46.3L1120.0 50.3L1121.7 55.3L1123.3 60.2L1125.0 63.8L1126.7 65.2L1128.3 63.8L1130.0 60.3L1131.7 55.6L1133.3 51.3L1135.0 48.7L1136.7 48.9L1138.3 51.7L1140.0 56.4L1141.7 61.5L1143.3 65.4L1145.0 67.0L1146.7 65.6L1148.3 61.5L1150.0 55.8L1151.7 49.8L1153.3 44.9L1155.0 42.1L1156.7 41.6L1158.3 43.1L1160.0 45.7L1161.7 48.6L1163.3 50.8L1165.0 51.9L1166.7 51.7L1168.3 50.6L1170.0 49.0L1171.7 47.4L1173.3 46.3L1175.0 45.9L1176.7 46.2L1178.3 47.1L1180.0 48.3L1181.7 49.8L1183.3 51.3L1185.0 52.6L1186.7 53.6L1188.3 54.1L1190.0 54.1L1191.7 53.5L1193.3 52.4L1195.0 51.3L1196.7 50.3L1198.3 49.7L1200.0 50.0" pathlength="1"></path><path class="trace-line" d="M0.0 50.0L1.7 49.8L3.3 50.9L5.0 52.4L6.7 53.7L8.3 54.4L10.0 54.3L11.7 53.4L13.3 52.2L15.0 51.0L16.7 50.1L18.3 49.4L20.0 49.1L21.7 48.7L23.3 48.2L25.0 47.4L26.7 46.5L28.3 45.7L30.0 45.4L31.7 45.6L33.3 46.4L35.0 47.7L36.7 49.2L38.3 50.4L40.0 51.4L41.7 51.9L43.3 52.1L45.0 52.3L46.7 52.7L48.3 53.4L50.0 54.4L51.7 55.4L53.3 56.2L55.0 56.5L56.7 56.4L58.3 56.1L60.0 55.8L61.7 55.8L63.3 56.2L65.0 57.0L66.7 57.8L68.3 58.2L70.0 58.0L71.7 57.0L73.3 55.5L75.0 54.0L76.7 53.1L78.3 53.1L80.0 53.9L81.7 55.2L83.3 56.1L85.0 55.8L86.7 53.6L88.3 49.5L90.0 44.1L91.7 38.5L93.3 34.0L95.0 31.8L96.7 32.6L98.3 36.2L100.0 41.5L101.7 47.2L103.3 52.0L105.0 54.9L106.7 55.6L108.3 54.7L110.0 53.2L111.7 52.2L113.3 52.2L115.0 53.2L116.7 54.5L118.3 55.0L120.0 53.6L121.7 49.9L123.3 44.3L125.0 38.1L126.7 32.8L128.3 30.2L130.0 31.3L131.7 36.0L133.3 42.9L135.0 50.2L136.7 55.6L138.3 57.5L140.0 55.4L141.7 50.3L143.3 43.9L145.0 38.5L146.7 36.0L148.3 37.3L150.0 42.0L151.7 48.4L153.3 54.3L155.0 57.8L156.7 57.6L158.3 54.0L160.0 48.4L161.7 42.8L163.3 39.6L165.0 40.1L166.7 44.4L168.3 51.3L170.0 58.7L171.7 64.0L173.3 65.3L175.0 62.1L176.7 54.8L178.3 45.5L180.0 36.6L181.7 30.5L183.3 28.7L185.0 31.7L186.7 38.5L188.3 47.4L190.0 56.4L191.7 63.6L193.3 67.7L195.0 68.4L196.7 66.1L198.3 61.4L200.0 55.4L201.7 48.9L203.3 42.7L205.0 37.4L206.7 33.6L208.3 31.8L210.0 32.3L211.7 35.3L213.3 40.3L215.0 46.5L216.7 52.6L218.3 57.2L220.0 59.4L221.7 58.8L223.3 55.8L225.0 52.0L226.7 49.2L228.3 49.0L230.0 52.6L231.7 59.8L233.3 69.4L235.0 79.2L236.7 86.9L238.3 90.5L240.0 88.9L241.7 82.5L243.3 72.7L245.0 61.7L246.7 51.7L248.3 44.3L250.0 40.2L251.7 39.2L253.3 40.6L255.0 43.1L256.7 46.1L258.3 49.3L260.0 52.6L261.7 56.2L263.3 59.9L265.0 63.1L266.7 64.6L268.3 63.3L270.0 58.2L271.7 49.5L273.3 38.4L275.0 27.4L276.7 19.4L278.3 16.9L280.0 21.1L281.7 31.7L283.3 46.2L285.0 61.0L286.7 72.2L288.3 76.9L290.0 74.0L291.7 64.8L293.3 52.3L295.0 40.7L296.7 33.6L298.3 33.0L300.0 38.8L301.7 48.5L303.3 58.4L305.0 64.4L306.7 63.6L308.3 55.6L310.0 42.0L311.7 26.5L313.3 13.4L315.0 6.5L316.7 7.6L318.3 16.4L320.0 30.2L321.7 45.3L323.3 57.7L325.0 64.5L326.7 64.6L328.3 59.1L330.0 50.4L331.7 41.5L333.3 35.4L335.0 33.5L336.7 36.0L338.3 42.1L340.0 49.9L341.7 57.7L343.3 64.3L345.0 68.9L346.7 71.6L348.3 72.7L350.0 72.1L351.7 69.9L353.3 65.7L355.0 59.2L356.7 50.4L358.3 40.2L360.0 29.9L361.7 21.4L363.3 16.2L365.0 15.6L366.7 19.4L368.3 26.5L370.0 34.9L371.7 42.4L373.3 47.3L375.0 48.8L376.7 47.3L378.3 44.4L380.0 41.7L381.7 41.0L383.3 43.3L385.0 48.4L386.7 55.3L388.3 62.5L390.0 68.5L391.7 72.1L393.3 73.0L395.0 71.5L396.7 68.3L398.3 64.1L400.0 59.5L401.7 54.7L403.3 49.9L405.0 45.2L406.7 41.5L408.3 39.7L410.0 41.0L411.7 46.5L413.3 56.0L415.0 68.5L416.7 81.7L418.3 92.5L420.0 98.1L421.7 96.4L423.3 87.4L425.0 72.8L426.7 56.0L428.3 40.9L430.0 31.1L431.7 28.6L433.3 33.0L435.0 42.3L436.7 52.7L438.3 60.7L440.0 63.9L441.7 61.7L443.3 55.5L445.0 48.3L446.7 43.4L448.3 43.1L450.0 48.0L451.7 56.3L453.3 65.1L455.0 70.8L456.7 70.5L458.3 63.6L460.0 51.4L461.7 37.4L463.3 25.7L465.0 20.1L466.7 22.3L468.3 31.7L470.0 45.4L471.7 59.3L473.3 69.0L475.0 71.7L476.7 66.8L478.3 55.9L480.0 42.4L481.7 30.2L483.3 22.5L485.0 20.8L486.7 24.5L488.3 31.5L490.0 38.8L491.7 43.7L493.3 44.9L495.0 42.7L496.7 38.6L498.3 34.9L500.0 33.8L501.7 36.2L503.3 41.8L505.0 49.1L506.7 56.0L508.3 60.6L510.0 61.9L511.7 59.9L513.3 55.9L515.0 51.4L516.7 48.0L518.3 46.7L520.0 47.5L521.7 49.6L523.3 51.7L525.0 52.9L526.7 52.9L528.3 51.7L530.0 50.1L531.7 49.1L533.3 49.1L535.0 49.9L536.7 50.8L538.3 50.7L540.0 48.5L541.7 44.0L543.3 37.5L545.0 30.3L546.7 24.0L548.3 20.0L550.0 19.1L551.7 21.1L553.3 25.1L555.0 29.6L556.7 33.5L558.3 36.0L560.0 37.6L561.7 39.3L563.3 42.3L565.0 47.7L566.7 55.7L568.3 65.5L570.0 75.5L571.7 83.9L573.3 89.0L575.0 90.4L576.7 88.2L578.3 83.9L580.0 78.7L581.7 73.7L583.3 69.3L585.0 64.8L586.7 59.2L588.3 51.4L590.0 41.6L591.7 30.8L593.3 21.7L595.0 17.2L596.7 19.8L598.3 30.6L600.0 48.3L601.7 69.4L603.3 88.8L605.0 101.6L606.7 104.1L608.3 95.1L610.0 76.9L611.7 54.3L613.3 33.5L615.0 20.3L616.7 18.3L618.3 28.1L620.0 46.6L621.7 68.6L623.3 87.9L625.0 99.3L626.7 100.1L628.3 90.6L630.0 74.1L631.7 55.2L633.3 38.9L635.0 28.7L636.7 25.8L638.3 29.1L640.0 35.8L641.7 42.6L643.3 46.8L645.0 47.2L646.7 44.1L648.3 39.3L650.0 34.8L651.7 32.3L653.3 32.5L655.0 34.9L656.7 38.2L658.3 40.9L660.0 42.2L661.7 42.0L663.3 41.1L665.0 40.8L666.7 42.2L668.3 45.7L670.0 50.5L671.7 55.2L673.3 58.1L675.0 57.7L676.7 53.9L678.3 47.5L680.0 40.6L681.7 35.6L683.3 34.6L685.0 38.5L686.7 46.7L688.3 57.1L690.0 67.0L691.7 73.5L693.3 74.8L695.0 70.5L696.7 61.6L698.3 50.3L700.0 39.2L701.7 30.3L703.3 25.1L705.0 23.8L706.7 25.6L708.3 29.2L710.0 33.4L711.7 37.1L713.3 39.8L715.0 41.5L716.7 42.3L718.3 42.3L720.0 41.6L721.7 40.3L723.3 38.6L725.0 37.2L726.7 36.9L728.3 38.6L730.0 42.9L731.7 49.5L733.3 57.3L735.0 64.2L736.7 67.8L738.3 66.0L740.0 58.2L741.7 45.3L743.3 30.2L745.0 17.0L746.7 9.9L748.3 12.1L750.0 24.4L751.7 45.1L753.3 69.7L755.0 92.7L756.7 108.8L758.3 114.1L760.0 107.7L761.7 91.7L763.3 70.5L765.0 49.6L766.7 33.9L768.3 26.3L770.0 27.3L771.7 34.9L773.3 45.4L775.0 54.9L776.7 60.7L778.3 61.8L780.0 59.1L781.7 55.0L783.3 52.1L785.0 52.1L786.7 55.5L788.3 61.2L790.0 66.9L791.7 70.6L793.3 70.7L795.0 67.2L796.7 61.7L798.3 56.4L800.0 53.7L801.7 55.1L803.3 60.3L805.0 67.8L806.7 74.8L808.3 78.4L810.0 76.9L811.7 69.7L813.3 58.5L815.0 45.9L816.7 34.9L818.3 28.0L820.0 26.1L821.7 28.6L823.3 33.6L825.0 38.3L826.7 40.6L828.3 39.4L830.0 35.1L831.7 29.3L833.3 24.5L835.0 22.8L836.7 25.4L838.3 32.2L840.0 41.8L841.7 52.1L843.3 60.9L845.0 66.8L846.7 69.0L848.3 68.3L850.0 65.7L851.7 62.7L853.3 60.2L855.0 58.8L856.7 58.0L858.3 57.2L860.0 55.8L861.7 53.3L863.3 49.9L865.0 46.1L866.7 42.6L868.3 40.0L870.0 38.6L871.7 38.2L873.3 38.4L875.0 38.6L876.7 38.8L878.3 39.1L880.0 39.8L881.7 41.3L883.3 43.7L885.0 46.5L886.7 48.6L888.3 48.9L890.0 46.5L891.7 41.2L893.3 33.9L895.0 26.2L896.7 20.5L898.3 18.8L900.0 22.4L901.7 30.9L903.3 42.9L905.0 55.5L906.7 65.9L908.3 71.6L910.0 71.9L911.7 67.5L913.3 60.3L915.0 53.1L916.7 48.2L918.3 46.8L920.0 48.6L921.7 51.9L923.3 54.2L925.0 53.5L926.7 48.8L928.3 40.8L930.0 31.6L931.7 24.4L933.3 21.9L935.0 26.0L936.7 36.3L938.3 50.7L940.0 65.8L941.7 77.8L943.3 83.8L945.0 82.8L946.7 75.5L948.3 64.6L950.0 53.6L951.7 45.8L953.3 43.1L955.0 45.9L956.7 52.8L958.3 61.3L960.0 68.7L961.7 73.1L963.3 73.7L965.0 70.9L966.7 66.4L968.3 61.7L970.0 58.2L971.7 56.3L973.3 55.6L975.0 55.2L976.7 53.9L978.3 51.4L980.0 47.9L981.7 44.4L983.3 42.3L985.0 42.7L986.7 45.8L988.3 51.2L990.0 57.2L991.7 61.8L993.3 63.4L995.0 61.1L996.7 55.3L998.3 47.3L1000.0 39.4L1001.7 33.7L1003.3 31.7L1005.0 33.9L1006.7 39.5L1008.3 46.6L1010.0 53.1L1011.7 57.2L1013.3 57.8L1015.0 54.9L1016.7 49.7L1018.3 43.5L1020.0 38.2L1021.7 35.2L1023.3 35.1L1025.0 38.2L1026.7 43.7L1028.3 50.8L1030.0 58.4L1031.7 65.4L1033.3 70.9L1035.0 74.1L1036.7 74.4L1038.3 71.5L1040.0 65.6L1041.7 57.3L1043.3 47.7L1045.0 38.2L1046.7 30.7L1048.3 26.3L1050.0 25.9L1051.7 29.2L1053.3 35.1L1055.0 41.7L1056.7 47.2L1058.3 49.9L1060.0 49.3L1061.7 46.0L1063.3 41.3L1065.0 37.2L1066.7 35.6L1068.3 37.5L1070.0 42.5L1071.7 49.5L1073.3 56.3L1075.0 60.9L1076.7 61.5L1078.3 58.1L1080.0 51.3L1081.7 43.3L1083.3 36.4L1085.0 32.5L1086.7 32.9L1088.3 37.3L1090.0 44.4L1091.7 52.1L1093.3 58.5L1095.0 62.0L1096.7 62.0L1098.3 59.0L1100.0 54.3L1101.7 49.2L1103.3 45.2L1105.0 42.7L1106.7 41.7L1108.3 41.7L1110.0 42.0L1111.7 42.1L1113.3 42.2L1115.0 42.5L1116.7 43.7L1118.3 46.3L1120.0 50.3L1121.7 55.3L1123.3 60.2L1125.0 63.8L1126.7 65.2L1128.3 63.8L1130.0 60.3L1131.7 55.6L1133.3 51.3L1135.0 48.7L1136.7 48.9L1138.3 51.7L1140.0 56.4L1141.7 61.5L1143.3 65.4L1145.0 67.0L1146.7 65.6L1148.3 61.5L1150.0 55.8L1151.7 49.8L1153.3 44.9L1155.0 42.1L1156.7 41.6L1158.3 43.1L1160.0 45.7L1161.7 48.6L1163.3 50.8L1165.0 51.9L1166.7 51.7L1168.3 50.6L1170.0 49.0L1171.7 47.4L1173.3 46.3L1175.0 45.9L1176.7 46.2L1178.3 47.1L1180.0 48.3L1181.7 49.8L1183.3 51.3L1185.0 52.6L1186.7 53.6L1188.3 54.1L1190.0 54.1L1191.7 53.5L1193.3 52.4L1195.0 51.3L1196.7 50.3L1198.3 49.7L1200.0 50.0" pathlength="1"></path></svg><div class="wrap"><div class="footer-grid"><div class="footer-about"><span class="wordmark"><span class="w-hertz">HERTZ</span><span class="w-forge">FORGE</span></span><p>Open-source structural dynamics testing and analysis. Free under the MIT license, developed in the open.</p></div><nav aria-label="Software"><h2>Software</h2><ul><li><a href="/download/">Download</a></li><li><a href="/documentation/">Documentation</a></li><li><a href="/learn/workflows/">Workflows</a></li><li><a href="/learn/tutorials/">Tutorials</a></li><li><a href="/reference/known-limits/">Known Limits</a></li></ul></nav><nav aria-label="Research"><h2>Research</h2><ul><li><a href="/journal/">Hertzforge Journal</a></li><li><a href="/benchmarks/">Open Benchmark Set</a></li><li><a href="/reference/laws/">Control Laws</a></li><li><a href="/reference/glossary/">Glossary</a></li><li><a href="/reference/standards/">Standards</a></li></ul></nav><nav aria-label="Community"><h2>Community</h2><ul><li><a href="/community/contribute/">Contribute</a></li><li><a href="/community/requests/">Requests</a></li><li><a href="/community/sponsors/">Sponsors</a></li><li><a href="/community/acknowledgments/">Acknowledgments</a></li><li><a href="https://github.com/Hertzforge/Hertzforge">GitHub</a></li></ul></nav><nav aria-label="About"><h2>About</h2><ul><li><a href="/about/">Why Hertzforge Exists</a></li><li><a href="/about/how-it-was-built/">How It Was Built</a></li><li><a href="/about/how-it-works/">How It Works</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="mailto:contact@hertzforge.com">Contact</a></li></ul></nav></div><div class="footer-legal"><span>Copyright 2026 Brandon Zwink and Kevin Cross. Software under the MIT license.</span><span>Hertzforge drives shakers. You are responsible for how you use it and for protecting your equipment.</span></div></div></footer>
+
+<script src="assets/article.js"></script>
+
+
+</body></html>

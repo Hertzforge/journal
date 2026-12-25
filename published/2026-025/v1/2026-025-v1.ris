@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Deriving a Vibration or Shock Test Specification From Data: What Is Published, and Where It Stops
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-025
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618630
+UR  - https://hertzforge.com/journal/2026-025/v1/
+AB  - A test engineer is often handed field records, a prediction or an old level and asked for a vibration or shock specification. This survey covers the published ways of getting from one to the other, for one shaker and for several: what the main families of standards ask for, how a field record is checked, how several records become one level, how a level is smoothed and given margin and duration, how fatigue damage is used to combine events and shorten a test, and how shock, tones, recorded waveforms and tests with several shakers are handled. It also describes what the public documents of commercial and free software offer. The ground is well covered for one axis of random vibration. It is thin where coherence and phase between control points have to be combined over several records, where a shock specification for several shakers has to state timing, and where a damaged record has to be judged fit for use. Each source is described only as far as it was read.
+ER  - 

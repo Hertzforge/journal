@@ -1,0 +1,25 @@
+family,level,share,score
+box,L0,0.83333,third octaves
+box,L1,0.83203,third octaves
+box,L2,0.82422,third octaves
+box,L5,0.80469,third octaves
+box,L10,0.78516,third octaves
+box,L20,0.74609,third octaves
+frame,L0,0.83854,third octaves
+frame,L1,0.9375,third octaves
+frame,L2,0.95312,third octaves
+frame,L5,0.93229,third octaves
+frame,L10,0.90625,third octaves
+frame,L20,0.89583,third octaves
+box,L0,0.98568,whole band
+box,L1,0.98438,whole band
+box,L2,0.97526,whole band
+box,L5,0.96224,whole band
+box,L10,0.92318,whole band
+box,L20,0.82292,whole band
+frame,L0,0.80729,whole band
+frame,L1,0.81771,whole band
+frame,L2,0.82031,whole band
+frame,L5,0.78646,whole band
+frame,L10,0.78125,whole band
+frame,L20,0.78906,whole band

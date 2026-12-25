@@ -1,0 +1,41 @@
+{
+  "id": "2026-029",
+  "version": 1,
+  "date": "2026-12-24",
+  "first_published": "2026-12-24",
+  "note": "First published.",
+  "title": "When the Field Gauges Are Not the Laboratory's Control Points: How Many Gauges Are Enough, and Which Checks Can Be Trusted, in Simulation",
+  "type": "Research Article",
+  "evidence": "simulator",
+  "authors": [
+    {
+      "name": "Kevin Cross",
+      "orcid": "0009-0002-6608-9426"
+    }
+  ],
+  "doi": "10.5281/zenodo.25618638",
+  "doi_latest": "10.5281/zenodo.25618637",
+  "issn": "",
+  "volume": 1,
+  "address": "https://hertzforge.com/journal/2026-029/v1/",
+  "sample": false,
+  "outputs": {
+    "page": "index.html",
+    "single_file": "2026-029-v1.html",
+    "pdf": "2026-029-v1.pdf",
+    "bundle": "2026-029-v1-bundle.zip"
+  },
+  "built": "2026-12-25T02:36:13Z",
+  "built_with": {
+    "quarto": "1.11.9",
+    "pandoc": "pandoc 3.10",
+    "typst": "",
+    "python": "3.14.11",
+    "plotly": "7.1.0",
+    "plotly.js": "4.1.1",
+    "kaleido": "1.5.1",
+    "numpy": "2.5.4",
+    "theme": "70db5f680c78",
+    "build": "ce245f13cfbc"
+  }
+}

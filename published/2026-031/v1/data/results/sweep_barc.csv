@@ -1,0 +1,13 @@
+model,lab,run as,trials,covered,q10 dB,median dB,q90 dB,over-test at 90 pct covered dB
+barc,table,sweep,900,0.418,-15.2,-1.95,8.7,13.3
+barc,table,wide,900,0.424,-15.1,-1.82,9.27,13.3
+barc,table,dwell_mean,900,0.412,-15.2,-2.04,8.37,13.2
+barc,table,dwell_response,900,0.44,-15.1,-1.41,10.6,13.6
+barc,shakers,sweep,900,0.122,-20.2,-10.8,1.07,9.36
+barc,shakers,wide,900,0.123,-20.1,-10.8,1.13,9.29
+barc,shakers,dwell_mean,900,0.122,-20.2,-10.9,1.05,9.37
+barc,shakers,dwell_response,900,0.126,-20.1,-10.6,1.25,9.49
+barc,matched,sweep,900,0.558,-3.41,0.369,4.67,3.78
+barc,matched,wide,900,0.573,-3.27,0.466,4.83,3.73
+barc,matched,dwell_mean,900,0.553,-3.46,0.34,4.61,3.8
+barc,matched,dwell_response,900,0.6,-3.34,0.69,5.39,4.03

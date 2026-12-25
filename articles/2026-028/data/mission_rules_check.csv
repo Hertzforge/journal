@@ -1,0 +1,127 @@
+structure,missions_made,rule,missions,median_db,width90_db,least_db,most_db,missions_with_a_point_under_1db
+box,"mixed, equal damage, 3 dB",per_axis,20,0.47,0.93,-1.29,1.88,1
+box,"mixed, equal damage, 3 dB",damage_weighted_sum,20,2.65,1.83,0.54,4.35,0
+box,"mixed, equal damage, 3 dB",average,20,-1.88,2.13,-7.82,-0.08,19
+box,"coherent, equal damage, 3 dB",per_axis,20,0.59,1.56,-0.99,3.82,0
+box,"coherent, equal damage, 3 dB",damage_weighted_sum,20,2.23,2.1,0.13,4.39,0
+box,"coherent, equal damage, 3 dB",average,20,-2.02,2.45,-9.92,0.03,19
+box,"coherent, equal damage, 0 dB",per_axis,20,0.93,1.67,-1,2.94,1
+box,"coherent, equal damage, 0 dB",damage_weighted_sum,20,3.04,2.17,0.11,4.43,0
+box,"coherent, equal damage, 0 dB",average,20,-1.35,2.56,-12.84,-0.01,20
+box,"coherent, equal damage, 10 dB",per_axis,20,0.13,0.79,-1.32,2.79,1
+box,"coherent, equal damage, 10 dB",damage_weighted_sum,20,0.84,1.54,0.01,4.32,0
+box,"coherent, equal damage, 10 dB",average,20,-3.27,1.94,-14.97,-0,19
+box,"coherent, equal mean square not damage",per_axis,20,0.57,1.5,-0.86,3.69,0
+box,"coherent, equal mean square not damage",damage_weighted_sum,20,2.18,2.03,0.08,4.41,0
+box,"coherent, equal mean square not damage",average,20,-1.88,2.5,-7.77,-0.02,18
+box,"coherent, two events",per_axis,20,0.39,0.86,-0.77,3.17,0
+box,"coherent, two events",damage_weighted_sum,20,1.16,1.15,0.01,2.3,0
+box,"coherent, two events",average,20,-0.83,1.9,-6.75,0.11,16
+box,"coherent, eight events",per_axis,20,0.78,1.63,-0.37,3.31,0
+box,"coherent, eight events",damage_weighted_sum,20,3.35,2.02,0.35,6.29,0
+box,"coherent, eight events",average,20,-3.21,2.47,-8.59,-0.17,20
+box,base motion along random fixed directions,per_axis,20,0.74,2.01,-1.78,3.93,8
+box,base motion along random fixed directions,damage_weighted_sum,20,2.66,2.02,0.42,4.3,0
+box,base motion along random fixed directions,average,20,-2.15,2.83,-8.17,0.01,20
+box,"opposed pair XY, equal hours, 0 dB",per_axis,20,0.03,0.49,-1.38,1.05,3
+box,"opposed pair XY, equal hours, 0 dB",damage_weighted_sum,20,2.03,0.44,0.42,2.24,0
+box,"opposed pair XY, equal hours, 0 dB",average,20,-0.18,0.44,-1.79,0.03,13
+box,"opposed pair XY, 100 h and 1 h, 0 dB",per_axis,20,-0.14,1.32,-5.33,1.96,15
+box,"opposed pair XY, 100 h and 1 h, 0 dB",damage_weighted_sum,20,2.03,0.44,0.42,2.24,0
+box,"opposed pair XY, 100 h and 1 h, 0 dB",average,20,-0.99,1.19,-6.42,0,20
+box,"opposed pair XZ, equal hours, 0 dB",per_axis,20,-0.2,1.03,-0.8,1.48,0
+box,"opposed pair XZ, equal hours, 0 dB",damage_weighted_sum,20,1.5,0.99,0.25,2.25,0
+box,"opposed pair XZ, equal hours, 0 dB",average,20,-0.71,0.99,-1.96,0.04,13
+box,"opposed pair XZ, 100 h and 1 h, 0 dB",per_axis,20,0.12,2.74,-2.76,2.84,16
+box,"opposed pair XZ, 100 h and 1 h, 0 dB",damage_weighted_sum,20,1.5,0.99,0.25,2.25,0
+box,"opposed pair XZ, 100 h and 1 h, 0 dB",average,20,-0.33,2.8,-6.42,0.02,18
+box,"opposed pair YZ, equal hours, 0 dB",per_axis,20,0.09,1.1,-1.68,1.43,11
+box,"opposed pair YZ, equal hours, 0 dB",damage_weighted_sum,20,1.82,0.86,0.23,2.33,0
+box,"opposed pair YZ, equal hours, 0 dB",average,20,-0.39,0.86,-1.98,0.13,19
+box,"opposed pair YZ, 100 h and 1 h, 0 dB",per_axis,20,0.53,2.49,-3.26,6.35,10
+box,"opposed pair YZ, 100 h and 1 h, 0 dB",damage_weighted_sum,20,1.82,0.86,0.23,2.33,0
+box,"opposed pair YZ, 100 h and 1 h, 0 dB",average,20,-0.15,1.32,-9.37,0,15
+frame0,"mixed, equal damage, 3 dB",per_axis,8,0.86,1.26,-0.33,2.09,0
+frame0,"mixed, equal damage, 3 dB",damage_weighted_sum,8,3.04,1.81,0.58,4.37,0
+frame0,"mixed, equal damage, 3 dB",average,8,-1.36,2.64,-5.41,-0.1,8
+frame0,"coherent, equal damage, 3 dB",per_axis,8,0.71,1.4,-0.26,2.9,0
+frame0,"coherent, equal damage, 3 dB",damage_weighted_sum,8,1.87,2.17,-0.14,4.15,0
+frame0,"coherent, equal damage, 3 dB",average,8,-2.39,1.9,-8.83,-0.26,7
+frame0,"coherent, equal damage, 0 dB",per_axis,8,0.54,1.77,-0.34,3.31,0
+frame0,"coherent, equal damage, 0 dB",damage_weighted_sum,8,1.6,2.74,-0.1,4.45,0
+frame0,"coherent, equal damage, 0 dB",average,8,-2.67,2.21,-8.74,-0.02,8
+frame0,"coherent, equal damage, 10 dB",per_axis,8,0.25,1.42,-0.28,2.85,0
+frame0,"coherent, equal damage, 10 dB",damage_weighted_sum,8,1.1,1.96,-0.16,3.71,0
+frame0,"coherent, equal damage, 10 dB",average,8,-4.61,3.3,-14.12,0.1,7
+frame0,"coherent, equal mean square not damage",per_axis,8,0.55,1.24,-0.3,2.83,0
+frame0,"coherent, equal mean square not damage",damage_weighted_sum,8,1.21,2.04,-0.12,4.27,0
+frame0,"coherent, equal mean square not damage",average,8,-2.3,2.37,-8.8,-0.3,7
+frame0,"coherent, two events",per_axis,8,0.46,1.25,-1.09,2.43,1
+frame0,"coherent, two events",damage_weighted_sum,8,1.31,1.62,-0.06,2.34,0
+frame0,"coherent, two events",average,8,-0.32,1.09,-8.86,0.14,4
+frame0,"coherent, eight events",per_axis,8,1.3,2.22,-0.29,3.6,0
+frame0,"coherent, eight events",damage_weighted_sum,8,2.94,2.9,0.13,6.23,0
+frame0,"coherent, eight events",average,8,-3.49,2.93,-11.19,-0.44,8
+frame0,base motion along random fixed directions,per_axis,8,0.68,1.84,-0.92,2.75,0
+frame0,base motion along random fixed directions,damage_weighted_sum,8,2.8,2.12,0.33,4.47,0
+frame0,base motion along random fixed directions,average,8,-2.2,3.6,-7.17,0.04,8
+frame0,"opposed pair XY, equal hours, 0 dB",per_axis,8,0.07,0.92,-1.4,1.72,1
+frame0,"opposed pair XY, equal hours, 0 dB",damage_weighted_sum,8,1.79,1.24,-0.07,2.27,0
+frame0,"opposed pair XY, equal hours, 0 dB",average,8,-0.42,1.24,-2.27,0.06,8
+frame0,"opposed pair XY, 100 h and 1 h, 0 dB",per_axis,8,0.36,2.23,-3.18,5.65,6
+frame0,"opposed pair XY, 100 h and 1 h, 0 dB",damage_weighted_sum,8,1.79,1.24,-0.07,2.27,0
+frame0,"opposed pair XY, 100 h and 1 h, 0 dB",average,8,-0.64,3.15,-12.62,0.01,7
+frame0,"opposed pair XZ, equal hours, 0 dB",per_axis,8,0.11,0.98,-0.61,1.23,0
+frame0,"opposed pair XZ, equal hours, 0 dB",damage_weighted_sum,8,1.16,1.57,0.03,2.32,0
+frame0,"opposed pair XZ, equal hours, 0 dB",average,8,-1.05,1.57,-2.18,0.12,8
+frame0,"opposed pair XZ, 100 h and 1 h, 0 dB",per_axis,8,0.15,1.5,-0.7,2.4,0
+frame0,"opposed pair XZ, 100 h and 1 h, 0 dB",damage_weighted_sum,8,1.16,1.57,0.03,2.32,0
+frame0,"opposed pair XZ, 100 h and 1 h, 0 dB",average,8,-1.65,4.2,-12.07,0.03,6
+frame0,"opposed pair YZ, equal hours, 0 dB",per_axis,8,0.13,1,-0.49,1.41,0
+frame0,"opposed pair YZ, equal hours, 0 dB",damage_weighted_sum,8,1.44,1.55,-0.07,2.31,0
+frame0,"opposed pair YZ, equal hours, 0 dB",average,8,-0.77,1.55,-2.28,0.11,8
+frame0,"opposed pair YZ, 100 h and 1 h, 0 dB",per_axis,8,0.06,2.34,-2.93,2.87,6
+frame0,"opposed pair YZ, 100 h and 1 h, 0 dB",damage_weighted_sum,8,1.44,1.55,-0.07,2.31,0
+frame0,"opposed pair YZ, 100 h and 1 h, 0 dB",average,8,-1.6,3.83,-13.11,0.01,6
+frame1,"mixed, equal damage, 3 dB",per_axis,8,0.9,1.2,-0.44,2.55,0
+frame1,"mixed, equal damage, 3 dB",damage_weighted_sum,8,3.04,1.58,0.44,4.38,0
+frame1,"mixed, equal damage, 3 dB",average,8,-2.25,3.02,-5.69,-0.01,8
+frame1,"coherent, equal damage, 3 dB",per_axis,8,0.78,1.83,-0.39,3.41,0
+frame1,"coherent, equal damage, 3 dB",damage_weighted_sum,8,1.76,2.3,0.09,4.18,0
+frame1,"coherent, equal damage, 3 dB",average,8,-2.29,2.65,-8.38,-0.03,7
+frame1,"coherent, equal damage, 0 dB",per_axis,8,1.05,1.92,-0.32,3.06,0
+frame1,"coherent, equal damage, 0 dB",damage_weighted_sum,8,2.49,2.66,0.16,4.26,0
+frame1,"coherent, equal damage, 0 dB",average,8,-1.86,2.91,-10.08,0.08,8
+frame1,"coherent, equal damage, 10 dB",per_axis,8,0.09,0.52,-0.57,2.48,0
+frame1,"coherent, equal damage, 10 dB",damage_weighted_sum,8,0.42,0.92,0,3.51,0
+frame1,"coherent, equal damage, 10 dB",average,8,-4.6,2.39,-15.02,-0.24,7
+frame1,"coherent, equal mean square not damage",per_axis,8,0.75,1.75,-0.15,3.58,0
+frame1,"coherent, equal mean square not damage",damage_weighted_sum,8,1.94,2.44,0.05,4.42,0
+frame1,"coherent, equal mean square not damage",average,8,-1.88,2.02,-7.02,-0.21,7
+frame1,"coherent, two events",per_axis,8,0.49,1.45,-1.33,2.31,1
+frame1,"coherent, two events",damage_weighted_sum,8,0.74,1.69,-0.16,2.29,0
+frame1,"coherent, two events",average,8,-0.85,2.22,-6.86,0.08,7
+frame1,"coherent, eight events",per_axis,8,1.48,2.08,0.03,3.71,0
+frame1,"coherent, eight events",damage_weighted_sum,8,3.35,2.99,0.57,6.26,0
+frame1,"coherent, eight events",average,8,-4.35,3.89,-9.5,-0.31,8
+frame1,base motion along random fixed directions,per_axis,8,0.59,1.76,-1.13,2.67,1
+frame1,base motion along random fixed directions,damage_weighted_sum,8,2.7,2.33,0.28,4.13,0
+frame1,base motion along random fixed directions,average,8,-2.33,3.29,-6.67,-0,8
+frame1,"opposed pair XY, equal hours, 0 dB",per_axis,8,0.07,1.5,-1.09,1.63,2
+frame1,"opposed pair XY, equal hours, 0 dB",damage_weighted_sum,8,0.96,1.79,-0.18,2.28,0
+frame1,"opposed pair XY, equal hours, 0 dB",average,8,-1.24,1.79,-2.38,0.07,8
+frame1,"opposed pair XY, 100 h and 1 h, 0 dB",per_axis,8,0.13,3.12,-4.93,4.65,8
+frame1,"opposed pair XY, 100 h and 1 h, 0 dB",damage_weighted_sum,8,0.96,1.79,-0.18,2.28,0
+frame1,"opposed pair XY, 100 h and 1 h, 0 dB",average,8,-1.38,6.77,-14.22,0.06,8
+frame1,"opposed pair XZ, equal hours, 0 dB",per_axis,8,0.1,0.74,-0.54,1.46,0
+frame1,"opposed pair XZ, equal hours, 0 dB",damage_weighted_sum,8,1.05,1.34,-0.08,2.26,0
+frame1,"opposed pair XZ, equal hours, 0 dB",average,8,-1.16,1.34,-2.29,0.05,8
+frame1,"opposed pair XZ, 100 h and 1 h, 0 dB",per_axis,8,0.15,1.36,-1.48,1.85,3
+frame1,"opposed pair XZ, 100 h and 1 h, 0 dB",damage_weighted_sum,8,1.05,1.34,-0.08,2.26,0
+frame1,"opposed pair XZ, 100 h and 1 h, 0 dB",average,8,-1.28,3.9,-12.37,0.01,6
+frame1,"opposed pair YZ, equal hours, 0 dB",per_axis,8,0.14,0.94,-0.65,1.36,0
+frame1,"opposed pair YZ, equal hours, 0 dB",damage_weighted_sum,8,1.24,1.57,0.03,2.26,0
+frame1,"opposed pair YZ, equal hours, 0 dB",average,8,-0.97,1.57,-2.18,0.05,8
+frame1,"opposed pair YZ, 100 h and 1 h, 0 dB",per_axis,8,0.2,1.1,-0.44,1.47,0
+frame1,"opposed pair YZ, 100 h and 1 h, 0 dB",damage_weighted_sum,8,1.24,1.57,0.03,2.26,0
+frame1,"opposed pair YZ, 100 h and 1 h, 0 dB",average,8,-0.56,4.5,-13,0.08,5

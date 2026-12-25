@@ -1,0 +1,101 @@
+structure,condition,layouts,truth,check,cases,passes,false_passes,false_pass_percent,false_fail_percent
+barc,medium,designed,level,channels at least 1 times the fitted modes,12320,9600,1145,11.93,7.17
+barc,medium,designed,level,channels at least 1.25 times the fitted modes,12320,8480,437,5.153,11.69
+barc,medium,designed,level,channels at least 1.5 times the fitted modes,12320,7920,266,3.359,15.96
+barc,medium,designed,level,channels at least 2 times the fitted modes,12320,6240,41,0.6571,31.94
+barc,medium,designed,level,rehearsal,12320,8560,251,2.932,8.773
+barc,medium,designed,stress,channels at least 1 times the fitted modes,12320,9600,591,6.156,10.92
+barc,medium,designed,stress,channels at least 1.25 times the fitted modes,12320,8480,187,2.205,18
+barc,medium,designed,stress,channels at least 1.5 times the fitted modes,12320,7920,114,1.439,22.81
+barc,medium,designed,stress,channels at least 2 times the fitted modes,12320,6240,2,0.03205,38.32
+barc,medium,designed,stress,rehearsal,12320,9400,178,1.894,8.81
+frame0,medium,designed,level,channels at least 1 times the fitted modes,12320,4640,988,21.29,31.34
+frame0,medium,designed,level,channels at least 1.25 times the fitted modes,12320,3600,219,6.083,36.44
+frame0,medium,designed,level,channels at least 1.5 times the fitted modes,12320,2880,53,1.84,46.85
+frame0,medium,designed,level,channels at least 2 times the fitted modes,12320,1840,2,0.1087,65.44
+frame0,medium,designed,level,rehearsal,12320,4680,102,2.179,13.93
+frame0,medium,designed,stress,channels at least 1 times the fitted modes,12320,4640,878,18.92,43.61
+frame0,medium,designed,stress,channels at least 1.25 times the fitted modes,12320,3600,160,4.444,48.43
+frame0,medium,designed,stress,channels at least 1.5 times the fitted modes,12320,2880,52,1.806,57.61
+frame0,medium,designed,stress,channels at least 2 times the fitted modes,12320,1840,34,1.848,72.93
+frame0,medium,designed,stress,rehearsal,12320,5880,198,3.367,14.83
+frame1,medium,designed,level,channels at least 1 times the fitted modes,12320,5440,896,16.47,26.15
+frame1,medium,designed,level,channels at least 1.25 times the fitted modes,12320,4400,160,3.636,31.09
+frame1,medium,designed,level,channels at least 1.5 times the fitted modes,12320,3440,21,0.6105,44.43
+frame1,medium,designed,level,channels at least 2 times the fitted modes,12320,2480,7,0.2823,59.81
+frame1,medium,designed,level,rehearsal,12320,5720,164,2.867,9.703
+frame1,medium,designed,stress,channels at least 1 times the fitted modes,12320,5440,1198,22.02,42.85
+frame1,medium,designed,stress,channels at least 1.25 times the fitted modes,12320,4400,368,8.364,45.68
+frame1,medium,designed,stress,channels at least 1.5 times the fitted modes,12320,3440,73,2.122,54.64
+frame1,medium,designed,stress,channels at least 2 times the fitted modes,12320,2480,46,1.855,67.21
+frame1,medium,designed,stress,rehearsal,12320,6600,284,4.303,14.91
+frame2,medium,designed,level,channels at least 1 times the fitted modes,12320,4560,1167,25.59,36.8
+frame2,medium,designed,level,channels at least 1.25 times the fitted modes,12320,3520,362,10.28,41.18
+frame2,medium,designed,level,channels at least 1.5 times the fitted modes,12320,2880,139,4.826,48.95
+frame2,medium,designed,level,channels at least 2 times the fitted modes,12320,1840,14,0.7609,65.99
+frame2,medium,designed,level,rehearsal,12320,4800,130,2.708,13.02
+frame2,medium,designed,stress,channels at least 1 times the fitted modes,12320,4560,1083,23.75,48.27
+frame2,medium,designed,stress,channels at least 1.25 times the fitted modes,12320,3520,352,10,52.86
+frame2,medium,designed,stress,channels at least 1.5 times the fitted modes,12320,2880,230,7.986,60.57
+frame2,medium,designed,stress,channels at least 2 times the fitted modes,12320,1840,82,4.457,73.84
+frame2,medium,designed,stress,rehearsal,12320,5560,108,1.942,18.88
+barc,large,designed,level,channels at least 1 times the fitted modes,8960,6800,829,12.19,6.308
+barc,large,designed,level,channels at least 1.25 times the fitted modes,8960,5840,191,3.271,11.36
+barc,large,designed,level,channels at least 1.5 times the fitted modes,8960,5600,138,2.464,14.29
+barc,large,designed,level,channels at least 2 times the fitted modes,8960,4560,39,0.8553,29.06
+barc,large,designed,level,rehearsal,8960,6120,202,3.301,7.139
+barc,large,designed,stress,channels at least 1 times the fitted modes,8960,6800,3386,49.79,9.849
+barc,large,designed,stress,channels at least 1.25 times the fitted modes,8960,5840,2789,47.76,19.43
+barc,large,designed,stress,channels at least 1.5 times the fitted modes,8960,5600,2663,47.55,22.45
+barc,large,designed,stress,channels at least 2 times the fitted modes,8960,4560,2184,47.89,37.26
+barc,large,designed,stress,rehearsal,8960,6720,3218,47.89,7.526
+frame0,large,designed,level,channels at least 1 times the fitted modes,8960,3520,897,25.48,26.28
+frame0,large,designed,level,channels at least 1.25 times the fitted modes,8960,2640,247,9.356,32.74
+frame0,large,designed,level,channels at least 1.5 times the fitted modes,8960,2160,55,2.546,40.84
+frame0,large,designed,level,channels at least 2 times the fitted modes,8960,1520,2,0.1316,57.34
+frame0,large,designed,level,rehearsal,8960,3160,92,2.911,13.77
+frame0,large,designed,stress,channels at least 1 times the fitted modes,8960,3520,1397,39.69,38.75
+frame0,large,designed,stress,channels at least 1.25 times the fitted modes,8960,2640,722,27.35,44.66
+frame0,large,designed,stress,channels at least 1.5 times the fitted modes,8960,2160,530,24.54,52.97
+frame0,large,designed,stress,channels at least 2 times the fitted modes,8960,1520,379,24.93,67.08
+frame0,large,designed,stress,rehearsal,8960,4000,1084,27.1,15.87
+frame1,large,designed,level,channels at least 1 times the fitted modes,8960,3920,629,16.05,25.2
+frame1,large,designed,level,channels at least 1.25 times the fitted modes,8960,3360,141,4.196,26.84
+frame1,large,designed,level,channels at least 1.5 times the fitted modes,8960,2560,18,0.7031,42.23
+frame1,large,designed,level,channels at least 2 times the fitted modes,8960,1840,5,0.2717,58.3
+frame1,large,designed,level,rehearsal,8960,4160,142,3.413,8.682
+frame1,large,designed,stress,channels at least 1 times the fitted modes,8960,3920,1474,37.6,38.4
+frame1,large,designed,stress,channels at least 1.25 times the fitted modes,8960,3360,955,28.42,39.44
+frame1,large,designed,stress,channels at least 1.5 times the fitted modes,8960,2560,567,22.15,49.81
+frame1,large,designed,stress,channels at least 2 times the fitted modes,8960,1840,400,21.74,63.74
+frame1,large,designed,stress,rehearsal,8960,4680,1267,27.07,14.05
+frame2,large,designed,level,channels at least 1 times the fitted modes,8960,3520,1193,33.89,29.85
+frame2,large,designed,level,channels at least 1.25 times the fitted modes,8960,2560,426,16.64,35.66
+frame2,large,designed,level,channels at least 1.5 times the fitted modes,8960,2080,185,8.894,42.87
+frame2,large,designed,level,channels at least 2 times the fitted modes,8960,1600,35,2.188,52.82
+frame2,large,designed,level,rehearsal,8960,3200,235,7.344,10.61
+frame2,large,designed,stress,channels at least 1 times the fitted modes,8960,3520,1584,45,41.88
+frame2,large,designed,stress,channels at least 1.25 times the fitted modes,8960,2560,789,30.82,46.83
+frame2,large,designed,stress,channels at least 1.5 times the fitted modes,8960,2080,598,28.75,55.51
+frame2,large,designed,stress,channels at least 2 times the fitted modes,8960,1600,424,26.5,64.7
+frame2,large,designed,stress,rehearsal,8960,3760,1013,26.94,17.53
+barc,exact,designed and random,level,"leave-one-out, every gauge",11880,1827,35,1.916,79.78
+frame0,exact,designed and random,level,"leave-one-out, every gauge",11880,1481,6,0.4051,74.86
+frame1,exact,designed and random,level,"leave-one-out, every gauge",11880,1354,45,3.323,80.68
+frame2,exact,designed and random,level,"leave-one-out, every gauge",11880,1921,5,0.2603,68.69
+barc,exact,"designed, 1.5 or more",level,"leave-one-out, every gauge",5200,1197,0,0,76.19
+frame0,exact,"designed, 1.5 or more",level,"leave-one-out, every gauge",2080,855,0,0,58.89
+frame1,exact,"designed, 1.5 or more",level,"leave-one-out, every gauge",2320,499,0,0,78.49
+frame2,exact,"designed, 1.5 or more",level,"leave-one-out, every gauge",2000,1105,0,0,44.75
+barc,medium,designed and random,level,"leave-one-out, every gauge",11880,522,17,3.257,93.73
+frame0,medium,designed and random,level,"leave-one-out, every gauge",11880,33,2,6.061,99.31
+frame1,medium,designed and random,level,"leave-one-out, every gauge",11880,75,13,17.33,98.84
+frame2,medium,designed and random,level,"leave-one-out, every gauge",11880,22,0,0,99.48
+barc,medium,"designed, 1.5 or more",level,"leave-one-out, every gauge",5200,270,0,0,94.56
+frame0,medium,"designed, 1.5 or more",level,"leave-one-out, every gauge",2080,13,0,0,99.36
+frame1,medium,"designed, 1.5 or more",level,"leave-one-out, every gauge",2320,0,0,0,100
+frame2,medium,"designed, 1.5 or more",level,"leave-one-out, every gauge",2000,9,0,0,99.52
+barc,medium,designed,level,only the smallest count at or over 1.5 times,1120,1120,189,16.88,nan
+frame0,medium,designed,level,only the smallest count at or over 1.5 times,800,800,51,6.375,nan
+frame1,medium,designed,level,only the smallest count at or over 1.5 times,880,880,14,1.591,nan
+frame2,medium,designed,level,only the smallest count at or over 1.5 times,800,800,117,14.62,nan

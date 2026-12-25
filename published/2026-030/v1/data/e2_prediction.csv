@@ -1,0 +1,4 @@
+model,events,predicted_rms_db,predicted_p95_abs_db,mean_db,ignoring_pairs_rms_db,ignoring_pairs_p95_abs_db,square_sum_p5,square_sum_p50,square_sum_p95,index_abs_median,index_abs_p95
+A,8,1.635,2.276,-0.0,3.028,6.115,0.742,0.994,1.277,0.382,0.919
+B0,8,1.286,2.402,-0.224,2.103,4.126,0.751,1.031,1.378,0.275,0.723
+B1,4,1.173,2.269,-0.073,2.541,5.119,0.745,1.005,1.313,0.334,0.838

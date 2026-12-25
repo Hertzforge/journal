@@ -1,0 +1,7 @@
+family,motion_applied,median_db,width90_db,least_db,most_db
+mixed,full foot motion,-0,0.1,-0.1,0.08
+mixed,"rigid, six axes",-5.25,15.03,-43.11,5.61
+mixed,"rigid, three translations",-6.83,15.67,-43.57,4.03
+coherent,full foot motion,-0.01,0.12,-0.32,0.11
+coherent,"rigid, six axes",-4.41,14.38,-41.97,7.72
+coherent,"rigid, three translations",-5.9,15.03,-43.25,7.89

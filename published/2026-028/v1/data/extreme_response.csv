@@ -1,0 +1,9 @@
+structures,candidate,missions,stress_db_median,axis_db_median,direction_db_median,axis_says_less,axis_worst_miss_db,direction_says_less,direction_worst_miss_db,corr_axis,corr_direction
+box,per_axis,80,2.802,3.041,4.942,34,1.139,2,0.458,0.667,0.206
+box,per_axis_no_cross,80,2.917,3.041,11.868,37,2.348,0,-4.705,0.629,0.276
+box,directional,80,2.729,2.936,3.404,31,0.826,9,0.482,0.682,0.369
+box,damage_weighted_sum,80,5.156,5.621,6.089,18,0.919,2,0.221,0.659,0.656
+frames,per_axis,100,2.983,3.253,4.698,31,1.612,1,0.049,0.563,0.371
+frames,per_axis_no_cross,100,3.162,3.253,10.372,44,1.985,0,-0.92,0.575,0.246
+frames,directional,100,2.7,3.005,3.71,33,1.291,3,0.2,0.573,0.592
+frames,damage_weighted_sum,100,4.824,5.484,6.17,13,1.497,1,0.011,0.481,0.43

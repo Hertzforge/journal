@@ -1,0 +1,7 @@
+,lab,field,indep_drives,lab_id,min_drive,zero
+as modeled,box_1,0.419,0.4481,0.5206,0.4146,1.731
+as modeled,box_10,3.967,5.047,5.163,4.761,4.916
+as modeled,plate_1,8.99,8.132,8.278,8.305,7.812
+unit and noise,box_1,0.5254,0.5935,0.668,0.5232,2.147
+unit and noise,box_10,4.002,5.085,5.194,4.828,4.919
+unit and noise,plate_1,9.265,7.874,8.378,8.454,7.858

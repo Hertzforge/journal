@@ -1,0 +1,6 @@
+structure,family,mission,exponent,rule,point,dirlik_db,rainflow_db,standard_error_db
+frame1,coherent,3,9,damage_weighted_sum,62,-0.249,0.039,0.058
+frame1,coherent,4,9,damage_weighted_sum,36,-0.187,0.527,0.14
+frame1,coherent,3,7.5,damage_weighted_sum,62,-0.139,0.072,0.051
+frame0,coherent,3,7.5,damage_weighted_sum,60,-0.105,0.124,0.072
+box,coherent,3,7.5,per_axis,76,-1.109,-1.103,0.016

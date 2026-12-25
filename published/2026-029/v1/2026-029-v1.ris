@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - When the Field Gauges Are Not the Laboratory's Control Points: How Many Gauges Are Enough, and Which Checks Can Be Trusted, in Simulation
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-029
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618638
+UR  - https://hertzforge.com/journal/2026-029/v1/
+AB  - A field record is often taken at gauges that are not where the laboratory will control its test. Response expansion fills the gap: the motion at the gauges is fitted with the structure's mode shapes and the fit is read at the control points. This article asks how many gauges that needs and what check tells the user it can be trusted. Everything is simulated, open loop, on linear models: a box with a bolted component and three frames of one generator, with units that differ from their models. With the fit studied, which uses modes within a factor of 1.5 of the band, the channels needed for a median error of 3 dB in acceleration level followed the number of fitted modes better than the number inside the band: a median of 1.3 channels per fitted mode, 1.6 at the 90th percentile, leaving out nine of 64 bands that never got there. The count of all modes up to the band's top served as well, and with the narrowest fit the need did not follow the fitted modes on the box. Beyond twice the fitted modes, more channels gained little. No check could be trusted alone. Requiring 1.5 channels per fitted mode, a multiple chosen after the results were seen, let through 2 to 3 percent false passes when large layouts were pooled in, but at the smallest count that meets it up to 17 percent of cases were over 3 dB. Leaving each gauge out in turn and predicting it from the others, with every gauge held to 3 dB, rejected 94 to 99 percent of good cases, and a looser form passed too many bad ones on the frames. Rehearsing the flight on perturbed models did best, but on the same kind of error it was scored against. In small trials with other kinds it held against several; with loosened joints it failed in stress on all three frames and in acceleration on one. Neither check made before the flight protected stress when the model was far from the unit. A first result, that a test can meet every gauge and miss by 6 to 16 dB elsewhere, was mainly an unregularized inverse of a badly conditioned square control set; with regularization 0.8 dB remained on the box and 3.9 to 6.2 dB on the frames.
+ER  - 

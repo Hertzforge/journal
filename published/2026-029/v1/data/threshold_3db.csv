@@ -1,0 +1,335 @@
+fit,truth,indicator,threshold,set,flight_layout_bands,passes_share,false_pass_of_passes,false_pass_of_bad,false_fail_of_good,false_pass_p5,false_pass_p95
+f1.5,level,virtual_level,3,set on,9240,0.6582,0.03551,0.07576,0.08186,0.02605,0.04614
+f1.5,level,virtual_level,3,"demonstration, other flights",9240,0.6506,0.02312,0.0492,0.08449,0.01696,0.02991
+f1.5,level,virtual_level,3,frames,55440,0.3566,0.02919,0.0174,0.1389,0.02546,0.03304
+f1.5,level,virtual_level,3,"demonstration, small model error",13440,0.6426,0.02617,0.05211,0.07613,0.01986,0.03295
+f1.5,level,virtual_level,3,"demonstration, large model error",13440,0.6426,0.03555,0.06791,0.06615,0.02875,0.04248
+f1.5,level,virtual_level,3,"frames, large model error",40320,0.3434,0.0515,0.02811,0.122,0.04512,0.05857
+f1.5,level,virtual_level,3,"demonstration, one channel reading half",11760,0.5918,0.05216,0.07715,0.06492,0.04524,0.05928
+f1.5,level,virtual_level,3,"frames, one channel reading half",35280,0.2902,0.06857,0.02881,0.1263,0.06254,0.07476
+f1.5,level,virtual_stress,3,set on,9240,0.7097,0.08112,0.1866,0.05682,0.07167,0.09067
+f1.5,level,virtual_stress,3,"demonstration, other flights",9240,0.7025,0.07441,0.171,0.06345,0.06581,0.08432
+f1.5,level,virtual_stress,3,frames,55440,0.4083,0.2092,0.1428,0.1968,0.2033,0.2143
+f1.5,level,virtual_stress,3,"demonstration, small model error",13440,0.6933,0.07663,0.1646,0.05482,0.07025,0.08255
+f1.5,level,virtual_stress,3,"demonstration, large model error",13440,0.6933,0.08972,0.1849,0.049,0.08261,0.09666
+f1.5,level,virtual_stress,3,"frames, large model error",40320,0.3919,0.2387,0.1487,0.1957,0.2282,0.2503
+f1.5,level,virtual_stress,3,"demonstration, one channel reading half",11760,0.6496,0.124,0.2013,0.05145,0.1152,0.1317
+f1.5,level,virtual_stress,3,"frames, one channel reading half",35280,0.3375,0.2871,0.1403,0.2222,0.2788,0.2955
+f1.5,level,loo_line,3,set on,5940,0.3507,0.02688,0.02894,0.4939,0.01755,0.03733
+f1.5,level,loo_line,3,"demonstration, other flights",5940,0.3608,0.03033,0.03437,0.4868,0.02152,0.03929
+f1.5,level,loo_line,3,frames,35640,0.1307,0.1062,0.02297,0.7044,0.09413,0.118
+f1.5,level,loo_line,3,"demonstration, large model error",8640,0.3328,0.03617,0.03438,0.5065,0.02765,0.04475
+f1.5,level,loo_line,3,"frames, large model error",25920,0.1214,0.1182,0.02248,0.704,0.1031,0.1333
+f1.5,level,loo_line,3,"demonstration, one channel reading half",7560,0.2602,0.02847,0.01793,0.5693,0.0193,0.03802
+f1.5,level,loo_line,3,"frames, one channel reading half",22680,0.07571,0.1299,0.01408,0.7815,0.1108,0.1475
+f1.5,level,loo_line,3,"demonstration, plate model",5760,0.3014,0.0432,0.02769,0.4556,0.03346,0.05363
+f1.5,level,loo_line_worst,3,set on,5940,0.04529,0.03346,0.004651,0.9351,0.01453,0.05465
+f1.5,level,loo_line_worst,3,"demonstration, other flights",5940,0.04259,0.03162,0.004231,0.9395,0.008263,0.06224
+f1.5,level,loo_line_worst,3,frames,35640,0.003648,0.1154,0.0006959,0.9918,0.07029,0.1654
+f1.5,level,loo_line_worst,3,"demonstration, large model error",8640,0.03507,0.0462,0.004628,0.9485,0.02453,0.07147
+f1.5,level,loo_line_worst,3,"frames, large model error",25920,0.002894,0.1333,0.0006043,0.9931,0.06052,0.2106
+f1.5,level,loo_line_worst,3,"demonstration, one channel reading half",7560,0,nan,0,1,nan,nan
+f1.5,level,loo_line_worst,3,"frames, one channel reading half",22680,0.0001764,0,0,0.9994,0,0
+f1.5,level,loo_line_worst,3,"demonstration, plate model",5760,0.03663,0.03318,0.002584,0.9331,0.01402,0.05653
+f1.5,level,loo_level,3,set on,9240,0.531,0.03995,0.06875,0.2628,0.03202,0.04787
+f1.5,level,loo_level,3,"demonstration, other flights",9240,0.5366,0.04861,0.08531,0.2647,0.04093,0.05794
+f1.5,level,loo_level,3,frames,55440,0.2225,0.1745,0.06494,0.5431,0.1651,0.1834
+f1.5,level,loo_level,3,"demonstration, small model error",13440,0.5333,0.04492,0.07424,0.2479,0.03764,0.05215
+f1.5,level,loo_level,3,"demonstration, large model error",13440,0.5085,0.04843,0.07321,0.2709,0.04114,0.05525
+f1.5,level,loo_level,3,"frames, large model error",40320,0.2112,0.1887,0.06336,0.5382,0.1781,0.1995
+f1.5,level,loo_level,3,"demonstration, one channel reading half",11760,0.4195,0.04399,0.04612,0.3315,0.03772,0.05074
+f1.5,level,loo_level,3,"frames, one channel reading half",35280,0.1527,0.2273,0.05023,0.6187,0.2152,0.2402
+f1.5,level,loo_level,3,"demonstration, plate model",8960,0.4423,0.06889,0.06762,0.2505,0.05978,0.0791
+f1.5,level,loo_level_worst,3,set on,9240,0.1047,0.02999,0.01017,0.8532,0.01586,0.04505
+f1.5,level,loo_level_worst,3,"demonstration, other flights",9240,0.101,0.02572,0.008496,0.8583,0.01259,0.04052
+f1.5,level,loo_level_worst,3,frames,55440,0.02455,0.09331,0.003831,0.9446,0.07339,0.1143
+f1.5,level,loo_level_worst,3,"demonstration, small model error",13440,0.1141,0.02934,0.01038,0.8364,0.01787,0.04243
+f1.5,level,loo_level_worst,3,"demonstration, large model error",13440,0.07946,0.04494,0.01062,0.8856,0.02734,0.06572
+f1.5,level,loo_level_worst,3,"frames, large model error",40320,0.01949,0.1018,0.003154,0.9528,0.07767,0.1279
+f1.5,level,loo_level_worst,3,"demonstration, one channel reading half",11760,0.0004252,0.4,0.0004251,0.9996,0,0.8
+f1.5,level,loo_level_worst,3,"frames, one channel reading half",35280,0.0007937,0.3929,0.0004514,0.9984,0.2172,0.5519
+f1.5,level,loo_level_worst,3,"demonstration, plate model",8960,0.07578,0.0324,0.00545,0.8665,0.01621,0.0494
+f1.5,level,loo_level_loud,3,set on,9240,0.5694,0.05664,0.1045,0.2232,0.04747,0.06653
+f1.5,level,loo_level_loud,3,"demonstration, other flights",9240,0.5746,0.06122,0.115,0.2231,0.05419,0.06961
+f1.5,level,loo_level_loud,3,frames,55440,0.3145,0.2131,0.1121,0.3843,0.2056,0.2194
+f1.5,level,loo_level_loud,3,"demonstration, small model error",13440,0.5712,0.05562,0.09846,0.2036,0.04938,0.06241
+f1.5,level,loo_level_loud,3,"demonstration, large model error",13440,0.5465,0.05977,0.0971,0.2257,0.05188,0.06662
+f1.5,level,loo_level_loud,3,"frames, large model error",40320,0.3089,0.2374,0.1165,0.365,0.2273,0.2469
+f1.5,level,loo_level_loud,3,"demonstration, one channel reading half",11760,0.4749,0.06822,0.08098,0.2624,0.06106,0.0762
+f1.5,level,loo_level_loud,3,"frames, one channel reading half",35280,0.2378,0.2826,0.09731,0.4484,0.2731,0.292
+f1.5,level,loo_level_loud,3,"demonstration, plate model",8960,0.5013,0.1126,0.1253,0.1903,0.1025,0.1234
+f1.5,line,virtual_level,3,set on,5940,0.6468,0.2119,0.2859,0.02102,0.1754,0.2511
+f1.5,line,virtual_level,3,"demonstration, other flights",5940,0.6412,0.1864,0.2559,0.02085,0.1606,0.2133
+f1.5,line,virtual_level,3,frames,35640,0.3478,0.2037,0.09907,0.02807,0.194,0.2145
+f1.5,line,virtual_level,3,"demonstration, large model error",8640,0.6326,0.2265,0.2849,0.01537,0.1994,0.2543
+f1.5,line,virtual_level,3,"frames, large model error",25920,0.3343,0.2312,0.1048,0.02259,0.2182,0.2444
+f1.5,line,virtual_level,3,"demonstration, one channel reading half",7560,0.5804,0.2443,0.2557,0.01515,0.219,0.2684
+f1.5,line,virtual_level,3,"frames, one channel reading half",22680,0.2802,0.2709,0.09588,0.02071,0.2602,0.2828
+f1.5,line,virtual_stress,3,set on,5940,0.7135,0.2775,0.4131,0.01002,0.2426,0.3137
+f1.5,line,virtual_stress,3,"demonstration, other flights",5940,0.7094,0.2568,0.3899,0.01043,0.2334,0.2784
+f1.5,line,virtual_stress,3,frames,35640,0.4175,0.3873,0.2261,0.1022,0.372,0.401
+f1.5,line,virtual_stress,3,"demonstration, large model error",8640,0.6926,0.2891,0.3981,0.009315,0.2637,0.313
+f1.5,line,virtual_stress,3,"frames, large model error",25920,0.4051,0.4126,0.2268,0.09507,0.3962,0.4309
+f1.5,line,virtual_stress,3,"demonstration, one channel reading half",7560,0.6487,0.3189,0.373,0.008019,0.2963,0.341
+f1.5,line,virtual_stress,3,"frames, one channel reading half",22680,0.3484,0.4676,0.2059,0.1108,0.4499,0.4847
+f1.5,line,loo_line,3,set on,5940,0.3507,0.04897,0.03583,0.3595,0.03701,0.06212
+f1.5,line,loo_line,3,"demonstration, other flights",5940,0.3608,0.056,0.04324,0.3608,0.04218,0.0694
+f1.5,line,loo_line,3,frames,35640,0.1307,0.179,0.03272,0.6233,0.1598,0.1988
+f1.5,line,loo_line,3,"demonstration, large model error",8640,0.3328,0.06261,0.04142,0.3724,0.05206,0.07405
+f1.5,line,loo_line,3,"frames, large model error",25920,0.1214,0.1767,0.0291,0.62,0.1572,0.1985
+f1.5,line,loo_line,3,"demonstration, one channel reading half",7560,0.2602,0.05084,0.02385,0.4455,0.03786,0.06509
+f1.5,line,loo_line,3,"frames, one channel reading half",22680,0.07571,0.1974,0.01889,0.7087,0.1711,0.2253
+f1.5,line,loo_line,3,"demonstration, plate model",5760,0.3014,0.08122,0.04031,0.2949,0.06741,0.09548
+f1.5,line,loo_line_worst,3,set on,5940,0.04529,0.03717,0.003512,0.9163,0.01934,0.05779
+f1.5,line,loo_line_worst,3,"demonstration, other flights",5940,0.04259,0.03557,0.003243,0.9229,0.01261,0.06282
+f1.5,line,loo_line_worst,3,frames,35640,0.003648,0.3077,0.001569,0.9911,0.2314,0.4
+f1.5,line,loo_line_worst,3,"demonstration, large model error",8640,0.03507,0.0495,0.003451,0.9329,0.02769,0.07477
+f1.5,line,loo_line_worst,3,"frames, large model error",25920,0.002894,0.3333,0.001309,0.9927,0.2057,0.4661
+f1.5,line,loo_line_worst,3,"demonstration, one channel reading half",7560,0,nan,0,1,nan,nan
+f1.5,line,loo_line_worst,3,"frames, one channel reading half",22680,0.0001764,0.5,0.0001114,0.9996,0,1
+f1.5,line,loo_line_worst,3,"demonstration, plate model",5760,0.03663,0.03791,0.002287,0.9103,0.01769,0.06132
+f1.5,line,loo_level,3,set on,5940,0.5219,0.1371,0.1493,0.1351,0.1066,0.1698
+f1.5,line,loo_level,3,"demonstration, other flights",5940,0.5301,0.1331,0.151,0.1374,0.1132,0.1548
+f1.5,line,loo_level,3,frames,35640,0.2263,0.294,0.09303,0.4392,0.2784,0.3084
+f1.5,line,loo_level,3,"demonstration, large model error",8640,0.4981,0.1485,0.147,0.1465,0.1259,0.1688
+f1.5,line,loo_level,3,"frames, large model error",25920,0.2107,0.2937,0.08396,0.4341,0.2763,0.3106
+f1.5,line,loo_level,3,"demonstration, one channel reading half",7560,0.4115,0.1363,0.1011,0.202,0.1153,0.1591
+f1.5,line,loo_level,3,"frames, one channel reading half",22680,0.1532,0.3477,0.0673,0.521,0.3285,0.3642
+f1.5,line,loo_level,3,"demonstration, plate model",5760,0.434,0.2188,0.1564,0.1366,0.1995,0.2397
+f1.5,line,loo_level_worst,3,set on,5940,0.08013,0.03151,0.005269,0.851,0.01642,0.04953
+f1.5,line,loo_level_worst,3,"demonstration, other flights",5940,0.08266,0.03055,0.005405,0.8496,0.01648,0.04632
+f1.5,line,loo_level_worst,3,frames,35640,0.02219,0.1934,0.006003,0.9372,0.1556,0.2373
+f1.5,line,loo_level_worst,3,"demonstration, large model error",8640,0.06123,0.05482,0.006673,0.8836,0.03473,0.07944
+f1.5,line,loo_level_worst,3,"frames, large model error",25920,0.01794,0.1849,0.004502,0.9444,0.1448,0.2337
+f1.5,line,loo_level_worst,3,"demonstration, one channel reading half",7560,0.0005291,0.5,0.000477,0.9994,0,1
+f1.5,line,loo_level_worst,3,"frames, one channel reading half",22680,0.0009259,0.4286,0.0005014,0.9975,0.2353,0.6364
+f1.5,line,loo_level_worst,3,"demonstration, plate model",5760,0.05312,0.05556,0.00486,0.8722,0.03313,0.08137
+f1.5,line,loo_level_loud,3,set on,5940,0.5768,0.1798,0.2164,0.0915,0.1513,0.2142
+f1.5,line,loo_level_loud,3,"demonstration, other flights",5940,0.5818,0.1739,0.2166,0.09795,0.1554,0.1923
+f1.5,line,loo_level_loud,3,frames,35640,0.329,0.3511,0.1615,0.2507,0.3375,0.3654
+f1.5,line,loo_level_loud,3,"demonstration, large model error",8640,0.5503,0.188,0.2057,0.1008,0.167,0.2105
+f1.5,line,loo_level_loud,3,"frames, large model error",25920,0.321,0.3707,0.1614,0.2318,0.3556,0.3866
+f1.5,line,loo_level_loud,3,"demonstration, one channel reading half",7560,0.4831,0.193,0.1681,0.1247,0.1749,0.2123
+f1.5,line,loo_level_loud,3,"frames, one channel reading half",22680,0.2492,0.4188,0.1319,0.3056,0.4039,0.434
+f1.5,line,loo_level_loud,3,"demonstration, plate model",5760,0.5104,0.3092,0.2599,0.1021,0.2863,0.3305
+f1.5,stress,virtual_level,3,set on,9240,0.6582,0.01792,0.05002,0.1541,0.01404,0.02139
+f1.5,stress,virtual_level,3,"demonstration, other flights",9240,0.6506,0.02063,0.05701,0.1666,0.01064,0.03312
+f1.5,stress,virtual_level,3,frames,55440,0.3566,0.09924,0.07056,0.3556,0.0878,0.1121
+f1.5,stress,virtual_level,3,"demonstration, small model error",13440,0.6426,0.007411,0.02073,0.1719,0.005556,0.009548
+f1.5,stress,virtual_level,3,"demonstration, large model error",13440,0.6426,0.4826,0.5064,0.1423,0.3862,0.5944
+f1.5,stress,virtual_level,3,"frames, large model error",40320,0.3434,0.3214,0.1699,0.3351,0.2761,0.3662
+f1.5,stress,virtual_level,3,"demonstration, one channel reading half",11760,0.5918,0.02888,0.05507,0.1666,0.02133,0.03681
+f1.5,stress,virtual_level,3,"frames, one channel reading half",35280,0.2902,0.1629,0.0801,0.4071,0.1507,0.1746
+f1.5,stress,virtual_stress,3,set on,9240,0.7097,0.02028,0.06104,0.09007,0.01519,0.02578
+f1.5,stress,virtual_stress,3,"demonstration, other flights",9240,0.7025,0.01926,0.05747,0.09894,0.009704,0.03071
+f1.5,stress,virtual_stress,3,frames,55440,0.4083,0.03715,0.03025,0.2113,0.0273,0.05086
+f1.5,stress,virtual_stress,3,"demonstration, small model error",13440,0.6933,0.005688,0.01716,0.105,0.004169,0.007432
+f1.5,stress,virtual_stress,3,"demonstration, large model error",13440,0.6933,0.4839,0.5478,0.07679,0.3834,0.5799
+f1.5,stress,virtual_stress,3,"frames, large model error",40320,0.3919,0.28,0.1689,0.1948,0.2293,0.336
+f1.5,stress,virtual_stress,3,"demonstration, one channel reading half",11760,0.6496,0.04228,0.08849,0.0979,0.03456,0.05003
+f1.5,stress,virtual_stress,3,"frames, one channel reading half",35280,0.3375,0.06752,0.03861,0.2318,0.05653,0.07886
+f1.5,stress,loo_line,3,set on,5940,0.3507,0.024,0.03676,0.5561,0.01487,0.03459
+f1.5,stress,loo_line,3,"demonstration, other flights",5940,0.3608,0.02473,0.03955,0.5457,0.016,0.03345
+f1.5,stress,loo_line,3,frames,35640,0.1307,0.1732,0.04612,0.7877,0.158,0.1893
+f1.5,stress,loo_line,3,"demonstration, large model error",8640,0.3328,0.4522,0.2499,0.5419,0.3492,0.5584
+f1.5,stress,loo_line,3,"frames, large model error",25920,0.1214,0.3681,0.06984,0.7871,0.3227,0.4133
+f1.5,stress,loo_line,3,"demonstration, one channel reading half",7560,0.2602,0.02491,0.02154,0.6371,0.01508,0.0365
+f1.5,stress,loo_line,3,"frames, one channel reading half",22680,0.07571,0.2301,0.03005,0.8614,0.2087,0.2528
+f1.5,stress,loo_line_worst,3,set on,5940,0.04529,0.02974,0.005882,0.943,0.0114,0.05215
+f1.5,stress,loo_line_worst,3,"demonstration, other flights",5940,0.04259,0.03162,0.00597,0.9467,0.008094,0.05932
+f1.5,stress,loo_line_worst,3,frames,35640,0.003648,0.3,0.002229,0.995,0.2126,0.3987
+f1.5,stress,loo_line_worst,3,"demonstration, large model error",8640,0.03507,0.5512,0.0321,0.9604,0.3953,0.69
+f1.5,stress,loo_line_worst,3,"frames, large model error",25920,0.002894,0.5467,0.002473,0.9964,0.4194,0.6627
+f1.5,stress,loo_line_worst,3,"demonstration, one channel reading half",7560,0,nan,0,1,nan,nan
+f1.5,stress,loo_line_worst,3,"frames, one channel reading half",22680,0.0001764,0.5,0.0001521,0.9998,0,1
+f1.5,stress,loo_level,3,set on,9240,0.531,0.03486,0.07848,0.3294,0.02868,0.04186
+f1.5,stress,loo_level,3,"demonstration, other flights",9240,0.5366,0.04094,0.09333,0.327,0.03174,0.04972
+f1.5,stress,loo_level,3,frames,55440,0.2225,0.1967,0.08728,0.6414,0.1842,0.2091
+f1.5,stress,loo_level,3,"demonstration, small model error",13440,0.5333,0.03474,0.08063,0.3316,0.02901,0.04088
+f1.5,stress,loo_level,3,"demonstration, large model error",13440,0.5085,0.4933,0.4095,0.3352,0.3937,0.5917
+f1.5,stress,loo_level,3,"frames, large model error",40320,0.2112,0.3878,0.1261,0.6311,0.3404,0.4341
+f1.5,stress,loo_level,3,"demonstration, one channel reading half",11760,0.4195,0.0371,0.05014,0.4143,0.03071,0.0444
+f1.5,stress,loo_level,3,"frames, one channel reading half",35280,0.1527,0.261,0.06752,0.7247,0.2472,0.2759
+f1.5,stress,loo_level_worst,3,set on,9240,0.1047,0.02792,0.01239,0.8669,0.01529,0.04479
+f1.5,stress,loo_level_worst,3,"demonstration, other flights",9240,0.101,0.02465,0.01057,0.8712,0.01039,0.04084
+f1.5,stress,loo_level_worst,3,frames,55440,0.02455,0.2256,0.01104,0.9619,0.2006,0.2512
+f1.5,stress,loo_level_worst,3,"demonstration, small model error",13440,0.1141,0.02673,0.01328,0.8558,0.01426,0.03981
+f1.5,stress,loo_level_worst,3,"demonstration, large model error",13440,0.07946,0.4934,0.06403,0.8961,0.3811,0.6223
+f1.5,stress,loo_level_worst,3,"frames, large model error",40320,0.01949,0.4109,0.01233,0.9672,0.3455,0.4775
+f1.5,stress,loo_level_worst,3,"demonstration, one channel reading half",11760,0.0004252,0.4,0.0005479,0.9996,0,0.8786
+f1.5,stress,loo_level_worst,3,"frames, one channel reading half",35280,0.0007937,0.5714,0.0007683,0.9992,0.4135,0.75
+f1.5,stress,loo_level_loud,3,set on,9240,0.5694,0.03935,0.095,0.2842,0.03256,0.04699
+f1.5,stress,loo_level_loud,3,"demonstration, other flights",9240,0.5746,0.04238,0.1034,0.2804,0.03364,0.05227
+f1.5,stress,loo_level_loud,3,frames,55440,0.3145,0.2029,0.1272,0.497,0.1919,0.2165
+f1.5,stress,loo_level_loud,3,"demonstration, small model error",13440,0.5712,0.03712,0.09229,0.2859,0.03095,0.04332
+f1.5,stress,loo_level_loud,3,"demonstration, large model error",13440,0.5465,0.4919,0.439,0.2835,0.3842,0.6073
+f1.5,stress,loo_level_loud,3,"frames, large model error",40320,0.3089,0.3983,0.1894,0.4696,0.3597,0.4435
+f1.5,stress,loo_level_loud,3,"demonstration, one channel reading half",11760,0.4749,0.05067,0.07753,0.3462,0.04307,0.05789
+f1.5,stress,loo_level_loud,3,"frames, one channel reading half",35280,0.2378,0.2797,0.1127,0.5819,0.2663,0.2951
+prior,level,virtual_level,3,set on,9240,0.9074,0.008588,0.1443,0.04908,0.005972,0.01158
+prior,level,virtual_level,3,"demonstration, other flights",9240,0.9051,0.007533,0.1332,0.05327,0.005133,0.01065
+prior,level,virtual_level,3,frames,55440,0.7258,0.02731,0.1113,0.1409,0.02105,0.03446
+prior,level,virtual_level,3,"demonstration, small model error",13440,0.8907,0.003007,0.0602,0.07063,0.002173,0.00384
+prior,level,virtual_level,3,"demonstration, large model error",13440,0.8907,0.03901,0.3089,0.03555,0.0298,0.04859
+prior,level,virtual_level,3,"frames, large model error",40320,0.7079,0.1682,0.3378,0.09076,0.1414,0.1922
+prior,level,virtual_level,3,"demonstration, one channel reading half",11760,0.8751,0.03265,0.2605,0.04919,0.02805,0.0371
+prior,level,virtual_level,3,"frames, one channel reading half",35280,0.6662,0.04553,0.1194,0.1476,0.03724,0.05516
+prior,level,virtual_stress,3,set on,9240,0.9505,0.0304,0.5351,0.02574,0.02532,0.0352
+prior,level,virtual_stress,3,"demonstration, other flights",9240,0.9508,0.0288,0.5349,0.02681,0.02299,0.03577
+prior,level,virtual_stress,3,frames,55440,0.8483,0.07559,0.3599,0.04583,0.06662,0.08602
+prior,level,virtual_stress,3,"demonstration, small model error",13440,0.9426,0.02052,0.4348,0.0338,0.01762,0.02353
+prior,level,virtual_stress,3,"demonstration, large model error",13440,0.9426,0.07704,0.6455,0.01979,0.06714,0.08818
+prior,level,virtual_stress,3,"frames, large model error",40320,0.8342,0.2445,0.5788,0.02685,0.2209,0.2701
+prior,level,virtual_stress,3,"demonstration, one channel reading half",11760,0.9344,0.07199,0.6132,0.02607,0.06667,0.07843
+prior,level,virtual_stress,3,"frames, one channel reading half",35280,0.8105,0.1185,0.378,0.04214,0.108,0.13
+prior,level,loo_line,3,set on,5940,0.6123,0.006599,0.05797,0.3462,0.003599,0.01039
+prior,level,loo_line,3,"demonstration, other flights",5940,0.6094,0.005525,0.05089,0.351,0.002506,0.00883
+prior,level,loo_line,3,frames,35640,0.3225,0.008091,0.01539,0.6148,0.006101,0.01028
+prior,level,loo_line,3,"demonstration, large model error",8640,0.5294,0.008964,0.03347,0.3887,0.005251,0.01304
+prior,level,loo_line,3,"frames, large model error",25920,0.1875,0.0323,0.01622,0.7103,0.02329,0.04082
+prior,level,loo_line,3,"demonstration, one channel reading half",7560,0.4743,0.008087,0.02816,0.4553,0.004235,0.01232
+prior,level,loo_line,3,"frames, one channel reading half",22680,0.2234,0.006909,0.00631,0.7064,0.004537,0.009422
+prior,level,loo_line,3,"demonstration, plate model",5760,0.4974,0.00733,0.0161,0.3618,0.003852,0.01181
+prior,level,loo_line_worst,3,set on,5940,0.07424,0.004535,0.004831,0.9206,0,0.01
+prior,level,loo_line_worst,3,"demonstration, other flights",5940,0.07542,0.008929,0.01018,0.92,0,0.02018
+prior,level,loo_line_worst,3,frames,35640,0.0008979,0.09375,0.0004964,0.999,0.02317,0.1906
+prior,level,loo_line_worst,3,"demonstration, large model error",8640,0.0544,0.006383,0.002449,0.937,0,0.01327
+prior,level,loo_line_worst,3,"frames, large model error",25920,0.0004244,0.4545,0.0005165,0.9996,0.1818,0.7143
+prior,level,loo_line_worst,3,"demonstration, one channel reading half",7560,0.0001323,0,0,0.9998,0,0
+prior,level,loo_line_worst,3,"frames, one channel reading half",22680,0,nan,0,1,nan,nan
+prior,level,loo_line_worst,3,"demonstration, plate model",5760,0.05087,0.006826,0.001534,0.9347,0,0.02063
+prior,level,loo_level,3,set on,9240,0.8234,0.01236,0.1884,0.1404,0.0103,0.01466
+prior,level,loo_level,3,"demonstration, other flights",9240,0.8155,0.01022,0.1628,0.1493,0.007154,0.01318
+prior,level,loo_level,3,frames,55440,0.6104,0.03215,0.1101,0.2812,0.02782,0.03632
+prior,level,loo_level,3,"demonstration, small model error",13440,0.8303,0.01013,0.189,0.1399,0.007949,0.01247
+prior,level,loo_level,3,"demonstration, large model error",13440,0.733,0.01675,0.1091,0.1879,0.01289,0.0204
+prior,level,loo_level,3,"frames, large model error",40320,0.4577,0.07413,0.09628,0.3457,0.06715,0.08156
+prior,level,loo_level,3,"demonstration, one channel reading half",11760,0.7014,0.02061,0.1318,0.2285,0.01715,0.02473
+prior,level,loo_level,3,"frames, one channel reading half",35280,0.5,0.03747,0.07373,0.3548,0.03344,0.04216
+prior,level,loo_level,3,"demonstration, plate model",8960,0.7076,0.03849,0.1335,0.1453,0.03403,0.04256
+prior,level,loo_level_worst,3,set on,9240,0.2003,0.007563,0.02806,0.7898,0.002784,0.01274
+prior,level,loo_level_worst,3,"demonstration, other flights",9240,0.1977,0.005473,0.02114,0.7927,0.001108,0.0105
+prior,level,loo_level_worst,3,frames,55440,0.04989,0.03651,0.01022,0.9415,0.02803,0.04561
+prior,level,loo_level_worst,3,"demonstration, small model error",13440,0.221,0.009091,0.04515,0.7708,0.004736,0.01429
+prior,level,loo_level_worst,3,"demonstration, large model error",13440,0.1411,0.01476,0.01852,0.8433,0.008348,0.0214
+prior,level,loo_level_worst,3,"frames, large model error",40320,0.0276,0.06289,0.004927,0.9601,0.04497,0.08301
+prior,level,loo_level_worst,3,"demonstration, one channel reading half",11760,0.006378,0.1067,0.006202,0.9936,0.04809,0.1715
+prior,level,loo_level_worst,3,"frames, one channel reading half",35280,0.003316,0.08547,0.001115,0.9959,0.03998,0.136
+prior,level,loo_level_worst,3,"demonstration, plate model",8960,0.1344,0.01246,0.008206,0.8333,0.004236,0.02304
+prior,level,loo_level_loud,3,set on,9240,0.8847,0.02349,0.3848,0.08672,0.02021,0.02659
+prior,level,loo_level_loud,3,"demonstration, other flights",9240,0.8935,0.02326,0.4059,0.08019,0.01951,0.0269
+prior,level,loo_level_loud,3,frames,55440,0.7387,0.05042,0.2091,0.1465,0.04538,0.05582
+prior,level,loo_level_loud,3,"demonstration, small model error",13440,0.9097,0.02307,0.4716,0.06993,0.02006,0.02642
+prior,level,loo_level_loud,3,"demonstration, large model error",13440,0.7986,0.03233,0.2295,0.1293,0.02838,0.03653
+prior,level,loo_level_loud,3,"frames, large model error",40320,0.5871,0.1242,0.2069,0.206,0.1143,0.1347
+prior,level,loo_level_loud,3,"demonstration, one channel reading half",11760,0.8029,0.0395,0.2891,0.1338,0.03492,0.04354
+prior,level,loo_level_loud,3,"frames, one channel reading half",35280,0.652,0.07073,0.1815,0.1876,0.06448,0.07721
+prior,level,loo_level_loud,3,"demonstration, plate model",8960,0.8106,0.09252,0.3676,0.07586,0.0857,0.0994
+prior,line,virtual_level,3,set on,5940,0.8838,0.1027,0.4552,0.009462,0.09038,0.1149
+prior,line,virtual_level,3,"demonstration, other flights",5940,0.8805,0.09541,0.4305,0.01046,0.08633,0.1035
+prior,line,virtual_level,3,frames,35640,0.7152,0.1789,0.3363,0.05208,0.1639,0.1956
+prior,line,virtual_level,3,"demonstration, large model error",8640,0.865,0.1634,0.5169,0.003982,0.1478,0.1799
+prior,line,virtual_level,3,"frames, large model error",25920,0.6973,0.4534,0.5151,0.01319,0.4209,0.4835
+prior,line,virtual_level,3,"demonstration, one channel reading half",7560,0.8458,0.1727,0.4913,0.004329,0.1631,0.1823
+prior,line,virtual_level,3,"frames, one channel reading half",22680,0.654,0.2571,0.3463,0.05554,0.2391,0.2743
+prior,line,virtual_stress,3,set on,5940,0.9369,0.156,0.7331,0.01241,0.1438,0.1689
+prior,line,virtual_stress,3,"demonstration, other flights",5940,0.9365,0.1528,0.7334,0.01422,0.1433,0.1627
+prior,line,virtual_stress,3,frames,35640,0.8589,0.2836,0.6403,0.006839,0.2656,0.3006
+prior,line,virtual_stress,3,"demonstration, large model error",8640,0.9272,0.2206,0.7481,0.005416,0.2069,0.2319
+prior,line,virtual_stress,3,"frames, large model error",25920,0.8441,0.5434,0.7472,0.002098,0.5142,0.5675
+prior,line,virtual_stress,3,"demonstration, one channel reading half",7560,0.9168,0.2391,0.7374,0.00734,0.2309,0.2475
+prior,line,virtual_stress,3,"frames, one channel reading half",22680,0.8218,0.378,0.6398,0.006428,0.3625,0.3965
+prior,line,loo_line,3,set on,5940,0.6123,0.02859,0.08784,0.2571,0.02188,0.035
+prior,line,loo_line,3,"demonstration, other flights",5940,0.6094,0.02155,0.0673,0.2592,0.01504,0.02852
+prior,line,loo_line,3,frames,35640,0.3225,0.04211,0.03569,0.5014,0.03758,0.04697
+prior,line,loo_line,3,"demonstration, large model error",8640,0.5294,0.02711,0.0525,0.2912,0.02183,0.0334
+prior,line,loo_line,3,"frames, large model error",25920,0.1875,0.08805,0.0269,0.5572,0.0774,0.1008
+prior,line,loo_line,3,"demonstration, one channel reading half",7560,0.4743,0.03207,0.05118,0.3467,0.02528,0.03898
+prior,line,loo_line,3,"frames, one channel reading half",22680,0.2234,0.04343,0.01998,0.5847,0.03792,0.04912
+prior,line,loo_line,3,"demonstration, plate model",5760,0.4974,0.04188,0.05418,0.2257,0.03407,0.05112
+prior,line,loo_line_worst,3,set on,5940,0.07424,0.01814,0.006757,0.909,0.006908,0.03139
+prior,line,loo_line_worst,3,"demonstration, other flights",5940,0.07542,0.01562,0.00604,0.9078,0,0.03545
+prior,line,loo_line_worst,3,frames,35640,0.0008979,0.375,0.000885,0.9991,0.2332,0.5161
+prior,line,loo_line_worst,3,"demonstration, large model error",8640,0.0544,0.01915,0.00381,0.9266,0.002049,0.0424
+prior,line,loo_line_worst,3,"frames, large model error",25920,0.0004244,0.6364,0.00044,0.9996,0.3889,0.8889
+prior,line,loo_line_worst,3,"demonstration, one channel reading half",7560,0.0001323,0,0,0.9998,0,0
+prior,line,loo_line_worst,3,"frames, one channel reading half",22680,0,nan,0,1,nan,nan
+prior,line,loo_line_worst,3,"demonstration, plate model",5760,0.05087,0.03413,0.004515,0.9202,0.0126,0.06539
+prior,line,loo_level,3,set on,5940,0.7933,0.07258,0.2889,0.08116,0.0661,0.07897
+prior,line,loo_level,3,"demonstration, other flights",5940,0.7835,0.06897,0.277,0.0937,0.06117,0.07704
+prior,line,loo_level,3,frames,35640,0.6025,0.1687,0.2671,0.1915,0.1598,0.1796
+prior,line,loo_level,3,"demonstration, large model error",8640,0.6964,0.07844,0.1998,0.1168,0.07138,0.08571
+prior,line,loo_level,3,"frames, large model error",25920,0.4329,0.3007,0.2121,0.2162,0.2806,0.3217
+prior,line,loo_level,3,"demonstration, one channel reading half",7560,0.6651,0.09726,0.2176,0.1457,0.08932,0.1051
+prior,line,loo_level,3,"frames, one channel reading half",22680,0.4927,0.1988,0.2017,0.2327,0.1871,0.2094
+prior,line,loo_level,3,"demonstration, plate model",5760,0.6783,0.16,0.2822,0.07419,0.1498,0.1708
+prior,line,loo_level_worst,3,set on,5940,0.1606,0.05136,0.04139,0.8097,0.03917,0.06353
+prior,line,loo_level_worst,3,"demonstration, other flights",5940,0.1626,0.03623,0.0302,0.8053,0.02094,0.05132
+prior,line,loo_level_worst,3,frames,35640,0.04663,0.1992,0.02441,0.9397,0.1763,0.223
+prior,line,loo_level_worst,3,"demonstration, large model error",8640,0.1181,0.06176,0.02667,0.8476,0.04473,0.08
+prior,line,loo_level_worst,3,"frames, large model error",25920,0.02253,0.2791,0.01025,0.9579,0.2311,0.3319
+prior,line,loo_level_worst,3,"demonstration, one channel reading half",7560,0.005556,0.3333,0.006231,0.9947,0.2272,0.4618
+prior,line,loo_level_worst,3,"frames, one channel reading half",22680,0.003616,0.439,0.003269,0.9961,0.3405,0.5286
+prior,line,loo_level_worst,3,"demonstration, plate model",5760,0.09549,0.09636,0.02393,0.8598,0.07283,0.1243
+prior,line,loo_level_loud,3,set on,5940,0.8766,0.125,0.5498,0.04205,0.1156,0.1344
+prior,line,loo_level_loud,3,"demonstration, other flights",5940,0.8854,0.1238,0.5617,0.03618,0.1132,0.1321
+prior,line,loo_level_loud,3,frames,35640,0.7544,0.2255,0.4471,0.05688,0.2127,0.2388
+prior,line,loo_level_loud,3,"demonstration, large model error",8640,0.7789,0.1339,0.3815,0.07152,0.1256,0.1432
+prior,line,loo_level_loud,3,"frames, large model error",25920,0.5827,0.3991,0.3789,0.0934,0.3791,0.4244
+prior,line,loo_level_loud,3,"demonstration, one channel reading half",7560,0.7888,0.1756,0.466,0.07472,0.1678,0.1836
+prior,line,loo_level_loud,3,"frames, one channel reading half",22680,0.6675,0.2867,0.3941,0.07456,0.2736,0.3007
+prior,line,loo_level_loud,3,"demonstration, plate model",5760,0.8151,0.2656,0.563,0.02736,0.2545,0.2758
+prior,stress,virtual_level,3,set on,9240,0.9074,0.02409,0.4903,0.07318,0.01145,0.03922
+prior,stress,virtual_level,3,"demonstration, other flights",9240,0.9051,0.01339,0.4409,0.08179,0.007182,0.02152
+prior,stress,virtual_level,3,frames,55440,0.7258,0.02003,0.1391,0.2057,0.01628,0.02425
+prior,stress,virtual_level,3,"demonstration, small model error",13440,0.8907,0.00142,0.1604,0.1035,0.0009186,0.001922
+prior,stress,virtual_level,3,"demonstration, large model error",13440,0.8907,0.2965,0.784,0.05509,0.2314,0.3617
+prior,stress,virtual_level,3,"frames, large model error",40320,0.7079,0.1349,0.3613,0.1676,0.1143,0.1576
+prior,stress,virtual_level,3,"demonstration, one channel reading half",11760,0.8751,0.0377,0.4554,0.09213,0.0282,0.04806
+prior,stress,virtual_level,3,"frames, one channel reading half",35280,0.6662,0.034,0.1446,0.237,0.0293,0.03921
+prior,stress,virtual_stress,3,set on,9240,0.9505,0.02698,0.5752,0.03194,0.01273,0.04427
+prior,stress,virtual_stress,3,"demonstration, other flights",9240,0.9508,0.01411,0.4882,0.03617,0.007394,0.02188
+prior,stress,virtual_stress,3,frames,55440,0.8483,0.02839,0.2305,0.07962,0.02325,0.034
+prior,stress,virtual_stress,3,"demonstration, small model error",13440,0.9426,0.0007894,0.09434,0.0507,0.0003155,0.001341
+prior,stress,virtual_stress,3,"demonstration, large model error",13440,0.9426,0.3081,0.8622,0.0166,0.2311,0.3905
+prior,stress,virtual_stress,3,"frames, large model error",40320,0.8342,0.171,0.5398,0.06007,0.1491,0.1925
+prior,stress,virtual_stress,3,"demonstration, one channel reading half",11760,0.9344,0.04641,0.5986,0.03942,0.03431,0.05909
+prior,stress,virtual_stress,3,"frames, one channel reading half",35280,0.8105,0.05155,0.2667,0.08849,0.04555,0.05789
+prior,stress,loo_line,3,set on,5940,0.6123,0.02447,0.2486,0.3644,0.008201,0.04144
+prior,stress,loo_line,3,"demonstration, other flights",5940,0.6094,0.008564,0.1435,0.373,0.003293,0.01494
+prior,stress,loo_line,3,frames,35640,0.3225,0.008004,0.02866,0.6484,0.00491,0.01121
+prior,stress,loo_line,3,"demonstration, large model error",8640,0.5294,0.3277,0.4226,0.3962,0.2509,0.4057
+prior,stress,loo_line,3,"frames, large model error",25920,0.1875,0.05616,0.03875,0.7569,0.04496,0.0688
+prior,stress,loo_line,3,"demonstration, one channel reading half",7560,0.4743,0.02175,0.1132,0.4894,0.01237,0.03253
+prior,stress,loo_line,3,"frames, one channel reading half",22680,0.2234,0.009278,0.01477,0.7426,0.00616,0.01312
+prior,stress,loo_line_worst,3,set on,5940,0.07424,0.002268,0.002793,0.9212,0,0.005992
+prior,stress,loo_line_worst,3,"demonstration, other flights",5940,0.07542,0.006696,0.01389,0.9223,0,0.01271
+prior,stress,loo_line_worst,3,frames,35640,0.0008979,0,0,0.999,0,0
+prior,stress,loo_line_worst,3,"demonstration, large model error",8640,0.0544,0.3021,0.04003,0.9356,0.1969,0.4086
+prior,stress,loo_line_worst,3,"frames, large model error",25920,0.0004244,0.1818,0.0002839,0.9995,0,0.4
+prior,stress,loo_line_worst,3,"demonstration, one channel reading half",7560,0.0001323,0,0,0.9999,0,0
+prior,stress,loo_line_worst,3,"frames, one channel reading half",22680,0,nan,0,1,nan,nan
+prior,stress,loo_level,3,set on,9240,0.8234,0.01893,0.3495,0.1545,0.009823,0.03062
+prior,stress,loo_level,3,"demonstration, other flights",9240,0.8155,0.009157,0.2717,0.1692,0.005414,0.01301
+prior,stress,loo_level,3,frames,55440,0.6104,0.01968,0.115,0.3318,0.01633,0.02257
+prior,stress,loo_level,3,"demonstration, small model error",13440,0.8303,0.001972,0.2075,0.1648,0.001078,0.002962
+prior,stress,loo_level,3,"demonstration, large model error",13440,0.733,0.2602,0.5662,0.1822,0.1932,0.3257
+prior,stress,loo_level,3,"frames, large model error",40320,0.4577,0.08243,0.1427,0.4292,0.07262,0.09223
+prior,stress,loo_level,3,"demonstration, one channel reading half",11760,0.7014,0.02049,0.1984,0.2594,0.01379,0.02789
+prior,stress,loo_level,3,"frames, one channel reading half",35280,0.5,0.02732,0.08722,0.4233,0.0235,0.03135
+prior,stress,loo_level_worst,3,set on,9240,0.2003,0.01405,0.06311,0.7933,0.006426,0.02309
+prior,stress,loo_level_worst,3,"demonstration, other flights",9240,0.1977,0.002737,0.01969,0.7972,0.0005701,0.00516
+prior,stress,loo_level_worst,3,frames,55440,0.04989,0.01591,0.007595,0.9452,0.01135,0.02053
+prior,stress,loo_level_worst,3,"demonstration, small model error",13440,0.221,0.00202,0.0566,0.7777,0.0006749,0.003566
+prior,stress,loo_level_worst,3,"demonstration, large model error",13440,0.1411,0.1924,0.08063,0.8281,0.1328,0.2602
+prior,stress,loo_level_worst,3,"frames, large model error",40320,0.0276,0.07727,0.00807,0.9654,0.05517,0.1029
+prior,stress,loo_level_worst,3,"demonstration, one channel reading half",11760,0.006378,0.05333,0.004695,0.9935,0,0.114
+prior,stress,loo_level_worst,3,"frames, one channel reading half",35280,0.003316,0.05128,0.001086,0.9963,0.01738,0.09005
+prior,stress,loo_level_loud,3,set on,9240,0.8847,0.02214,0.4393,0.09447,0.01217,0.03402
+prior,stress,loo_level_loud,3,"demonstration, other flights",9240,0.8935,0.0132,0.4291,0.09337,0.008763,0.01799
+prior,stress,loo_level_loud,3,frames,55440,0.7387,0.02615,0.1849,0.1967,0.02276,0.02985
+prior,stress,loo_level_loud,3,"demonstration, small model error",13440,0.9097,0.003844,0.4434,0.08662,0.002606,0.005209
+prior,stress,loo_level_loud,3,"demonstration, large model error",13440,0.7986,0.265,0.6282,0.1149,0.1994,0.3294
+prior,stress,loo_level_loud,3,"frames, large model error",40320,0.5871,0.1025,0.2277,0.2838,0.09087,0.1152
+prior,stress,loo_level_loud,3,"demonstration, one channel reading half",11760,0.8029,0.02722,0.3016,0.158,0.01951,0.03579
+prior,stress,loo_level_loud,3,"frames, one channel reading half",35280,0.652,0.0386,0.1607,0.2567,0.03479,0.04292

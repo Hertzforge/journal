@@ -1,0 +1,7 @@
+target,error_db,worst_gauge_left_out_db,condition,check
+1,73.9,0.66,2e+06,pass
+2,80.2,0.66,2e+06,pass
+3,84.5,0.66,2e+06,pass
+4,76.8,0.66,2e+06,pass
+5,69.0,0.66,2e+06,pass
+6,72.1,0.66,2e+06,pass

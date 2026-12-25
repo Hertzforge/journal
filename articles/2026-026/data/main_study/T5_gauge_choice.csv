@@ -1,0 +1,715 @@
+score,among,rule,family,level,share,low,high,loss,least_cell
+third octaves,four candidates,1 gauges,box,L0,0.69661,0.65625,0.73698,0.59649,0.63542
+third octaves,four candidates,1 gauges,box,L1,0.70182,0.66016,0.74349,0.58985,0.64583
+third octaves,four candidates,1 gauges,box,L2,0.70443,0.66016,0.75,0.57056,0.65625
+third octaves,four candidates,1 gauges,box,L5,0.71354,0.67578,0.7513,0.51596,0.625
+third octaves,four candidates,1 gauges,box,L10,0.71745,0.67969,0.75391,0.4938,0.625
+third octaves,four candidates,1 gauges,box,L20,0.68359,0.64714,0.72005,0.55385,0.54167
+third octaves,four candidates,1 gauges,box,E3,0.6237,0.59115,0.65625,0.64662,0.51042
+third octaves,four candidates,1 gauges,box,E10,0.51042,0.46745,0.55339,0.98951,0.375
+third octaves,four candidates,1 gauges,box,E30,0.42318,0.3776,0.47135,1.3186,0.21875
+third octaves,four candidates,1 gauges,frame,L0,0.79427,0.74219,0.84375,0.30027,0.66667
+third octaves,four candidates,1 gauges,frame,L1,0.8724,0.82552,0.91667,0.20338,0.8125
+third octaves,four candidates,1 gauges,frame,L2,0.84375,0.78646,0.89844,0.23106,0.79167
+third octaves,four candidates,1 gauges,frame,L5,0.82812,0.75781,0.89062,0.26525,0.72917
+third octaves,four candidates,1 gauges,frame,L10,0.77604,0.69531,0.85677,0.32795,0.66667
+third octaves,four candidates,1 gauges,frame,L20,0.77083,0.69531,0.84635,0.37556,0.66667
+third octaves,four candidates,1 gauges,frame,H10,0.73958,0.66146,0.8151,0.35658,0.625
+third octaves,four candidates,1 gauges,frame,H1000,0.70052,0.60938,0.78646,0.42279,0.5625
+third octaves,four candidates,1 random gauges,box,L0,0.69792,0.66146,0.73307,0.50207,0.57292
+third octaves,four candidates,1 random gauges,box,L1,0.69792,0.65885,0.73568,0.5037,0.54167
+third octaves,four candidates,1 random gauges,box,L2,0.69661,0.65625,0.73568,0.48788,0.52083
+third octaves,four candidates,1 random gauges,box,L5,0.67057,0.63151,0.70833,0.51771,0.47917
+third octaves,four candidates,1 random gauges,box,L10,0.64974,0.61068,0.6888,0.55767,0.5
+third octaves,four candidates,1 random gauges,box,L20,0.64844,0.60938,0.6862,0.56866,0.44792
+third octaves,four candidates,1 random gauges,box,E3,0.5612,0.51432,0.60677,0.87802,0.41667
+third octaves,four candidates,1 random gauges,box,E10,0.47656,0.43359,0.52083,1.0764,0.26042
+third octaves,four candidates,1 random gauges,box,E30,0.37109,0.33203,0.41016,1.4585,0.22917
+third octaves,four candidates,1 random gauges,frame,L0,0.82552,0.77344,0.8776,0.31775,0.70833
+third octaves,four candidates,1 random gauges,frame,L1,0.88802,0.84635,0.92708,0.23962,0.8125
+third octaves,four candidates,1 random gauges,frame,L2,0.86458,0.82031,0.90625,0.25719,0.77083
+third octaves,four candidates,1 random gauges,frame,L5,0.83073,0.78906,0.86979,0.26125,0.72917
+third octaves,four candidates,1 random gauges,frame,L10,0.79688,0.73958,0.85156,0.29703,0.66667
+third octaves,four candidates,1 random gauges,frame,L20,0.79167,0.73698,0.84896,0.31668,0.70833
+third octaves,four candidates,1 random gauges,frame,H10,0.76823,0.71875,0.81771,0.37205,0.64583
+third octaves,four candidates,1 random gauges,frame,H1000,0.72656,0.66927,0.78138,0.44372,0.625
+third octaves,four candidates,2 gauges,box,L0,0.76172,0.72786,0.79557,0.42906,0.70833
+third octaves,four candidates,2 gauges,box,L1,0.73958,0.70443,0.77344,0.43868,0.67708
+third octaves,four candidates,2 gauges,box,L2,0.74219,0.70443,0.77865,0.43392,0.65625
+third octaves,four candidates,2 gauges,box,L5,0.73958,0.70436,0.77474,0.41804,0.63542
+third octaves,four candidates,2 gauges,box,L10,0.74479,0.71094,0.77865,0.41848,0.63542
+third octaves,four candidates,2 gauges,box,L20,0.69792,0.65755,0.73698,0.5155,0.55208
+third octaves,four candidates,2 gauges,box,E3,0.62891,0.58854,0.66797,0.63879,0.51042
+third octaves,four candidates,2 gauges,box,E10,0.52995,0.48177,0.57812,0.92229,0.36458
+third octaves,four candidates,2 gauges,box,E30,0.44401,0.40885,0.47786,1.2225,0.21875
+third octaves,four candidates,2 gauges,frame,L0,0.82812,0.7474,0.90104,0.27435,0.72917
+third octaves,four candidates,2 gauges,frame,L1,0.8724,0.79948,0.9375,0.24925,0.8125
+third octaves,four candidates,2 gauges,frame,L2,0.83594,0.77604,0.89323,0.24523,0.77083
+third octaves,four candidates,2 gauges,frame,L5,0.83594,0.77865,0.89062,0.24216,0.75
+third octaves,four candidates,2 gauges,frame,L10,0.79688,0.69531,0.88802,0.31562,0.70833
+third octaves,four candidates,2 gauges,frame,L20,0.76042,0.66667,0.84635,0.38886,0.60417
+third octaves,four candidates,2 gauges,frame,H10,0.75781,0.66667,0.84375,0.32523,0.66667
+third octaves,four candidates,2 gauges,frame,H1000,0.77344,0.6875,0.85156,0.32906,0.6875
+third octaves,four candidates,2 random gauges,box,L0,0.71224,0.67318,0.75,0.4894,0.625
+third octaves,four candidates,2 random gauges,box,L1,0.71615,0.67578,0.75521,0.48246,0.60417
+third octaves,four candidates,2 random gauges,box,L2,0.70052,0.65755,0.74219,0.49658,0.59375
+third octaves,four candidates,2 random gauges,box,L5,0.68359,0.63672,0.72786,0.51232,0.5625
+third octaves,four candidates,2 random gauges,box,L10,0.67188,0.63021,0.71094,0.56139,0.5625
+third octaves,four candidates,2 random gauges,box,L20,0.65495,0.61979,0.6888,0.57777,0.45833
+third octaves,four candidates,2 random gauges,box,E3,0.5651,0.52214,0.60677,0.79614,0.40625
+third octaves,four candidates,2 random gauges,box,E10,0.49219,0.44401,0.54167,1.0436,0.30208
+third octaves,four candidates,2 random gauges,box,E30,0.35807,0.3151,0.39974,1.468,0.21875
+third octaves,four candidates,2 random gauges,frame,L0,0.85677,0.81771,0.89583,0.21993,0.77083
+third octaves,four candidates,2 random gauges,frame,L1,0.9375,0.91146,0.96354,0.1602,0.89583
+third octaves,four candidates,2 random gauges,frame,L2,0.89844,0.86458,0.93229,0.1818,0.83333
+third octaves,four candidates,2 random gauges,frame,L5,0.88542,0.85417,0.91667,0.18533,0.77083
+third octaves,four candidates,2 random gauges,frame,L10,0.89323,0.85938,0.92708,0.19831,0.79167
+third octaves,four candidates,2 random gauges,frame,L20,0.84115,0.79948,0.88281,0.23646,0.72917
+third octaves,four candidates,2 random gauges,frame,H10,0.76562,0.71354,0.81771,0.32115,0.64583
+third octaves,four candidates,2 random gauges,frame,H1000,0.7526,0.6901,0.8125,0.35632,0.70833
+third octaves,four candidates,4 gauges,box,L0,0.75651,0.72005,0.79167,0.41206,0.61458
+third octaves,four candidates,4 gauges,box,L1,0.76042,0.72266,0.79557,0.40534,0.60417
+third octaves,four candidates,4 gauges,box,L2,0.75391,0.71484,0.79167,0.40264,0.59375
+third octaves,four candidates,4 gauges,box,L5,0.74219,0.69792,0.78516,0.41641,0.60417
+third octaves,four candidates,4 gauges,box,L10,0.75391,0.71615,0.79036,0.38444,0.60417
+third octaves,four candidates,4 gauges,box,L20,0.74349,0.70833,0.77734,0.41784,0.63542
+third octaves,four candidates,4 gauges,box,E3,0.64714,0.60286,0.6901,0.56858,0.46875
+third octaves,four candidates,4 gauges,box,E10,0.52604,0.48047,0.57161,0.92405,0.375
+third octaves,four candidates,4 gauges,box,E30,0.4401,0.40104,0.48047,1.1948,0.22917
+third octaves,four candidates,4 gauges,frame,L0,0.92448,0.88281,0.96094,0.11145,0.875
+third octaves,four candidates,4 gauges,frame,L1,0.96354,0.9349,0.98698,0.10616,0.9375
+third octaves,four candidates,4 gauges,frame,L2,0.9375,0.90625,0.96615,0.12559,0.89583
+third octaves,four candidates,4 gauges,frame,L5,0.92448,0.89583,0.95312,0.14115,0.8125
+third octaves,four candidates,4 gauges,frame,L10,0.875,0.80729,0.9375,0.19634,0.79167
+third octaves,four candidates,4 gauges,frame,L20,0.83854,0.77604,0.89844,0.25209,0.75
+third octaves,four candidates,4 gauges,frame,H10,0.8724,0.82031,0.91927,0.17514,0.79167
+third octaves,four candidates,4 gauges,frame,H1000,0.86719,0.82031,0.91146,0.1803,0.8125
+third octaves,four candidates,4 random gauges,box,L0,0.72656,0.69401,0.76042,0.46784,0.60417
+third octaves,four candidates,4 random gauges,box,L1,0.72266,0.6875,0.75911,0.47313,0.58333
+third octaves,four candidates,4 random gauges,box,L2,0.71615,0.6849,0.7487,0.48099,0.58333
+third octaves,four candidates,4 random gauges,box,L5,0.70182,0.66536,0.73828,0.47616,0.57292
+third octaves,four candidates,4 random gauges,box,L10,0.70573,0.66667,0.74479,0.47396,0.61458
+third octaves,four candidates,4 random gauges,box,L20,0.68359,0.64193,0.72526,0.5329,0.5
+third octaves,four candidates,4 random gauges,box,E3,0.57812,0.53646,0.61979,0.69441,0.41667
+third octaves,four candidates,4 random gauges,box,E10,0.51172,0.46999,0.55469,0.97779,0.34375
+third octaves,four candidates,4 random gauges,box,E30,0.38021,0.33203,0.42839,1.3888,0.1875
+third octaves,four candidates,4 random gauges,frame,L0,0.88542,0.84635,0.92448,0.17164,0.8125
+third octaves,four candidates,4 random gauges,frame,L1,0.94792,0.91146,0.97917,0.12739,0.85417
+third octaves,four candidates,4 random gauges,frame,L2,0.94271,0.91667,0.96615,0.12391,0.85417
+third octaves,four candidates,4 random gauges,frame,L5,0.91927,0.88542,0.95052,0.14651,0.79167
+third octaves,four candidates,4 random gauges,frame,L10,0.90365,0.86198,0.94271,0.15447,0.79167
+third octaves,four candidates,4 random gauges,frame,L20,0.89323,0.84635,0.9375,0.17701,0.79167
+third octaves,four candidates,4 random gauges,frame,H10,0.84115,0.79167,0.88802,0.21833,0.8125
+third octaves,four candidates,4 random gauges,frame,H1000,0.77865,0.71615,0.83854,0.27955,0.6875
+third octaves,four candidates,always buzz,box,L0,0.59896,0.5625,0.63542,0.89764,0.125
+third octaves,four candidates,always buzz,box,L1,0.59896,0.5625,0.63542,0.89735,0.125
+third octaves,four candidates,always buzz,box,L2,0.59505,0.55859,0.63151,0.90415,0.125
+third octaves,four candidates,always buzz,box,L5,0.58984,0.54948,0.63151,0.9295,0.10417
+third octaves,four candidates,always buzz,box,L10,0.58594,0.54557,0.6276,0.94919,0.072917
+third octaves,four candidates,always buzz,box,L20,0.54818,0.50911,0.58854,0.94468,0.083333
+third octaves,four candidates,always buzz,box,E3,0.52344,0.48438,0.5638,0.89917,0.10417
+third octaves,four candidates,always buzz,box,E10,0.47266,0.43099,0.51432,0.94712,0.10417
+third octaves,four candidates,always buzz,box,E30,0.3776,0.34115,0.41536,1.2748,0.0625
+third octaves,four candidates,always buzz,frame,L0,0.60677,0.55469,0.65625,0.74995,0
+third octaves,four candidates,always buzz,frame,L1,0.67448,0.64583,0.70312,0.66307,0
+third octaves,four candidates,always buzz,frame,L2,0.6901,0.65885,0.71875,0.66495,0
+third octaves,four candidates,always buzz,frame,L5,0.71615,0.69792,0.73438,0.62457,0
+third octaves,four candidates,always buzz,frame,L10,0.71615,0.6875,0.74479,0.57635,0
+third octaves,four candidates,always buzz,frame,L20,0.71615,0.69792,0.73438,0.53288,0
+third octaves,four candidates,always buzz,frame,H10,0.65365,0.58594,0.71615,0.66591,0
+third octaves,four candidates,always buzz,frame,H1000,0.67969,0.6224,0.73177,0.58513,0
+third octaves,four candidates,always indep,box,L0,0.49219,0.4388,0.54427,1.02,0.22917
+third octaves,four candidates,always indep,box,L1,0.48568,0.43229,0.53776,1.0203,0.21875
+third octaves,four candidates,always indep,box,L2,0.47786,0.42318,0.53125,1.0312,0.20833
+third octaves,four candidates,always indep,box,L5,0.47266,0.42057,0.52344,1.0581,0.19792
+third octaves,four candidates,always indep,box,L10,0.47786,0.43099,0.52344,1.0451,0.16667
+third octaves,four candidates,always indep,box,L20,0.48568,0.4362,0.53516,1.0123,0.1875
+third octaves,four candidates,always indep,box,E3,0.43229,0.39323,0.47135,1.0316,0.22917
+third octaves,four candidates,always indep,box,E10,0.38151,0.34245,0.42188,1.1529,0.09375
+third octaves,four candidates,always indep,box,E30,0.30339,0.26693,0.33984,1.4562,0.0625
+third octaves,four candidates,always indep,frame,L0,0.76823,0.72135,0.8125,0.37062,0.125
+third octaves,four candidates,always indep,frame,L1,0.75521,0.71354,0.79167,0.43239,0.0625
+third octaves,four candidates,always indep,frame,L2,0.72135,0.67188,0.76315,0.47865,0.020833
+third octaves,four candidates,always indep,frame,L5,0.73177,0.69531,0.76302,0.47596,0
+third octaves,four candidates,always indep,frame,L10,0.73177,0.69792,0.76302,0.48832,0
+third octaves,four candidates,always indep,frame,L20,0.70312,0.66406,0.73958,0.50637,0
+third octaves,four candidates,always indep,frame,H10,0.78125,0.73958,0.82292,0.36027,0.14583
+third octaves,four candidates,always indep,frame,H1000,0.78125,0.73438,0.82552,0.3328,0.20833
+third octaves,four candidates,always min_drive,box,L0,0.69792,0.65755,0.73698,0.43141,0.44792
+third octaves,four candidates,always min_drive,box,L1,0.69141,0.65234,0.72917,0.43909,0.41667
+third octaves,four candidates,always min_drive,box,L2,0.6888,0.64844,0.72917,0.44335,0.41667
+third octaves,four candidates,always min_drive,box,L5,0.66797,0.625,0.71094,0.46524,0.38542
+third octaves,four candidates,always min_drive,box,L10,0.64844,0.60417,0.69141,0.4936,0.375
+third octaves,four candidates,always min_drive,box,L20,0.625,0.57682,0.67064,0.56995,0.3125
+third octaves,four candidates,always min_drive,box,E3,0.53255,0.48177,0.58203,0.76702,0.21875
+third octaves,four candidates,always min_drive,box,E10,0.40104,0.34896,0.45312,1.2522,0.10417
+third octaves,four candidates,always min_drive,box,E30,0.26432,0.22005,0.3112,1.7475,0.0625
+third octaves,four candidates,always min_drive,frame,L0,0.83594,0.77083,0.89844,0.21236,0.625
+third octaves,four candidates,always min_drive,frame,L1,0.94271,0.89844,0.97917,0.15876,0.875
+third octaves,four candidates,always min_drive,frame,L2,0.92708,0.89062,0.96094,0.17763,0.8125
+third octaves,four candidates,always min_drive,frame,L5,0.8776,0.81771,0.93229,0.19393,0.6875
+third octaves,four candidates,always min_drive,frame,L10,0.8151,0.75521,0.8724,0.23094,0.52083
+third octaves,four candidates,always min_drive,frame,L20,0.79948,0.74479,0.85677,0.23775,0.54167
+third octaves,four candidates,always min_drive,frame,H10,0.71615,0.63542,0.79427,0.31542,0.5
+third octaves,four candidates,always min_drive,frame,H1000,0.72656,0.65365,0.79688,0.31512,0.47917
+third octaves,four candidates,always zero,box,L0,0.083333,0.059896,0.10807,5.9897,0
+third octaves,four candidates,always zero,box,L1,0.089844,0.066406,0.11458,5.9845,0
+third octaves,four candidates,always zero,box,L2,0.09375,0.070312,0.11979,5.9745,0
+third octaves,four candidates,always zero,box,L5,0.10677,0.080729,0.13411,5.8882,0
+third octaves,four candidates,always zero,box,L10,0.13932,0.11458,0.16667,5.5801,0
+third octaves,four candidates,always zero,box,L20,0.17448,0.14844,0.20182,5.1655,0
+third octaves,four candidates,always zero,box,E3,0.24609,0.21224,0.28255,4.4678,0
+third octaves,four candidates,always zero,box,E10,0.38411,0.34375,0.42708,3.1613,0
+third octaves,four candidates,always zero,box,E30,0.55339,0.51172,0.59766,2.1852,0.020833
+third octaves,four candidates,always zero,frame,L0,0.046875,0.023438,0.072917,2.8844,0
+third octaves,four candidates,always zero,frame,L1,0.098958,0.065104,0.13542,2.5517,0
+third octaves,four candidates,always zero,frame,L2,0.1224,0.085938,0.16146,2.3439,0
+third octaves,four candidates,always zero,frame,L5,0.14583,0.098958,0.19792,2.0846,0
+third octaves,four candidates,always zero,frame,L10,0.15625,0.10677,0.21094,1.9219,0
+third octaves,four candidates,always zero,frame,L20,0.15365,0.098958,0.21354,1.773,0
+third octaves,four candidates,always zero,frame,H10,0.085938,0.046875,0.13021,2.1806,0
+third octaves,four candidates,always zero,frame,H1000,0.096354,0.057292,0.13802,2.0265,0
+third octaves,with the field,1 gauges,box,L0,0.60677,0.56771,0.64844,0.67155,0.55208
+third octaves,with the field,1 gauges,box,L1,0.60677,0.56771,0.64714,0.66395,0.55208
+third octaves,with the field,1 gauges,box,L2,0.6224,0.57943,0.66536,0.63894,0.57292
+third octaves,with the field,1 gauges,box,L5,0.64714,0.60417,0.6888,0.62525,0.58333
+third octaves,with the field,1 gauges,box,L10,0.6237,0.58594,0.66146,0.62116,0.55208
+third octaves,with the field,1 gauges,box,L20,0.60677,0.56771,0.64583,0.65633,0.5625
+third octaves,with the field,1 gauges,box,E3,0.54167,0.50521,0.57943,0.76206,0.42708
+third octaves,with the field,1 gauges,box,E10,0.47786,0.44271,0.51302,1.0108,0.35417
+third octaves,with the field,1 gauges,box,E30,0.41146,0.3724,0.45059,1.3048,0.28125
+third octaves,with the field,1 gauges,frame,L0,0.76823,0.71354,0.81771,0.316,0.64583
+third octaves,with the field,1 gauges,frame,L1,0.80208,0.74219,0.85938,0.27984,0.75
+third octaves,with the field,1 gauges,frame,L2,0.75781,0.69271,0.82292,0.3256,0.66667
+third octaves,with the field,1 gauges,frame,L5,0.77604,0.70312,0.84375,0.30655,0.6875
+third octaves,with the field,1 gauges,frame,L10,0.72135,0.625,0.8151,0.39119,0.64583
+third octaves,with the field,1 gauges,frame,L20,0.71875,0.6276,0.80729,0.42841,0.64583
+third octaves,with the field,1 gauges,frame,H10,0.71875,0.64062,0.79427,0.38877,0.625
+third octaves,with the field,1 gauges,frame,H1000,0.63542,0.54427,0.72396,0.50351,0.52083
+third octaves,with the field,1 random gauges,box,L0,0.60807,0.5651,0.65234,0.61256,0.48958
+third octaves,with the field,1 random gauges,box,L1,0.60547,0.5638,0.64844,0.61597,0.47917
+third octaves,with the field,1 random gauges,box,L2,0.61589,0.57422,0.65885,0.60585,0.51042
+third octaves,with the field,1 random gauges,box,L5,0.6237,0.58073,0.66797,0.58558,0.52083
+third octaves,with the field,1 random gauges,box,L10,0.625,0.58724,0.66276,0.62167,0.45833
+third octaves,with the field,1 random gauges,box,L20,0.63802,0.60156,0.67448,0.59078,0.48958
+third octaves,with the field,1 random gauges,box,E3,0.54688,0.5,0.59375,0.7321,0.39583
+third octaves,with the field,1 random gauges,box,E10,0.48307,0.44271,0.52474,0.99111,0.26042
+third octaves,with the field,1 random gauges,box,E30,0.36979,0.33333,0.40495,1.3758,0.23958
+third octaves,with the field,1 random gauges,frame,L0,0.79167,0.74219,0.83854,0.35282,0.60417
+third octaves,with the field,1 random gauges,frame,L1,0.80729,0.76549,0.84896,0.3233,0.70833
+third octaves,with the field,1 random gauges,frame,L2,0.77604,0.71094,0.83594,0.34976,0.70833
+third octaves,with the field,1 random gauges,frame,L5,0.79948,0.75,0.84635,0.28084,0.70833
+third octaves,with the field,1 random gauges,frame,L10,0.74219,0.66927,0.8099,0.3434,0.64583
+third octaves,with the field,1 random gauges,frame,L20,0.74479,0.68229,0.80729,0.37734,0.625
+third octaves,with the field,1 random gauges,frame,H10,0.72656,0.6849,0.77083,0.41298,0.58333
+third octaves,with the field,1 random gauges,frame,H1000,0.69792,0.63802,0.75781,0.46824,0.58333
+third octaves,with the field,2 gauges,box,L0,0.66667,0.62891,0.70443,0.51308,0.64583
+third octaves,with the field,2 gauges,box,L1,0.66016,0.6224,0.69792,0.52056,0.63542
+third octaves,with the field,2 gauges,box,L2,0.67448,0.63672,0.71094,0.50901,0.64583
+third octaves,with the field,2 gauges,box,L5,0.67448,0.63932,0.70964,0.50555,0.625
+third octaves,with the field,2 gauges,box,L10,0.64714,0.60938,0.6849,0.51032,0.58333
+third octaves,with the field,2 gauges,box,L20,0.61328,0.56771,0.65885,0.59777,0.54167
+third octaves,with the field,2 gauges,box,E3,0.5599,0.51953,0.60156,0.69955,0.4375
+third octaves,with the field,2 gauges,box,E10,0.47005,0.42708,0.51302,0.98304,0.32292
+third octaves,with the field,2 gauges,box,E30,0.41406,0.37891,0.44922,1.2566,0.23958
+third octaves,with the field,2 gauges,frame,L0,0.80729,0.72396,0.88021,0.30876,0.6875
+third octaves,with the field,2 gauges,frame,L1,0.85677,0.77865,0.92448,0.25875,0.79167
+third octaves,with the field,2 gauges,frame,L2,0.78125,0.71354,0.84896,0.28713,0.6875
+third octaves,with the field,2 gauges,frame,L5,0.8151,0.75521,0.8724,0.25408,0.75
+third octaves,with the field,2 gauges,frame,L10,0.76562,0.65625,0.86458,0.37029,0.6875
+third octaves,with the field,2 gauges,frame,L20,0.72656,0.61719,0.82812,0.44749,0.60417
+third octaves,with the field,2 gauges,frame,H10,0.7474,0.65625,0.83333,0.34375,0.66667
+third octaves,with the field,2 gauges,frame,H1000,0.74219,0.64844,0.82812,0.38001,0.6875
+third octaves,with the field,2 random gauges,box,L0,0.65625,0.61719,0.69661,0.59159,0.61458
+third octaves,with the field,2 random gauges,box,L1,0.64974,0.61068,0.6901,0.59275,0.58333
+third octaves,with the field,2 random gauges,box,L2,0.65234,0.61068,0.69661,0.59273,0.5625
+third octaves,with the field,2 random gauges,box,L5,0.65495,0.61719,0.69401,0.57617,0.54167
+third octaves,with the field,2 random gauges,box,L10,0.64974,0.61719,0.68359,0.58172,0.46875
+third octaves,with the field,2 random gauges,box,L20,0.64714,0.61719,0.67839,0.58332,0.52083
+third octaves,with the field,2 random gauges,box,E3,0.57943,0.53776,0.6237,0.67037,0.4375
+third octaves,with the field,2 random gauges,box,E10,0.5,0.45573,0.54427,0.96669,0.29167
+third octaves,with the field,2 random gauges,box,E30,0.3776,0.33724,0.41667,1.3461,0.20833
+third octaves,with the field,2 random gauges,frame,L0,0.83333,0.79167,0.875,0.25329,0.70833
+third octaves,with the field,2 random gauges,frame,L1,0.89323,0.85156,0.93229,0.21673,0.77083
+third octaves,with the field,2 random gauges,frame,L2,0.83073,0.78125,0.8776,0.24926,0.72917
+third octaves,with the field,2 random gauges,frame,L5,0.82812,0.77604,0.8776,0.23505,0.75
+third octaves,with the field,2 random gauges,frame,L10,0.82292,0.76823,0.875,0.26617,0.72917
+third octaves,with the field,2 random gauges,frame,L20,0.80469,0.7526,0.85677,0.28511,0.70833
+third octaves,with the field,2 random gauges,frame,H10,0.73698,0.6849,0.78906,0.33909,0.64583
+third octaves,with the field,2 random gauges,frame,H1000,0.72396,0.66667,0.78125,0.38194,0.625
+third octaves,with the field,4 gauges,box,L0,0.65104,0.61198,0.6901,0.53249,0.5625
+third octaves,with the field,4 gauges,box,L1,0.65625,0.61849,0.69271,0.51175,0.58333
+third octaves,with the field,4 gauges,box,L2,0.66667,0.625,0.70703,0.51152,0.58333
+third octaves,with the field,4 gauges,box,L5,0.67839,0.63411,0.72135,0.49858,0.60417
+third octaves,with the field,4 gauges,box,L10,0.66797,0.62109,0.71354,0.49599,0.60417
+third octaves,with the field,4 gauges,box,L20,0.66276,0.61589,0.70833,0.51958,0.58333
+third octaves,with the field,4 gauges,box,E3,0.57812,0.53255,0.625,0.67908,0.45833
+third octaves,with the field,4 gauges,box,E10,0.45833,0.42188,0.49479,0.97935,0.34375
+third octaves,with the field,4 gauges,box,E30,0.40755,0.36979,0.44661,1.2472,0.16667
+third octaves,with the field,4 gauges,frame,L0,0.92188,0.88021,0.95833,0.12148,0.85417
+third octaves,with the field,4 gauges,frame,L1,0.95052,0.91927,0.97656,0.12113,0.91667
+third octaves,with the field,4 gauges,frame,L2,0.91927,0.88281,0.95312,0.13971,0.83333
+third octaves,with the field,4 gauges,frame,L5,0.91667,0.88542,0.94531,0.15322,0.8125
+third octaves,with the field,4 gauges,frame,L10,0.86719,0.79948,0.92969,0.21068,0.8125
+third octaves,with the field,4 gauges,frame,L20,0.79427,0.71094,0.8724,0.30772,0.70833
+third octaves,with the field,4 gauges,frame,H10,0.86719,0.8125,0.91406,0.18293,0.79167
+third octaves,with the field,4 gauges,frame,H1000,0.86198,0.8125,0.90625,0.19249,0.8125
+third octaves,with the field,4 random gauges,box,L0,0.65755,0.61719,0.69922,0.59487,0.58333
+third octaves,with the field,4 random gauges,box,L1,0.65365,0.61328,0.69531,0.60296,0.59375
+third octaves,with the field,4 random gauges,box,L2,0.65234,0.60807,0.69661,0.59924,0.59375
+third octaves,with the field,4 random gauges,box,L5,0.64714,0.60807,0.6875,0.58687,0.58333
+third octaves,with the field,4 random gauges,box,L10,0.66667,0.63151,0.70443,0.54833,0.55208
+third octaves,with the field,4 random gauges,box,L20,0.66536,0.63151,0.70052,0.5495,0.52083
+third octaves,with the field,4 random gauges,box,E3,0.59505,0.55469,0.63802,0.62608,0.39583
+third octaves,with the field,4 random gauges,box,E10,0.53125,0.49609,0.56641,0.86026,0.32292
+third octaves,with the field,4 random gauges,box,E30,0.39583,0.34766,0.44401,1.2675,0.22917
+third octaves,with the field,4 random gauges,frame,L0,0.875,0.83073,0.9168,0.18827,0.8125
+third octaves,with the field,4 random gauges,frame,L1,0.92448,0.88542,0.95833,0.14501,0.83333
+third octaves,with the field,4 random gauges,frame,L2,0.89844,0.85677,0.9349,0.16152,0.85417
+third octaves,with the field,4 random gauges,frame,L5,0.8724,0.83073,0.91146,0.18858,0.79167
+third octaves,with the field,4 random gauges,frame,L10,0.875,0.82292,0.92188,0.1788,0.70833
+third octaves,with the field,4 random gauges,frame,L20,0.86719,0.81771,0.91406,0.19637,0.72917
+third octaves,with the field,4 random gauges,frame,H10,0.80729,0.76042,0.85156,0.23771,0.75
+third octaves,with the field,4 random gauges,frame,H1000,0.7474,0.68229,0.8099,0.30646,0.66667
+third octaves,with the field,always buzz,box,L0,0.51042,0.47135,0.54948,1.0811,0.083333
+third octaves,with the field,always buzz,box,L1,0.50781,0.46615,0.54948,1.0848,0.083333
+third octaves,with the field,always buzz,box,L2,0.49479,0.45312,0.53646,1.0981,0.083333
+third octaves,with the field,always buzz,box,L5,0.47786,0.43229,0.52474,1.1495,0.072917
+third octaves,with the field,always buzz,box,L10,0.43229,0.38542,0.48177,1.213,0.052083
+third octaves,with the field,always buzz,box,L20,0.38281,0.34115,0.42578,1.2331,0.041667
+third octaves,with the field,always buzz,box,E3,0.36198,0.3151,0.41016,1.187,0.052083
+third octaves,with the field,always buzz,box,E10,0.32812,0.29036,0.36589,1.1876,0.09375
+third octaves,with the field,always buzz,box,E30,0.25651,0.21875,0.29557,1.4913,0.041667
+third octaves,with the field,always buzz,frame,L0,0.60677,0.55469,0.65625,0.75209,0
+third octaves,with the field,always buzz,frame,L1,0.67448,0.64583,0.70312,0.66323,0
+third octaves,with the field,always buzz,frame,L2,0.6901,0.65885,0.71875,0.66619,0
+third octaves,with the field,always buzz,frame,L5,0.71354,0.69531,0.73177,0.62778,0
+third octaves,with the field,always buzz,frame,L10,0.71615,0.6875,0.74479,0.57849,0
+third octaves,with the field,always buzz,frame,L20,0.71615,0.69792,0.73438,0.533,0
+third octaves,with the field,always buzz,frame,H10,0.65365,0.58594,0.71615,0.66671,0
+third octaves,with the field,always buzz,frame,H1000,0.67969,0.6224,0.73177,0.58542,0
+third octaves,with the field,always field,box,L0,0.61068,0.55208,0.66927,0.67153,0.52083
+third octaves,with the field,always field,box,L1,0.6224,0.56641,0.67969,0.66558,0.53125
+third octaves,with the field,always field,box,L2,0.63411,0.57682,0.69141,0.65554,0.54167
+third octaves,with the field,always field,box,L5,0.64193,0.58724,0.69792,0.62994,0.60417
+third octaves,with the field,always field,box,L10,0.66667,0.61589,0.71875,0.59173,0.63542
+third octaves,with the field,always field,box,L20,0.66667,0.61458,0.71875,0.57523,0.5625
+third octaves,with the field,always field,box,E3,0.62891,0.57812,0.67975,0.58972,0.46875
+third octaves,with the field,always field,box,E10,0.58464,0.54557,0.62507,0.76371,0.25
+third octaves,with the field,always field,box,E30,0.47266,0.42578,0.51953,1.0009,0.1875
+third octaves,with the field,always field,frame,L0,0.3151,0.2526,0.38021,1.2409,0
+third octaves,with the field,always field,frame,L1,0.26823,0.21875,0.31771,1.2996,0
+third octaves,with the field,always field,frame,L2,0.22917,0.17188,0.28906,1.3535,0
+third octaves,with the field,always field,frame,L5,0.20573,0.15104,0.26562,1.4078,0
+third octaves,with the field,always field,frame,L10,0.10417,0.065104,0.14844,1.5534,0
+third octaves,with the field,always field,frame,L20,0.098958,0.0625,0.14062,1.5793,0
+third octaves,with the field,always field,frame,H10,0.1849,0.13281,0.23698,1.2793,0
+third octaves,with the field,always field,frame,H1000,0.21354,0.16406,0.26302,1.1552,0
+third octaves,with the field,always indep,box,L0,0.39193,0.34245,0.44141,1.2034,0.15625
+third octaves,with the field,always indep,box,L1,0.38542,0.33594,0.43359,1.2077,0.14583
+third octaves,with the field,always indep,box,L2,0.37109,0.31901,0.42188,1.2252,0.13542
+third octaves,with the field,always indep,box,L5,0.35677,0.30599,0.40755,1.2781,0.11458
+third octaves,with the field,always indep,box,L10,0.32943,0.27865,0.38151,1.3089,0.072917
+third octaves,with the field,always indep,box,L20,0.32161,0.27214,0.37109,1.3007,0.072917
+third octaves,with the field,always indep,box,E3,0.27344,0.22917,0.31771,1.3194,0.0625
+third octaves,with the field,always indep,box,E10,0.25781,0.21875,0.29818,1.3935,0.072917
+third octaves,with the field,always indep,box,E30,0.21354,0.18099,0.24479,1.6727,0.0625
+third octaves,with the field,always indep,frame,L0,0.76823,0.72135,0.8125,0.37275,0.125
+third octaves,with the field,always indep,frame,L1,0.75521,0.71354,0.79167,0.43255,0.0625
+third octaves,with the field,always indep,frame,L2,0.72135,0.67188,0.76315,0.47989,0.020833
+third octaves,with the field,always indep,frame,L5,0.72917,0.6901,0.76302,0.47917,0
+third octaves,with the field,always indep,frame,L10,0.73177,0.69792,0.76302,0.49045,0
+third octaves,with the field,always indep,frame,L20,0.70312,0.66406,0.73958,0.50649,0
+third octaves,with the field,always indep,frame,H10,0.77865,0.73698,0.82031,0.36106,0.14583
+third octaves,with the field,always indep,frame,H1000,0.78125,0.73438,0.82552,0.33309,0.20833
+third octaves,with the field,always min_drive,box,L0,0.55859,0.51432,0.60547,0.61482,0.35417
+third octaves,with the field,always min_drive,box,L1,0.54427,0.4987,0.59115,0.62653,0.33333
+third octaves,with the field,always min_drive,box,L2,0.54427,0.49609,0.59375,0.63733,0.34375
+third octaves,with the field,always min_drive,box,L5,0.52865,0.48177,0.57812,0.68525,0.34375
+third octaves,with the field,always min_drive,box,L10,0.49219,0.44531,0.53906,0.75742,0.33333
+third octaves,with the field,always min_drive,box,L20,0.45052,0.40365,0.4974,0.85833,0.23958
+third octaves,with the field,always min_drive,box,E3,0.3763,0.32943,0.42318,1.0548,0.1875
+third octaves,with the field,always min_drive,box,E10,0.28385,0.24089,0.32812,1.4928,0.09375
+third octaves,with the field,always min_drive,box,E30,0.19141,0.15365,0.23047,1.964,0.041667
+third octaves,with the field,always min_drive,frame,L0,0.83594,0.77083,0.89844,0.2145,0.625
+third octaves,with the field,always min_drive,frame,L1,0.94271,0.89844,0.97917,0.15891,0.875
+third octaves,with the field,always min_drive,frame,L2,0.92708,0.89062,0.96094,0.17887,0.8125
+third octaves,with the field,always min_drive,frame,L5,0.8776,0.81771,0.93229,0.19714,0.6875
+third octaves,with the field,always min_drive,frame,L10,0.8125,0.7526,0.86979,0.23307,0.52083
+third octaves,with the field,always min_drive,frame,L20,0.79948,0.74479,0.85677,0.23787,0.54167
+third octaves,with the field,always min_drive,frame,H10,0.71615,0.63542,0.79427,0.31622,0.5
+third octaves,with the field,always min_drive,frame,H1000,0.72656,0.65365,0.79688,0.31541,0.47917
+third octaves,with the field,always zero,box,L0,0.074219,0.052083,0.097656,6.1731,0
+third octaves,with the field,always zero,box,L1,0.074219,0.052083,0.097656,6.172,0
+third octaves,with the field,always zero,box,L2,0.083333,0.061133,0.10807,6.1685,0
+third octaves,with the field,always zero,box,L5,0.091146,0.066406,0.11849,6.1082,0
+third octaves,with the field,always zero,box,L10,0.11328,0.08724,0.14062,5.844,0
+third octaves,with the field,always zero,box,L20,0.14714,0.11979,0.17578,5.4539,0
+third octaves,with the field,always zero,box,E3,0.22396,0.19141,0.25781,4.7556,0
+third octaves,with the field,always zero,box,E10,0.34375,0.30339,0.38672,3.4018,0
+third octaves,with the field,always zero,box,E30,0.50521,0.46354,0.55078,2.4017,0.020833
+third octaves,with the field,always zero,frame,L0,0.044271,0.020833,0.067708,2.8865,0
+third octaves,with the field,always zero,frame,L1,0.098958,0.065104,0.13542,2.5519,0
+third octaves,with the field,always zero,frame,L2,0.1224,0.085938,0.16146,2.3452,0
+third octaves,with the field,always zero,frame,L5,0.14062,0.096354,0.1875,2.0878,0
+third octaves,with the field,always zero,frame,L10,0.15365,0.10417,0.20833,1.924,0
+third octaves,with the field,always zero,frame,L20,0.15365,0.098958,0.21354,1.7732,0
+third octaves,with the field,always zero,frame,H10,0.085938,0.046875,0.13021,2.1814,0
+third octaves,with the field,always zero,frame,H1000,0.096354,0.057292,0.13802,2.0268,0
+whole band,four candidates,1 gauges,box,L0,0.93359,0.91927,0.94792,0.1422,0.79167
+whole band,four candidates,1 gauges,box,L1,0.91406,0.89323,0.93359,0.17017,0.78125
+whole band,four candidates,1 gauges,box,L2,0.89323,0.86719,0.91797,0.19045,0.76042
+whole band,four candidates,1 gauges,box,L5,0.86198,0.82552,0.89453,0.25291,0.75
+whole band,four candidates,1 gauges,box,L10,0.82943,0.7916,0.86458,0.29754,0.73958
+whole band,four candidates,1 gauges,box,L20,0.7513,0.70182,0.79688,0.5023,0.61458
+whole band,four candidates,1 gauges,box,E3,0.76562,0.72396,0.80599,0.62515,0.5625
+whole band,four candidates,1 gauges,box,E10,0.6888,0.63672,0.73828,0.53942,0.60417
+whole band,four candidates,1 gauges,box,E30,0.71484,0.67188,0.75521,0.45145,0.60417
+whole band,four candidates,1 gauges,frame,L0,0.6901,0.625,0.7526,0.66466,0.52083
+whole band,four candidates,1 gauges,frame,L1,0.60938,0.53906,0.67969,0.78069,0.47917
+whole band,four candidates,1 gauges,frame,L2,0.63802,0.57292,0.70312,0.72176,0.5
+whole band,four candidates,1 gauges,frame,L5,0.58073,0.51042,0.65104,0.68215,0.45833
+whole band,four candidates,1 gauges,frame,L10,0.59375,0.53385,0.65365,0.60287,0.41667
+whole band,four candidates,1 gauges,frame,L20,0.60156,0.53385,0.66667,0.61331,0.41667
+whole band,four candidates,1 gauges,frame,H10,0.66927,0.60677,0.73177,0.57549,0.54167
+whole band,four candidates,1 gauges,frame,H1000,0.67969,0.61719,0.74219,0.69822,0.5625
+whole band,four candidates,1 random gauges,box,L0,0.91927,0.89844,0.9388,0.2008,0.77083
+whole band,four candidates,1 random gauges,box,L1,0.89453,0.875,0.91406,0.24857,0.73958
+whole band,four candidates,1 random gauges,box,L2,0.8763,0.85677,0.89583,0.27257,0.69792
+whole band,four candidates,1 random gauges,box,L5,0.86458,0.83984,0.88802,0.37446,0.76042
+whole band,four candidates,1 random gauges,box,L10,0.82422,0.7929,0.85417,0.44345,0.72917
+whole band,four candidates,1 random gauges,box,L20,0.73307,0.70182,0.76432,0.65318,0.625
+whole band,four candidates,1 random gauges,box,E3,0.7513,0.72005,0.78255,0.64601,0.625
+whole band,four candidates,1 random gauges,box,E10,0.67448,0.63281,0.71615,0.64307,0.58333
+whole band,four candidates,1 random gauges,box,E30,0.66667,0.6224,0.70833,0.5316,0.5625
+whole band,four candidates,1 random gauges,frame,L0,0.66406,0.60417,0.72396,0.69585,0.54167
+whole band,four candidates,1 random gauges,frame,L1,0.65625,0.59896,0.71354,0.65883,0.52083
+whole band,four candidates,1 random gauges,frame,L2,0.64844,0.58854,0.70833,0.63785,0.5
+whole band,four candidates,1 random gauges,frame,L5,0.63802,0.57552,0.70052,0.55822,0.5
+whole band,four candidates,1 random gauges,frame,L10,0.61458,0.54688,0.68229,0.56897,0.47917
+whole band,four candidates,1 random gauges,frame,L20,0.64062,0.58073,0.69792,0.5906,0.47917
+whole band,four candidates,1 random gauges,frame,H10,0.6849,0.625,0.74219,0.62099,0.5625
+whole band,four candidates,1 random gauges,frame,H1000,0.66927,0.60938,0.72917,0.64758,0.52083
+whole band,four candidates,2 gauges,box,L0,0.96094,0.94531,0.97526,0.10185,0.88542
+whole band,four candidates,2 gauges,box,L1,0.94661,0.93229,0.95964,0.11745,0.85417
+whole band,four candidates,2 gauges,box,L2,0.9388,0.92448,0.95182,0.12136,0.84375
+whole band,four candidates,2 gauges,box,L5,0.91667,0.89193,0.9388,0.17126,0.83333
+whole band,four candidates,2 gauges,box,L10,0.86979,0.82943,0.90495,0.24729,0.78125
+whole band,four candidates,2 gauges,box,L20,0.79427,0.75911,0.82943,0.41479,0.73958
+whole band,four candidates,2 gauges,box,E3,0.8138,0.76823,0.85807,0.48632,0.66667
+whole band,four candidates,2 gauges,box,E10,0.71224,0.66146,0.76042,0.44698,0.57292
+whole band,four candidates,2 gauges,box,E30,0.70443,0.66016,0.7487,0.44381,0.625
+whole band,four candidates,2 gauges,frame,L0,0.73177,0.66927,0.79427,0.59412,0.58333
+whole band,four candidates,2 gauges,frame,L1,0.66927,0.60677,0.73177,0.60877,0.58333
+whole band,four candidates,2 gauges,frame,L2,0.70052,0.64062,0.76042,0.57104,0.58333
+whole band,four candidates,2 gauges,frame,L5,0.64062,0.57031,0.70833,0.53115,0.58333
+whole band,four candidates,2 gauges,frame,L10,0.59375,0.53906,0.65104,0.58483,0.4375
+whole band,four candidates,2 gauges,frame,L20,0.65885,0.59896,0.71875,0.47911,0.5
+whole band,four candidates,2 gauges,frame,H10,0.73698,0.67448,0.79948,0.44549,0.60417
+whole band,four candidates,2 gauges,frame,H1000,0.72656,0.66146,0.79167,0.55704,0.66667
+whole band,four candidates,2 random gauges,box,L0,0.94141,0.92318,0.95833,0.12874,0.84375
+whole band,four candidates,2 random gauges,box,L1,0.92708,0.90885,0.94531,0.14578,0.83333
+whole band,four candidates,2 random gauges,box,L2,0.90755,0.88932,0.92448,0.17916,0.76042
+whole band,four candidates,2 random gauges,box,L5,0.90885,0.88802,0.92969,0.19119,0.86458
+whole band,four candidates,2 random gauges,box,L10,0.88672,0.85026,0.91927,0.26357,0.82292
+whole band,four candidates,2 random gauges,box,L20,0.8138,0.77734,0.84896,0.4164,0.76042
+whole band,four candidates,2 random gauges,box,E3,0.76953,0.73307,0.80469,0.60339,0.67708
+whole band,four candidates,2 random gauges,box,E10,0.6901,0.64714,0.73307,0.556,0.59375
+whole band,four candidates,2 random gauges,box,E30,0.67318,0.63411,0.71094,0.52522,0.57292
+whole band,four candidates,2 random gauges,frame,L0,0.74479,0.68229,0.80729,0.56336,0.64583
+whole band,four candidates,2 random gauges,frame,L1,0.7474,0.69792,0.79688,0.46756,0.5625
+whole band,four candidates,2 random gauges,frame,L2,0.74479,0.70052,0.78906,0.47177,0.60417
+whole band,four candidates,2 random gauges,frame,L5,0.72917,0.66667,0.78906,0.43807,0.60417
+whole band,four candidates,2 random gauges,frame,L10,0.69531,0.64323,0.74479,0.43481,0.5
+whole band,four candidates,2 random gauges,frame,L20,0.70833,0.64844,0.76823,0.49073,0.52083
+whole band,four candidates,2 random gauges,frame,H10,0.78125,0.72396,0.83594,0.43977,0.66667
+whole band,four candidates,2 random gauges,frame,H1000,0.69271,0.6276,0.75781,0.50633,0.54167
+whole band,four candidates,4 gauges,box,L0,0.97917,0.96484,0.99089,0.058068,0.92708
+whole band,four candidates,4 gauges,box,L1,0.97917,0.96745,0.98958,0.058309,0.9375
+whole band,four candidates,4 gauges,box,L2,0.96484,0.94401,0.98047,0.074696,0.9375
+whole band,four candidates,4 gauges,box,L5,0.95573,0.93229,0.97266,0.095731,0.9375
+whole band,four candidates,4 gauges,box,L10,0.9375,0.91146,0.95964,0.12231,0.86458
+whole band,four candidates,4 gauges,box,L20,0.8763,0.85286,0.89974,0.18917,0.8125
+whole band,four candidates,4 gauges,box,E3,0.89453,0.86719,0.91927,0.19601,0.84375
+whole band,four candidates,4 gauges,box,E10,0.72917,0.6888,0.76693,0.37134,0.64583
+whole band,four candidates,4 gauges,box,E30,0.71615,0.66927,0.76042,0.41209,0.60417
+whole band,four candidates,4 gauges,frame,L0,0.84375,0.77344,0.90625,0.27487,0.79167
+whole band,four candidates,4 gauges,frame,L1,0.79427,0.74219,0.84635,0.30769,0.625
+whole band,four candidates,4 gauges,frame,L2,0.76302,0.70052,0.82292,0.38344,0.66667
+whole band,four candidates,4 gauges,frame,L5,0.74219,0.68229,0.79948,0.38735,0.6875
+whole band,four candidates,4 gauges,frame,L10,0.67448,0.60938,0.73698,0.42318,0.54167
+whole band,four candidates,4 gauges,frame,L20,0.66406,0.59896,0.72917,0.47527,0.4375
+whole band,four candidates,4 gauges,frame,H10,0.82552,0.76823,0.88021,0.26261,0.75
+whole band,four candidates,4 gauges,frame,H1000,0.82031,0.75521,0.88542,0.27628,0.77083
+whole band,four candidates,4 random gauges,box,L0,0.97786,0.96875,0.98698,0.064002,0.92708
+whole band,four candidates,4 random gauges,box,L1,0.96484,0.95312,0.97656,0.081694,0.90625
+whole band,four candidates,4 random gauges,box,L2,0.95703,0.94271,0.97135,0.10959,0.84375
+whole band,four candidates,4 random gauges,box,L5,0.94922,0.93229,0.96484,0.13656,0.9375
+whole band,four candidates,4 random gauges,box,L10,0.91797,0.89453,0.9375,0.19238,0.875
+whole band,four candidates,4 random gauges,box,L20,0.86198,0.83073,0.89193,0.30611,0.82292
+whole band,four candidates,4 random gauges,box,E3,0.80208,0.76953,0.8334,0.48539,0.71875
+whole band,four candidates,4 random gauges,box,E10,0.71875,0.67318,0.76302,0.43905,0.64583
+whole band,four candidates,4 random gauges,box,E30,0.71094,0.66536,0.75391,0.4117,0.60417
+whole band,four candidates,4 random gauges,frame,L0,0.8125,0.76042,0.86458,0.31961,0.72917
+whole band,four candidates,4 random gauges,frame,L1,0.81771,0.76042,0.8724,0.29355,0.6875
+whole band,four candidates,4 random gauges,frame,L2,0.77865,0.72396,0.83073,0.34556,0.66667
+whole band,four candidates,4 random gauges,frame,L5,0.82812,0.76562,0.88542,0.32546,0.70833
+whole band,four candidates,4 random gauges,frame,L10,0.73958,0.6875,0.79427,0.36775,0.625
+whole band,four candidates,4 random gauges,frame,L20,0.7526,0.6849,0.8151,0.36807,0.58333
+whole band,four candidates,4 random gauges,frame,H10,0.82552,0.77604,0.875,0.29671,0.70833
+whole band,four candidates,4 random gauges,frame,H1000,0.80208,0.7474,0.85417,0.3442,0.6875
+whole band,four candidates,always buzz,box,L0,0.83333,0.80729,0.85677,0.32867,0.17708
+whole band,four candidates,always buzz,box,L1,0.81901,0.79427,0.84245,0.36128,0.13542
+whole band,four candidates,always buzz,box,L2,0.80208,0.77604,0.82682,0.41457,0.10417
+whole band,four candidates,always buzz,box,L5,0.75911,0.72396,0.79297,0.5675,0.041667
+whole band,four candidates,always buzz,box,L10,0.67578,0.63281,0.71875,0.79091,0.03125
+whole band,four candidates,always buzz,box,L20,0.55599,0.51172,0.59896,0.95611,0.020833
+whole band,four candidates,always buzz,box,E3,0.60807,0.5638,0.65234,0.8452,0.03125
+whole band,four candidates,always buzz,box,E10,0.49219,0.4401,0.54427,0.70525,0.14583
+whole band,four candidates,always buzz,box,E30,0.51172,0.45443,0.56641,0.74577,0.30208
+whole band,four candidates,always buzz,frame,L0,0.5625,0.51302,0.60938,0.9291,0
+whole band,four candidates,always buzz,frame,L1,0.57031,0.51562,0.61979,0.91867,0
+whole band,four candidates,always buzz,frame,L2,0.60938,0.53906,0.67188,0.89566,0
+whole band,four candidates,always buzz,frame,L5,0.6224,0.57292,0.66406,0.83394,0
+whole band,four candidates,always buzz,frame,L10,0.64323,0.60156,0.68229,0.82321,0
+whole band,four candidates,always buzz,frame,L20,0.68229,0.63542,0.72917,0.71403,0.083333
+whole band,four candidates,always buzz,frame,H10,0.61979,0.55729,0.67708,0.80982,0.0625
+whole band,four candidates,always buzz,frame,H1000,0.66927,0.61198,0.72396,0.71039,0.125
+whole band,four candidates,always indep,box,L0,0.87109,0.85286,0.88932,0.30491,0.34375
+whole band,four candidates,always indep,box,L1,0.85677,0.83724,0.875,0.30784,0.3125
+whole band,four candidates,always indep,box,L2,0.82031,0.79818,0.84245,0.36272,0.19792
+whole band,four candidates,always indep,box,L5,0.77865,0.75,0.80599,0.48038,0.072917
+whole band,four candidates,always indep,box,L10,0.73438,0.69271,0.77344,0.59551,0.052083
+whole band,four candidates,always indep,box,L20,0.61589,0.56771,0.66016,0.77823,0.0625
+whole band,four candidates,always indep,box,E3,0.66146,0.59896,0.72005,0.7437,0.14583
+whole band,four candidates,always indep,box,E10,0.58594,0.52083,0.65104,0.68404,0.39583
+whole band,four candidates,always indep,box,E30,0.58333,0.51432,0.64844,0.69382,0.38542
+whole band,four candidates,always indep,frame,L0,0.70833,0.65885,0.75521,0.58349,0.10417
+whole band,four candidates,always indep,frame,L1,0.63281,0.59635,0.66927,0.73837,0.0625
+whole band,four candidates,always indep,frame,L2,0.61719,0.5651,0.66667,0.77096,0.041667
+whole band,four candidates,always indep,frame,L5,0.57552,0.52083,0.63021,0.82598,0
+whole band,four candidates,always indep,frame,L10,0.5026,0.42448,0.57812,0.92561,0
+whole band,four candidates,always indep,frame,L20,0.45312,0.35938,0.54688,0.99724,0.1875
+whole band,four candidates,always indep,frame,H10,0.70573,0.64844,0.76302,0.52503,0.3125
+whole band,four candidates,always indep,frame,H1000,0.77083,0.71615,0.82292,0.43481,0.45833
+whole band,four candidates,always min_drive,box,L0,0.99479,0.98438,1,0.024462,0.98958
+whole band,four candidates,always min_drive,box,L1,0.99609,0.98828,1,0.023749,0.98958
+whole band,four candidates,always min_drive,box,L2,0.99609,0.98828,1,0.022503,0.98958
+whole band,four candidates,always min_drive,box,L5,0.98698,0.97786,0.99479,0.038697,0.95833
+whole band,four candidates,always min_drive,box,L10,0.97396,0.96094,0.98568,0.052759,0.92708
+whole band,four candidates,always min_drive,box,L20,0.94401,0.92057,0.96484,0.094696,0.86458
+whole band,four candidates,always min_drive,box,E3,0.90104,0.86719,0.93229,0.1493,0.79167
+whole band,four candidates,always min_drive,box,E10,0.80078,0.75521,0.84375,0.25935,0.6875
+whole band,four candidates,always min_drive,box,E30,0.7474,0.69661,0.79557,0.35017,0.48958
+whole band,four candidates,always min_drive,frame,L0,0.8151,0.75,0.875,0.23131,0.52083
+whole band,four candidates,always min_drive,frame,L1,0.79427,0.73698,0.85156,0.24733,0.52083
+whole band,four candidates,always min_drive,frame,L2,0.76823,0.71615,0.82031,0.30405,0.5
+whole band,four candidates,always min_drive,frame,L5,0.66927,0.61458,0.72656,0.4006,0.25
+whole band,four candidates,always min_drive,frame,L10,0.6224,0.55729,0.6875,0.45843,0.20833
+whole band,four candidates,always min_drive,frame,L20,0.66406,0.59115,0.73698,0.42326,0.25
+whole band,four candidates,always min_drive,frame,H10,0.6901,0.61198,0.76823,0.38461,0.4375
+whole band,four candidates,always min_drive,frame,H1000,0.64323,0.56771,0.72135,0.39538,0.41667
+whole band,four candidates,always zero,box,L0,0.19271,0.17448,0.21094,3.5918,0
+whole band,four candidates,always zero,box,L1,0.19271,0.17578,0.20964,3.6737,0
+whole band,four candidates,always zero,box,L2,0.1862,0.16927,0.20182,3.7982,0
+whole band,four candidates,always zero,box,L5,0.19401,0.17318,0.21484,4.0117,0
+whole band,four candidates,always zero,box,L10,0.20052,0.17578,0.22656,4.1561,0
+whole band,four candidates,always zero,box,L20,0.26953,0.24219,0.29688,4.067,0
+whole band,four candidates,always zero,box,E3,0.31771,0.27995,0.35547,3.7591,0
+whole band,four candidates,always zero,box,E10,0.48438,0.44395,0.52604,2.677,0
+whole band,four candidates,always zero,box,E30,0.57161,0.52995,0.61328,2.0127,0.010417
+whole band,four candidates,always zero,frame,L0,0.072917,0.041667,0.10938,3.7258,0
+whole band,four candidates,always zero,frame,L1,0.085938,0.046875,0.13021,3.2548,0
+whole band,four candidates,always zero,frame,L2,0.067708,0.039062,0.098958,3.0297,0
+whole band,four candidates,always zero,frame,L5,0.028646,0.013021,0.044271,2.7812,0
+whole band,four candidates,always zero,frame,L10,0.026042,0.0078125,0.046875,2.5928,0
+whole band,four candidates,always zero,frame,L20,0.070312,0.033854,0.11458,2.1866,0.020833
+whole band,four candidates,always zero,frame,H10,0.16406,0.10417,0.23177,2.5276,0
+whole band,four candidates,always zero,frame,H1000,0.17188,0.11458,0.23177,2.2858,0
+whole band,with the field,1 gauges,box,L0,0.92318,0.90495,0.94141,0.16279,0.78125
+whole band,with the field,1 gauges,box,L1,0.91146,0.89323,0.92969,0.18748,0.72917
+whole band,with the field,1 gauges,box,L2,0.90104,0.8776,0.92318,0.18644,0.77083
+whole band,with the field,1 gauges,box,L5,0.85807,0.82031,0.89323,0.26889,0.76042
+whole band,with the field,1 gauges,box,L10,0.82292,0.78776,0.85677,0.33828,0.80208
+whole band,with the field,1 gauges,box,L20,0.70312,0.65625,0.7474,0.61152,0.59375
+whole band,with the field,1 gauges,box,E3,0.6849,0.64193,0.72786,0.67139,0.59375
+whole band,with the field,1 gauges,box,E10,0.61589,0.55599,0.67578,0.60735,0.5
+whole band,with the field,1 gauges,box,E30,0.66667,0.61589,0.71484,0.52691,0.58333
+whole band,with the field,1 gauges,frame,L0,0.64323,0.56771,0.71615,0.70772,0.5
+whole band,with the field,1 gauges,frame,L1,0.5599,0.48177,0.63542,0.8098,0.4375
+whole band,with the field,1 gauges,frame,L2,0.59635,0.52344,0.66927,0.81928,0.45833
+whole band,with the field,1 gauges,frame,L5,0.54948,0.47917,0.61979,0.77663,0.41667
+whole band,with the field,1 gauges,frame,L10,0.52865,0.46094,0.59896,0.80979,0.35417
+whole band,with the field,1 gauges,frame,L20,0.54688,0.47917,0.61458,0.82504,0.375
+whole band,with the field,1 gauges,frame,H10,0.61458,0.54688,0.67969,0.63308,0.47917
+whole band,with the field,1 gauges,frame,H1000,0.58854,0.52083,0.65885,0.71602,0.45833
+whole band,with the field,1 random gauges,box,L0,0.91016,0.89193,0.92708,0.19642,0.73958
+whole band,with the field,1 random gauges,box,L1,0.89193,0.875,0.90885,0.25921,0.70833
+whole band,with the field,1 random gauges,box,L2,0.88281,0.86589,0.89974,0.26328,0.67708
+whole band,with the field,1 random gauges,box,L5,0.84635,0.82552,0.86719,0.37838,0.61458
+whole band,with the field,1 random gauges,box,L10,0.80599,0.78125,0.82943,0.4375,0.63542
+whole band,with the field,1 random gauges,box,L20,0.71224,0.6862,0.73828,0.64097,0.625
+whole band,with the field,1 random gauges,box,E3,0.67839,0.63932,0.71745,0.63434,0.59375
+whole band,with the field,1 random gauges,box,E10,0.63151,0.58594,0.67708,0.66122,0.55208
+whole band,with the field,1 random gauges,box,E30,0.61589,0.5651,0.66406,0.65059,0.5625
+whole band,with the field,1 random gauges,frame,L0,0.61979,0.55469,0.6849,0.70387,0.5
+whole band,with the field,1 random gauges,frame,L1,0.60417,0.54427,0.66406,0.6973,0.47917
+whole band,with the field,1 random gauges,frame,L2,0.60156,0.54167,0.65885,0.72219,0.4375
+whole band,with the field,1 random gauges,frame,L5,0.58333,0.52083,0.64583,0.65807,0.4375
+whole band,with the field,1 random gauges,frame,L10,0.54948,0.48685,0.61458,0.76634,0.375
+whole band,with the field,1 random gauges,frame,L20,0.58854,0.52604,0.64844,0.72195,0.375
+whole band,with the field,1 random gauges,frame,H10,0.64844,0.58854,0.70833,0.6329,0.45833
+whole band,with the field,1 random gauges,frame,H1000,0.63281,0.56771,0.69792,0.69961,0.5
+whole band,with the field,2 gauges,box,L0,0.94661,0.92969,0.96224,0.12439,0.85417
+whole band,with the field,2 gauges,box,L1,0.92839,0.91146,0.94531,0.14739,0.82292
+whole band,with the field,2 gauges,box,L2,0.92969,0.91146,0.94792,0.14123,0.83333
+whole band,with the field,2 gauges,box,L5,0.91016,0.88021,0.9375,0.18296,0.85417
+whole band,with the field,2 gauges,box,L10,0.85417,0.82552,0.88281,0.27058,0.79167
+whole band,with the field,2 gauges,box,L20,0.76562,0.72786,0.80208,0.42773,0.6875
+whole band,with the field,2 gauges,box,E3,0.7474,0.70964,0.78516,0.48294,0.65625
+whole band,with the field,2 gauges,box,E10,0.65755,0.60286,0.70964,0.55042,0.57292
+whole band,with the field,2 gauges,box,E30,0.66797,0.625,0.70964,0.51473,0.59375
+whole band,with the field,2 gauges,frame,L0,0.69531,0.625,0.76562,0.62747,0.54167
+whole band,with the field,2 gauges,frame,L1,0.60417,0.53385,0.67708,0.70956,0.47917
+whole band,with the field,2 gauges,frame,L2,0.64062,0.56771,0.71354,0.71011,0.5
+whole band,with the field,2 gauges,frame,L5,0.59635,0.51562,0.67448,0.68778,0.5
+whole band,with the field,2 gauges,frame,L10,0.53385,0.46875,0.60417,0.76737,0.3125
+whole band,with the field,2 gauges,frame,L20,0.59635,0.52604,0.66927,0.67405,0.41667
+whole band,with the field,2 gauges,frame,H10,0.69531,0.63281,0.75781,0.49059,0.5625
+whole band,with the field,2 gauges,frame,H1000,0.67448,0.60417,0.74479,0.60689,0.60417
+whole band,with the field,2 random gauges,box,L0,0.92318,0.90365,0.94141,0.15502,0.80208
+whole band,with the field,2 random gauges,box,L1,0.92318,0.90755,0.9388,0.1648,0.80208
+whole band,with the field,2 random gauges,box,L2,0.91927,0.90234,0.9362,0.17901,0.76042
+whole band,with the field,2 random gauges,box,L5,0.88151,0.86198,0.90104,0.22357,0.78125
+whole band,with the field,2 random gauges,box,L10,0.86589,0.83333,0.89714,0.2731,0.75
+whole band,with the field,2 random gauges,box,L20,0.76953,0.73307,0.80469,0.44864,0.70833
+whole band,with the field,2 random gauges,box,E3,0.70964,0.66667,0.7526,0.5792,0.63542
+whole band,with the field,2 random gauges,box,E10,0.64974,0.60417,0.69668,0.62881,0.54167
+whole band,with the field,2 random gauges,box,E30,0.61849,0.57943,0.65625,0.60716,0.52083
+whole band,with the field,2 random gauges,frame,L0,0.72135,0.65625,0.78646,0.54778,0.60417
+whole band,with the field,2 random gauges,frame,L1,0.70312,0.65365,0.7526,0.47579,0.52083
+whole band,with the field,2 random gauges,frame,L2,0.6901,0.63802,0.74219,0.56315,0.5625
+whole band,with the field,2 random gauges,frame,L5,0.69531,0.63529,0.7526,0.52125,0.52083
+whole band,with the field,2 random gauges,frame,L10,0.63542,0.58333,0.6875,0.57905,0.41667
+whole band,with the field,2 random gauges,frame,L20,0.64062,0.58333,0.69792,0.60526,0.4375
+whole band,with the field,2 random gauges,frame,H10,0.74219,0.68229,0.79948,0.46755,0.60417
+whole band,with the field,2 random gauges,frame,H1000,0.66146,0.59635,0.72656,0.52554,0.54167
+whole band,with the field,4 gauges,box,L0,0.96745,0.94922,0.98307,0.090998,0.90625
+whole band,with the field,4 gauges,box,L1,0.96875,0.95443,0.98177,0.090769,0.90625
+whole band,with the field,4 gauges,box,L2,0.95573,0.93099,0.97533,0.10781,0.89583
+whole band,with the field,4 gauges,box,L5,0.94792,0.92057,0.97135,0.12925,0.91667
+whole band,with the field,4 gauges,box,L10,0.91927,0.89062,0.94401,0.17313,0.84375
+whole band,with the field,4 gauges,box,L20,0.83984,0.80599,0.8724,0.2656,0.78125
+whole band,with the field,4 gauges,box,E3,0.8151,0.76953,0.85677,0.30332,0.72917
+whole band,with the field,4 gauges,box,E10,0.6901,0.64583,0.73438,0.47451,0.60417
+whole band,with the field,4 gauges,box,E30,0.68229,0.64714,0.71615,0.48887,0.57292
+whole band,with the field,4 gauges,frame,L0,0.82031,0.74219,0.89062,0.31983,0.75
+whole band,with the field,4 gauges,frame,L1,0.76562,0.70573,0.82292,0.36542,0.60417
+whole band,with the field,4 gauges,frame,L2,0.74479,0.67708,0.8099,0.45114,0.64583
+whole band,with the field,4 gauges,frame,L5,0.70833,0.64844,0.76823,0.4679,0.60417
+whole band,with the field,4 gauges,frame,L10,0.64323,0.57552,0.70833,0.51096,0.47917
+whole band,with the field,4 gauges,frame,L20,0.63021,0.5599,0.70052,0.5528,0.41667
+whole band,with the field,4 gauges,frame,H10,0.8099,0.75,0.86979,0.27713,0.72917
+whole band,with the field,4 gauges,frame,H1000,0.80208,0.73177,0.86979,0.29808,0.72917
+whole band,with the field,4 random gauges,box,L0,0.94661,0.92969,0.96224,0.1214,0.875
+whole band,with the field,4 random gauges,box,L1,0.9401,0.92448,0.95443,0.12417,0.84375
+whole band,with the field,4 random gauges,box,L2,0.9401,0.92448,0.95573,0.13488,0.80208
+whole band,with the field,4 random gauges,box,L5,0.93229,0.91406,0.94922,0.13926,0.89583
+whole band,with the field,4 random gauges,box,L10,0.90104,0.88281,0.91927,0.21059,0.84375
+whole band,with the field,4 random gauges,box,L20,0.8099,0.77604,0.84245,0.33809,0.77083
+whole band,with the field,4 random gauges,box,E3,0.73828,0.69792,0.77865,0.50814,0.67708
+whole band,with the field,4 random gauges,box,E10,0.67318,0.61712,0.72786,0.48977,0.61458
+whole band,with the field,4 random gauges,box,E30,0.66667,0.6224,0.70964,0.50485,0.58333
+whole band,with the field,4 random gauges,frame,L0,0.80208,0.7526,0.85156,0.31747,0.70833
+whole band,with the field,4 random gauges,frame,L1,0.78385,0.72396,0.84115,0.32014,0.64583
+whole band,with the field,4 random gauges,frame,L2,0.7526,0.69271,0.8099,0.35914,0.625
+whole band,with the field,4 random gauges,frame,L5,0.79427,0.73438,0.85156,0.33432,0.64583
+whole band,with the field,4 random gauges,frame,L10,0.70312,0.65104,0.75781,0.47289,0.54167
+whole band,with the field,4 random gauges,frame,L20,0.72135,0.65625,0.78385,0.43964,0.52083
+whole band,with the field,4 random gauges,frame,H10,0.80208,0.7526,0.85156,0.31994,0.6875
+whole band,with the field,4 random gauges,frame,H1000,0.74219,0.6849,0.79948,0.37574,0.625
+whole band,with the field,always buzz,box,L0,0.82812,0.80078,0.85286,0.34302,0.16667
+whole band,with the field,always buzz,box,L1,0.80859,0.78255,0.83333,0.37797,0.125
+whole band,with the field,always buzz,box,L2,0.78906,0.76172,0.81641,0.4371,0.09375
+whole band,with the field,always buzz,box,L5,0.70833,0.67057,0.74609,0.62223,0.03125
+whole band,with the field,always buzz,box,L10,0.59766,0.55208,0.64193,0.86478,0.03125
+whole band,with the field,always buzz,box,L20,0.44922,0.40104,0.49479,1.0626,0.020833
+whole band,with the field,always buzz,box,E3,0.45443,0.41146,0.49479,1.0277,0.010417
+whole band,with the field,always buzz,box,E10,0.38281,0.33073,0.4375,0.84084,0.072917
+whole band,with the field,always buzz,box,E30,0.39062,0.33464,0.44531,0.91381,0.20833
+whole band,with the field,always buzz,frame,L0,0.5599,0.51042,0.60938,0.93183,0
+whole band,with the field,always buzz,frame,L1,0.56771,0.51302,0.61719,0.93069,0
+whole band,with the field,always buzz,frame,L2,0.60156,0.53125,0.66146,0.91326,0
+whole band,with the field,always buzz,frame,L5,0.61719,0.57031,0.65885,0.84174,0
+whole band,with the field,always buzz,frame,L10,0.64323,0.60156,0.68229,0.82321,0
+whole band,with the field,always buzz,frame,L20,0.66927,0.625,0.71354,0.72532,0.083333
+whole band,with the field,always buzz,frame,H10,0.61719,0.55469,0.67708,0.81213,0.0625
+whole band,with the field,always buzz,frame,H1000,0.66667,0.61198,0.72135,0.71201,0.125
+whole band,with the field,always field,box,L0,0.89583,0.86328,0.92448,0.22994,0.58333
+whole band,with the field,always field,box,L1,0.89453,0.86328,0.92318,0.23393,0.57292
+whole band,with the field,always field,box,L2,0.89323,0.85938,0.92318,0.23145,0.58333
+whole band,with the field,always field,box,L5,0.86458,0.82943,0.89714,0.25603,0.52083
+whole band,with the field,always field,box,L10,0.82943,0.79297,0.86589,0.33134,0.36458
+whole band,with the field,always field,box,L20,0.82161,0.78906,0.85417,0.40899,0.36458
+whole band,with the field,always field,box,E3,0.79818,0.75781,0.83854,0.42777,0.44792
+whole band,with the field,always field,box,E10,0.81771,0.76042,0.86979,0.4697,0.57292
+whole band,with the field,always field,box,E30,0.81901,0.77865,0.85677,0.51938,0.42708
+whole band,with the field,always field,frame,L0,0.22396,0.16146,0.28906,1.7023,0
+whole band,with the field,always field,frame,L1,0.14583,0.091146,0.20312,1.7572,0
+whole band,with the field,always field,frame,L2,0.13542,0.083333,0.1901,1.9624,0
+whole band,with the field,always field,frame,L5,0.083333,0.041667,0.13281,2.1896,0
+whole band,with the field,always field,frame,L10,0.049479,0.026042,0.072917,2.4324,0
+whole band,with the field,always field,frame,L20,0.075521,0.041667,0.11458,2.1512,0.020833
+whole band,with the field,always field,frame,H10,0.11458,0.072917,0.15885,1.5495,0.020833
+whole band,with the field,always field,frame,H1000,0.13281,0.078125,0.19271,1.3746,0.0625
+whole band,with the field,always indep,box,L0,0.86589,0.84766,0.88411,0.31925,0.32292
+whole band,with the field,always indep,box,L1,0.85026,0.82943,0.86979,0.32453,0.30208
+whole band,with the field,always indep,box,L2,0.8151,0.79167,0.83854,0.38524,0.1875
+whole band,with the field,always indep,box,L5,0.74219,0.71224,0.77344,0.53511,0.072917
+whole band,with the field,always indep,box,L10,0.6901,0.64974,0.72786,0.66938,0.052083
+whole band,with the field,always indep,box,L20,0.52474,0.46875,0.57422,0.88474,0.041667
+whole band,with the field,always indep,box,E3,0.55859,0.49219,0.6224,0.92623,0.09375
+whole band,with the field,always indep,box,E10,0.47266,0.40488,0.54167,0.81963,0.3125
+whole band,with the field,always indep,box,E30,0.49089,0.42057,0.55859,0.86186,0.35417
+whole band,with the field,always indep,frame,L0,0.70833,0.65885,0.75521,0.58622,0.10417
+whole band,with the field,always indep,frame,L1,0.63281,0.59635,0.66927,0.7504,0.0625
+whole band,with the field,always indep,frame,L2,0.60938,0.54948,0.66406,0.78856,0.041667
+whole band,with the field,always indep,frame,L5,0.57292,0.51562,0.6276,0.83378,0
+whole band,with the field,always indep,frame,L10,0.5026,0.42448,0.57812,0.92561,0
+whole band,with the field,always indep,frame,L20,0.4401,0.35156,0.52865,1.0085,0.1875
+whole band,with the field,always indep,frame,H10,0.70312,0.64583,0.76042,0.52734,0.3125
+whole band,with the field,always indep,frame,H1000,0.77083,0.71615,0.82292,0.43643,0.45833
+whole band,with the field,always min_drive,box,L0,0.99219,0.98177,0.9987,0.038808,0.98958
+whole band,with the field,always min_drive,box,L1,0.99219,0.98438,0.9987,0.040433,0.97917
+whole band,with the field,always min_drive,box,L2,0.99219,0.98438,0.9987,0.04503,0.97917
+whole band,with the field,always min_drive,box,L5,0.97005,0.95443,0.98438,0.093425,0.94792
+whole band,with the field,always min_drive,box,L10,0.94401,0.91797,0.96615,0.12663,0.88542
+whole band,with the field,always min_drive,box,L20,0.87891,0.83984,0.91406,0.20121,0.77083
+whole band,with the field,always min_drive,box,E3,0.77083,0.71615,0.82161,0.33183,0.66667
+whole band,with the field,always min_drive,box,E10,0.69792,0.64583,0.7487,0.39494,0.61458
+whole band,with the field,always min_drive,box,E30,0.63151,0.5651,0.69401,0.51821,0.44792
+whole band,with the field,always min_drive,frame,L0,0.8151,0.75,0.875,0.23404,0.52083
+whole band,with the field,always min_drive,frame,L1,0.78125,0.72396,0.83594,0.25936,0.52083
+whole band,with the field,always min_drive,frame,L2,0.76302,0.70833,0.81771,0.32165,0.5
+whole band,with the field,always min_drive,frame,L5,0.66406,0.60417,0.72396,0.4084,0.25
+whole band,with the field,always min_drive,frame,L10,0.6224,0.55729,0.6875,0.45843,0.20833
+whole band,with the field,always min_drive,frame,L20,0.65625,0.58333,0.73177,0.43456,0.25
+whole band,with the field,always min_drive,frame,H10,0.6901,0.61198,0.76823,0.38693,0.4375
+whole band,with the field,always min_drive,frame,H1000,0.64323,0.56771,0.72135,0.397,0.41667
+whole band,with the field,always zero,box,L0,0.19141,0.17318,0.20833,3.6061,0
+whole band,with the field,always zero,box,L1,0.1901,0.17318,0.20703,3.6904,0
+whole band,with the field,always zero,box,L2,0.18099,0.16406,0.19792,3.8208,0
+whole band,with the field,always zero,box,L5,0.17969,0.16016,0.19922,4.0664,0
+whole band,with the field,always zero,box,L10,0.17578,0.15495,0.19792,4.23,0
+whole band,with the field,always zero,box,L20,0.21354,0.1849,0.24219,4.1735,0
+whole band,with the field,always zero,box,E3,0.25521,0.21875,0.29297,3.9417,0
+whole band,with the field,always zero,box,E10,0.42188,0.38281,0.46224,2.8126,0
+whole band,with the field,always zero,box,E30,0.46615,0.43359,0.4987,2.1807,0.010417
+whole band,with the field,always zero,frame,L0,0.072917,0.041667,0.10938,3.7285,0
+whole band,with the field,always zero,frame,L1,0.080729,0.044271,0.1224,3.2668,0
+whole band,with the field,always zero,frame,L2,0.065104,0.036458,0.096354,3.0473,0
+whole band,with the field,always zero,frame,L5,0.028646,0.013021,0.044271,2.789,0
+whole band,with the field,always zero,frame,L10,0.026042,0.0078125,0.046875,2.5928,0
+whole band,with the field,always zero,frame,L20,0.065104,0.03125,0.10417,2.1979,0.020833
+whole band,with the field,always zero,frame,H10,0.16146,0.10156,0.22656,2.5299,0
+whole band,with the field,always zero,frame,H1000,0.17188,0.11458,0.23177,2.2874,0

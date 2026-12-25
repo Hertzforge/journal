@@ -1,0 +1,12 @@
+model,mode,peak_against_combination_srs_db,kind
+A,1,0.01,difference at one mode
+A,2,0.03,difference at one mode
+A,3,0.03,difference at one mode
+A,4,0.08,difference at one mode
+A,5,0.09,difference at one mode
+A,6,0.04,difference at one mode
+A,7,0.21,difference at one mode
+A,8,0.22,difference at one mode
+A,9,0.01,difference at one mode
+B0,all in band,9.2,rms over modes and events
+B1,all in band,11.2,rms over modes and events

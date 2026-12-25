@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Cross, Kevin
+TI  - Cross Terms for a Multi-Shaker Random Test When the Specification Gives Levels Only: Zero, the Laboratory's Own, and Minimum Drive Compared by Stress. A Simulation Study
+JO  - Hertzforge Journal
+VL  - 1
+SP  - 2026-026
+PY  - 2026
+DA  - 2026/12/24
+ET  - Version 1
+DO  - 10.5281/zenodo.25618632
+UR  - https://hertzforge.com/journal/2026-026/v1/
+AB  - A specification for a random vibration test with several shakers often gives a level at each control point and nothing about the coherence and phase between them. The controller still needs those cross terms. This article compares, in simulation, five ways to supply them: zero, the cross terms of the laboratory's own low-level identification run (the "buzz test"), those of independent drives, those that need the least drive, and the field's own as a reference. Each is judged by the stress it produces in the test article, against the stress in the field, as the laboratory mounting is made less like the field's. Everything is simulated and open loop, on linear models; no hardware was tested. With the mounting unchanged, the buzz test gave less stress error than zero cross terms on both model families at all four regularized or truncated drive estimates, by 0.3 to 8.7 dB over the whole band. The drive estimate set most of that range. Up to a 20 percent shift in mode frequency the buzz test stayed ahead or tied. In exploratory cases with the box model's mounting 3 to 30 times stiffer, zero cross terms gave less stress error at some settings with Tikhonov regularization and at none with truncation. All but one of those reversals needed the mean control level set on target at each line. No general point of reversal was established. The buzz test was not shown to be the best choice: in an exploratory comparison up to the same 20 percent shift, minimum drive did better wherever the drive estimate was truncated. Two gauges held back from control did not choose reliably between the options. Four of the six hypotheses written before the main study failed or were not supported on the whole-band score, and a fifth missed its mark in one case.
+ER  - 
