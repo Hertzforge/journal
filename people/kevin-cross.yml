@@ -1,4 +1,20 @@
 # One record per author and reviewer. The ORCID iD ties a person's articles and reviews together.
+# bio, employer, website and photo are optional and the person's own: see policies/AUTHORS.md.
 name: Kevin Cross
 role: editor
 orcid: "https://orcid.org/0009-0002-6608-9426"
+employer: KC Service & Consulting
+website: https://www.kcserviceandconsulting.com/
+bio: >-
+  Kevin Cross is the founder of KC Service & Consulting, an engineering and service practice in
+  Albuquerque, New Mexico. Test laboratories bring Kevin in to plan tests, to set up multi-shaker and
+  six-degree-of-freedom testing, and to specify and commission new shaker systems. The practice also
+  services and repairs electrodynamic shaker systems and teaches vibration testing.
+
+  Kevin is co-creator of Hertzforge with Brandon Zwink and built its test and control side: the
+  controller, its control laws, the hardware and simulator interfaces, and the tools that turn field
+  data into test specifications.
+
+  Before starting the practice in 2025, Kevin ran vibration and shock testing at Sandia National
+  Laboratories. MS in Mechanical Engineering, Clarkson University.
+photo: photos/kevin-cross.jpg

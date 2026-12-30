@@ -16,7 +16,9 @@ CRediT roles. The sources of ideas are acknowledged by name. AI tools are not au
 method from an article is built into the Hertzforge software, the software and the
 acknowledgments page name its originator and link the article.
 
-Authors are listed by name and ORCID iD. Articles claim no affiliation.
+Authors are listed by name and ORCID iD. Articles claim no affiliation. An author's own page on the
+site may carry a bio and a photo, and may name an employer if the author wants it to. That says who
+the author is. It does not mean the employer took part in the work or endorses it.
 
 ## Publication Before Review
 
