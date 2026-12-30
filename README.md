@@ -21,7 +21,7 @@ hertzforge.com/journal.
 | `published/<id>/v<n>/` | Version n as it was built: the page, the one-file copy, the PDF and the bundle. Never rebuilt, never edited |
 | `published/<id>/record.json` | What changes after a version is frozen: which versions exist, the review status, the reviews |
 | `reviews/<id>/` | The review record of each article, exported from its thread so it outlives the discussion, and `status.yml`, its review state |
-| `people/` | One record per author and reviewer: name and ORCID iD |
+| `people/` | One record per author and reviewer: name and ORCID iD, and a bio, employer, website and photo if they gave them. The site makes each author's page from it |
 | `policies/` | The policies, the guide for authors, the guide for reviewers and the editors' checklist |
 | `templates/` | The article template and the review template |
 | `journal.yml` | Facts every article repeats: the journal's title, its address, its ISSN once assigned. Also the list of article types and what each is: the one place a type is added. The guide for authors and the template repeat the list and the build refuses until they agree; the website's journal pages read it from here |

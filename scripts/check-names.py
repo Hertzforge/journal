@@ -1,7 +1,7 @@
 """The journal's gate, run before every push.
 
 1. Unaffiliated. No employer, client, laboratory or partner is named as an affiliation in any
-   tracked file. The list of names is the software repository's own (tools/check_tree.py there,
+   tracked file but an author's own record in people/, where the author may name an employer. The list of names is the software repository's own (tools/check_tree.py there,
    held as hashes so the list that keeps the names out does not publish them), read from a
    checkout of it. Articles, their published versions and their reviews may cite and credit
    published prior work and its institutions by name. In those folders a credited laboratory
@@ -138,6 +138,7 @@ def main() -> int:
         print(f'check-names: no software checkout at {SOFTWARE} (set HERTZFORGE_SRC)')
         return 1
     files = check_tree.tracked_files(ROOT)
+    files = [path for path in files if not (path.parent == ROOT / 'people' and path.suffix == '.yml')]
     in_credit = [path for path in files if path.relative_to(ROOT).as_posix().startswith(CREDIT_FOLDERS)]
     elsewhere = [path for path in files if path not in set(in_credit)]
     found = check_tree.check_names(elsewhere, ROOT, credit_files=frozenset())

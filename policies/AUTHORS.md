@@ -44,6 +44,20 @@ what the build asks of a figure. The template's section names suit a research ar
 own where they fit better. To see your article as it will be published, run
 `scripts/publish articles/<working-name> --preview`.
 
+## Your Author Page
+
+Every author has a page on the site with their name, ORCID iD and articles. You may add any of these
+to your record in `people/`, in the same pull request or a later one:
+
+- `bio`: up to three short paragraphs in your own words, about your work.
+- `employer`: only if you want it shown.
+- `website`: one address.
+- `photo`: a square picture of you, at least 480 pixels wide, in `people/photos/`, that you have the
+  right to publish. Remove its location data first.
+
+Nothing here appears in an article, so you can change or remove it at any time. The repository is
+public and keeps its history. The editors add nothing about you that you did not send.
+
 ## What the Editors Check Before Publishing
 
 That the article is in scope and complete, that its figures regenerate from its data and code,
